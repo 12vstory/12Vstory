@@ -1,6 +1,43 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-11-29 11:41", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-11-29 20:01", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224496879496",
+    "date": "2026-11-29",
+    "category": "기타작업",
+    "car": "카니발 KA4 뒤태가 이렇게 달라집니",
+    "title": "카니발 KA4 뒤태가 이렇게 달라집니다! 빌스콘티 클리어 테일램프 & 무선충전 시트백 테이블 장착｜일산 파주",
+    "summary": "오늘도 차량에 필요한 기능은 더하고, 불편한 부분은 해결해 드리는 작업을 소개해 드리겠습니다. 이번에 입고된 차량은 4세대 카니발 KA4입니다.",
+    "description": "오늘도 차량에 필요한 기능은 더하고, 불편한 부분은 해결해 드리는 작업을 소개해 드리겠습니다. 이번에 입고된 차량은 4세대 카니발 KA4입니다. 외관의 분위기를 바꿔줄 빌스콘티 클리어타입 LED 테일램프와 실내 편의성을 높여줄 무선충전 시트백 테이블을 함께 장착했습니다. ■ 오늘의 작업 내용 빌스콘티 클리어타입 인증 LED 테일램프 운전석·조수석 시트백 테이블 스마트폰 무선충전 컵홀더 및 테이블 조명 ■ 교체 전 순정 테일램프 카니발 KA4의 순정 테일램프도 좌우가 연결된 디자인이 적용되어 있습니다. 하지만 조금 더 세련된 외관과 차별화된 디자인을 원하시는 분들에게는 테일램프 교체도 좋은 선택이 될 수 있습니다. 특히 블랙 차량에는 클리어타입 테일램프가 상당히 잘 어울리죠.",
+    "points": [
+      "차종과 요청 작업 사전 확인",
+      "차량 상태에 맞춰 작업 진행",
+      "완료 후 관련 기능을 최종 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjlfMTg1/MDAxNzk1OTI4NDc5NTA2.PJH10TSzJCEYBKy6S5ryXPQAcAkpJjP8i_LJEp5sWs8g.e2fRgblpohvl_x5qDaYwbkgFqxVPNxbVyv8MFcTMNjgg.JPEG/900_00_Naver_Cover.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjlfMjA0/MDAxNzk1OTI4NDc5MTkz.BkLdzwA5_auZnP-l-dDH1e7Ev-20UuFboczw0x-rvHAg.17uUEIEUuPE4ByfKcoQlPM6-RwcNgnCCb9ZEV-QddM0g.JPEG/900_02_front.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjlfMTUz/MDAxNzk1OTI4NDc5Nzg5.8XAhBnuT8xBV3xD1Ie_S-peTMAfmWdIM8GFw_IZJEU0g.CRgulqnt5Wnn4EnAeuvA8wJpTkZE7qbmplp47YkekBQg.JPEG/900_01_before_rear.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjlfOTIg/MDAxNzk1OTI4NDc4MjA2.TBqX4PSzdWhhguEAGvuojphC5qXa0UwpjF19ZnVLp7sg.5R7TwqCBmcNuyuLW21QbqCIKmPbx66QlexjpySAwEcMg.JPEG/900_01_before_rear.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjlfMTk1/MDAxNzk1OTI4NDc4MjI1.RrRK_q0KHRDluO3GbQIZboZaCDD9JBZSl2JVNThnGXUg.y_ujivNZ50Zdek5S3Uy4jyLylGh1jhizKrjvEzg0VWgg.JPEG/900_05_before_rear_detail.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjlfMjQ1/MDAxNzk1OTI4NDc4OTc3.O2aTiETM4ENuns35rYFuziIz-bc4GoEqQzLLMiRRtAEg.5eh3YvKIzx2kbJQus2qGHHVtLXZTAfsEJwpbgV07XGYg.JPEG/900_04_lamp_kit.jpg?type=w800"
+    ],
+    "captions": [
+      "카니발 KA4 뒤태가 이렇게 달라집니 · 카니발 KA4 뒤태가 이렇게 달라집니다! 빌스콘티 클리어 테일램프 & 무선충전 시트백 테이블 장착｜일산 파주 작업사진 1",
+      "카니발 KA4 뒤태가 이렇게 달라집니 · 카니발 KA4 뒤태가 이렇게 달라집니다! 빌스콘티 클리어 테일램프 & 무선충전 시트백 테이블 장착｜일산 파주 작업사진 2",
+      "카니발 KA4 뒤태가 이렇게 달라집니 · 카니발 KA4 뒤태가 이렇게 달라집니다! 빌스콘티 클리어 테일램프 & 무선충전 시트백 테이블 장착｜일산 파주 작업사진 3",
+      "카니발 KA4 뒤태가 이렇게 달라집니 · 카니발 KA4 뒤태가 이렇게 달라집니다! 빌스콘티 클리어 테일램프 & 무선충전 시트백 테이블 장착｜일산 파주 작업사진 4",
+      "카니발 KA4 뒤태가 이렇게 달라집니 · 카니발 KA4 뒤태가 이렇게 달라집니다! 빌스콘티 클리어 테일램프 & 무선충전 시트백 테이블 장착｜일산 파주 작업사진 5",
+      "카니발 KA4 뒤태가 이렇게 달라집니 · 카니발 KA4 뒤태가 이렇게 달라집니다! 빌스콘티 클리어 테일램프 & 무선충전 시트백 테이블 장착｜일산 파주 작업사진 6"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224496879496?fromRss=true&trackingCode=rss",
+    "tags": [
+      "카니발 KA4 뒤태가 이렇게 달라집니",
+      "기타작업",
+      "카니발KA4,4세대카니발,카니발하이리무진,빌스콘티,빌스콘티테일램프,빌스콘티클리어타입,카니발테일램프,카니발LED테일램프,인증테일램프,카니발튜닝,카니발시트백테이블,카니발무선충전,카니발테이블,카니발실내튜닝,카니발편의옵션,일산카니발튜닝,파주카니발튜닝,운정카니발튜닝,김포카니발튜닝,고양시자동차튜닝,12볼트스토리"
+    ],
+    "source": "naver"
+  },
   {
     "id": "naver-224496698380",
     "date": "2026-11-29",
@@ -8291,32 +8328,6 @@ window.WORKS_DATA = [
     "tags": [
       "벤츠E200 아방가르드 / 작은",
       "옵틱글래스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224448371513",
-    "date": "2026-10-21",
-    "category": "기타작업",
-    "car": "올뉴쏘렌토UM / 카비스 측후방감지기",
-    "title": "올뉴쏘렌토UM / 카비스 측후방감지기 Ver2 / BSA / BSW / 사각지대 걱정해소 / 후측방감지기[일산 파주 운정 김포 고양]",
-    "summary": "2024.10.21. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 올뉴쏘렌토 작업내용 : 카비스 측후방감지기 작업시간 : 2시간 ~ 3시간 카비스 측후방 감지기 BSA 장착을 위해 입고된 쏘렌토 차량입니다 차선을 바꾸거나 할때 사각지대로 인해 위…",
-    "description": "2024.10.21. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 올뉴쏘렌토 작업내용 : 카비스 측후방감지기 작업시간 : 2시간 ~ 3시간 카비스 측후방 감지기 BSA 장착을 위해 입고된 쏘렌토 차량입니다 차선을 바꾸거나 할때 사각지대로 인해 위험하신 경험이 있었다고 하시네요 그래서 측후방감지기 장착을 요청해주셨습니다 입고시 차량... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDEwMjFfMTI4/MDAxNzI5NDgzMDIwNzU5.btymj7l2MZmB1f-0d29XXoBlDkFsk1MS4Vb33YtGF4Ug.Hrg22X0i3q6lAqw-Fz8Q5TiN3xnwANOCUWFLALHpqKQg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "올뉴쏘렌토UM / 카비스 측후방감지기 · 올뉴쏘렌토UM / 카비스 측후방감지기 Ver2 / BSA / BSW / 사각지대 걱정해소 / 후측방감지기[일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224448371513?fromRss=true&trackingCode=rss",
-    "tags": [
-      "올뉴쏘렌토UM / 카비스 측후방감지기",
-      "기타작업"
     ],
     "source": "naver"
   }
