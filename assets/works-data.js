@@ -1,6 +1,80 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-07 12:32", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-07 23:15", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224507511912",
+    "date": "2026-12-07",
+    "category": "사이드미러",
+    "car": "레인지로버 벨라",
+    "title": "레인지로버 벨라 블랙박스 교체, 고객님이 직접 구매한 파인뷰 LX7 룸미러 블랙박스 장착 (일산 파주 김포)",
+    "summary": "안녕하세요~! 12볼트스토리입니다. ^^ 블랙박스를 인터넷에서 직접 구매했는데 장착할 곳을 찾고 계신가요? 제품은 마음에 드는 것으로 구매했지만 막상 차량에 장착하려고 하면 배선 작업부터 기존 블랙박스 탈거까지 생각보다 신경 써야 할 부분이 많습니다.",
+    "description": "안녕하세요~! 12볼트스토리입니다. ^^ 블랙박스를 인터넷에서 직접 구매했는데 장착할 곳을 찾고 계신가요? 제품은 마음에 드는 것으로 구매했지만 막상 차량에 장착하려고 하면 배선 작업부터 기존 블랙박스 탈거까지 생각보다 신경 써야 할 부분이 많습니다. 특히 수입차의 경우에는 차량 내장재 구조와 전원 연결 방식도 고려해야 하죠. 오늘은 고객님께서 직접 구매해 오신 파인뷰 LX7 룸미러형 블랙박스를 레인지로버 벨라 차량에 장착해 드렸습니다.",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMTAz/MDAxNzk2NjM0MTY2MDU5._7Y4ZoHgeutaGIybXzaJdF-IrFwu39t1-KR9zhTjVnwg.xFgtGI6iBftfSi71-AGAL8psz8jOOccWcGLsQXwTlPog.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjcw/MDAxNzk2NjM0MTg0ODg2.nUvD4Sma9QfK5emW3ndXKRRBvBAWtomRfQqulUAOQe8g.QYh66L8sRkS3Q91hcbgOmVK13GQLHoLu_PJJTGPYHvEg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjQ5/MDAxNzk2NjM0MTkyNzQ5.ifhIxRrwGyrngcOzWIc9iZj-3olzAfF2tuBffPn_b_Eg.XO8lgGpQUIYbK4kMcyr7j7DirO5qR7-A0KnYwXqq6hgg.JPEG/02_%EA%B8%B0%EC%A1%B4%EB%B8%94%EB%9E%99%EB%B0%95%EC%8A%A4%EC%9E%A5%EC%B0%A9%EC%83%81%ED%83%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjU4/MDAxNzk2NjM0MjAwMjcz.iC5S21iG3eA4GnK6F7fCSOmGsWrwHazfqiiw60yghU8g.OjzZU2gSH5DBb-Ciwym9LC2W3IcAiX2pPNEXf1SypS4g.JPEG/03_%EA%B8%B0%EC%A1%B4%EB%B8%94%EB%9E%99%EB%B0%95%EC%8A%A4%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjY4/MDAxNzk2NjM0Mjc2MTAy.yikw4c5Z-ls0CaqqQ3VP7HmQoGZo-U9aA6f21Jt5xiYg.9Q9N9k0wDQlEoAKEW7eMnHGEny9Y-H5f1hcGKg-BxsAg.JPEG/04_%EA%B3%A0%EA%B0%9D%EC%A7%80%EC%B0%B8_LX7%EC%A0%9C%ED%92%88.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjQw/MDAxNzk2NjM0MzAwODMx.Y6yc7IUXBUw8do_vBdJrsNoeZE5IaoZFgtLnL8omYGQg.ZgA8JIYKHw-RwOoTurFjADDGT1EMTtZGsAQ6blmuwAUg.JPEG/05_%EC%95%9E%EC%9C%A0%EB%A6%AC%EC%83%81%EB%8B%A8_%EC%84%A4%EC%B9%98%EB%B6%80%EC%9C%84.jpg?type=w800"
+    ],
+    "captions": [
+      "레인지로버 벨라 · 레인지로버 벨라 블랙박스 교체, 고객님이 직접 구매한 파인뷰 LX7 룸미러 블랙박스 장착 (일산 파주 김포) 작업사진 1",
+      "레인지로버 벨라 · 레인지로버 벨라 블랙박스 교체, 고객님이 직접 구매한 파인뷰 LX7 룸미러 블랙박스 장착 (일산 파주 김포) 작업사진 2",
+      "레인지로버 벨라 · 레인지로버 벨라 블랙박스 교체, 고객님이 직접 구매한 파인뷰 LX7 룸미러 블랙박스 장착 (일산 파주 김포) 작업사진 3",
+      "레인지로버 벨라 · 레인지로버 벨라 블랙박스 교체, 고객님이 직접 구매한 파인뷰 LX7 룸미러 블랙박스 장착 (일산 파주 김포) 작업사진 4",
+      "레인지로버 벨라 · 레인지로버 벨라 블랙박스 교체, 고객님이 직접 구매한 파인뷰 LX7 룸미러 블랙박스 장착 (일산 파주 김포) 작업사진 5",
+      "레인지로버 벨라 · 레인지로버 벨라 블랙박스 교체, 고객님이 직접 구매한 파인뷰 LX7 룸미러 블랙박스 장착 (일산 파주 김포) 작업사진 6"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224507511912?fromRss=true&trackingCode=rss",
+    "tags": [
+      "레인지로버 벨라",
+      "사이드미러",
+      "레인지로버벨라,벨라블랙박스,레인지로버블랙박스,랜드로버블랙박스,파인뷰LX7,파인뷰LX7파워,룸미러블랙박스,실내형룸미러블랙박스,고객지참블랙박스,블랙박스장착만,수입차블랙박스,블랙박스교체,일산블랙박스,파주블랙박스,운정블랙박스,김포블랙박스,고양블랙박스,일산수입차블랙박스,12볼트스토리"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224507283282",
+    "date": "2026-12-07",
+    "category": "사이드미러",
+    "car": "K5",
+    "title": "K5 하이브리드 사이드미러 안 접힘, 폴딩기어 교체로 30분 만에 부분수리! 일산 파주 김포",
+    "summary": "안녕하세요~! 12볼트스토리입니다. ^^ 오늘은 기아 K5 하이브리드 차량의 운전석 사이드미러 폴딩 불량 수리입니다. 사이드미러가 제대로 접히지 않아 교체를 알아보고 계신다면 오늘 포스팅을 참고해 보시면 좋겠습니다.",
+    "description": "안녕하세요~! 12볼트스토리입니다. ^^ 오늘은 기아 K5 하이브리드 차량의 운전석 사이드미러 폴딩 불량 수리입니다. 사이드미러가 제대로 접히지 않아 교체를 알아보고 계신다면 오늘 포스팅을 참고해 보시면 좋겠습니다. 사이드미러 전체가 고장 난 것처럼 보여도 막상 분해해 보면 내부의 작은 기어 하나가 문제인 경우가 있거든요. 이번 K5 차량 역시 사이드미러 전체를 교체하지 않고 파손된 폴딩기어만 교체하여 수리를 진행했습니다.",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjM5/MDAxNzk2NjI0MTQ2NDg1.LdGaQxSdslh_Jih4AbK15WC7M5sBwkVDokTmDlBFcssg.josbwsl9_CjkOF_j8GSi2DkUcqrvAPPl7Gf4mBucsjwg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjA5/MDAxNzk2NjI0MTU0NTM1.nk6v3kH_wY6sy21T1_nM-qqvI-FARompfqV-w4dlhnsg.INsfr3GAMTXyd4I2oGYH3I2lBPlUsKLXNeDRZ1SwwZgg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjYw/MDAxNzk2NjI0MjY5MDMy.mkcFpJDQ0jsNZnt26v_ORYaKwmKxztdakHjig3zIchwg.9waAziWkeU2riqP59GQusgnWVZvwuBURggeJJIKNEEAg.JPEG/02_%EC%9A%B4%EC%A0%84%EC%84%9D%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjEw/MDAxNzk2NjI0Mjc0MTEz.nwOOHDjwgDfiI48JHuH8_UZylbF_8iG2EwL01Ufmvv4g.iLp0JKuX_K-rWHtjGfKMKnGQrg7KWbXH-8OAArx8HiAg.JPEG/03_%ED%83%88%EA%B1%B0%EB%AF%B8%EB%9F%AC%EC%A0%84%EC%B2%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMTY2/MDAxNzk2NjI0MjgwNTcw.R1gbrUABts8t-EwZ4iIJMzrTjyhjO0j_bWdzbKCJnEYg.g2ovvHEJwgXZOsgqwD6MpBsgxvP20_CjBPiocNawOOYg.JPEG/04_%EB%82%B4%EB%B6%80%EA%B5%AC%EB%8F%99%EB%B6%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjk5/MDAxNzk2NjI0Mjg1NTc0.TuySs1GV3vnf3JqjAGRPVQPorouxVuavkQrg3x3D0VEg.j3tI7aUTUeu8eNGdo6I9N3Fw0FXzlwkTjx3dLa2yebEg.JPEG/05_%ED%8F%B4%EB%94%A9%EA%B5%AC%EB%8F%99%EB%B6%80%EB%B6%84%ED%95%B4.jpg?type=w800"
+    ],
+    "captions": [
+      "K5 · K5 하이브리드 사이드미러 안 접힘, 폴딩기어 교체로 30분 만에 부분수리! 일산 파주 김포 작업사진 1",
+      "K5 · K5 하이브리드 사이드미러 안 접힘, 폴딩기어 교체로 30분 만에 부분수리! 일산 파주 김포 작업사진 2",
+      "K5 · K5 하이브리드 사이드미러 안 접힘, 폴딩기어 교체로 30분 만에 부분수리! 일산 파주 김포 작업사진 3",
+      "K5 · K5 하이브리드 사이드미러 안 접힘, 폴딩기어 교체로 30분 만에 부분수리! 일산 파주 김포 작업사진 4",
+      "K5 · K5 하이브리드 사이드미러 안 접힘, 폴딩기어 교체로 30분 만에 부분수리! 일산 파주 김포 작업사진 5",
+      "K5 · K5 하이브리드 사이드미러 안 접힘, 폴딩기어 교체로 30분 만에 부분수리! 일산 파주 김포 작업사진 6"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224507283282?fromRss=true&trackingCode=rss",
+    "tags": [
+      "K5",
+      "사이드미러",
+      "K5,K5하이브리드,K5사이드미러수리,K5사이드미러고장,K5백미러수리,사이드미러안접힘,사이드미러폴딩불량,폴딩기어교체,사이드미러부분수리,백미러수리,일산사이드미러수리,파주사이드미러수리,운정사이드미러수리,김포사이드미러수리,고양사이드미러수리,인천사이드미러수리,12볼트스토리"
+    ],
+    "source": "naver"
+  },
   {
     "id": "naver-224506741896",
     "date": "2026-12-07",
@@ -8190,58 +8264,6 @@ window.WORKS_DATA = [
     "tags": [
       "[일산 파주 운정 김포 고양]포터2",
       "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224456043383",
-    "date": "2026-10-28",
-    "category": "기타작업",
-    "car": "더뉴쏘렌토",
-    "title": "더뉴쏘렌토 / 일체형 루프박스 / 교토 아웃도어 시즌2 / [일산 파주 운정 김포 고양]",
-    "summary": "2020.10.28. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 더뉴쏘렌토 20년형 작업내용 : 교토 일체형 루프박스 작업시간 : 40분 캠핑을 다니시는 고객님께서 수납의 압박을 이기지 못해 루프박스 장착을 결정하셨습니다 ^^ 이번에 장착할 제…",
-    "description": "2020.10.28. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 더뉴쏘렌토 20년형 작업내용 : 교토 일체형 루프박스 작업시간 : 40분 캠핑을 다니시는 고객님께서 수납의 압박을 이기지 못해 루프박스 장착을 결정하셨습니다 ^^ 이번에 장착할 제품은 교토에서 나오는 아웃도어 시즌2 제품으로 차량 지붕 전체에 맞게 나오는 제품이구요 일체... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMDEwMjhfMTY2/MDAxNjAzODQ3MzA5NzE1._-J4gKHUK8jKsmoVNLOZ2_LNkd-6K1Wt2JkLV-O54wIg.Pa4vYl3_tW3obGjNK6AjtYWYiilD8bo8xNQ8808rRCAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "더뉴쏘렌토 · 더뉴쏘렌토 / 일체형 루프박스 / 교토 아웃도어 시즌2 / [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224456043383?fromRss=true&trackingCode=rss",
-    "tags": [
-      "더뉴쏘렌토",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224456043326",
-    "date": "2026-10-28",
-    "category": "올인원·카플레이",
-    "car": "제네시스쿠페 / 중고로 구매해 오신",
-    "title": "제네시스쿠페 / 중고로 구매해 오신 안드로이드 올인원 장착만 해드렸어요 / 순정네비 탈거후 사용하기 편한 안드로이드 올인원 장착 [일산 파주 운정 김포 고양]",
-    "summary": "2024.10.28. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 제네시스 쿠페 작업내용 : 안드로이드 올인원 장착 작업시간 : 1시간 중고로 구매하신 안드로이드 올인원 장착을 위해 12볼트스토리를 찾아주셨습니다 차량에는 순정 AVN이 장착되어있…",
-    "description": "2024.10.28. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 제네시스 쿠페 작업내용 : 안드로이드 올인원 장착 작업시간 : 1시간 중고로 구매하신 안드로이드 올인원 장착을 위해 12볼트스토리를 찾아주셨습니다 차량에는 순정 AVN이 장착되어있었구요 중고로 구매해 오신 안드로이드 올인원 입니다 구성 확인결과 사용하시는데 문제가... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종별 순정 오디오·모니터 구성 확인",
-      "마감재와 인터페이스를 맞춰 기능 연동",
-      "카플레이·안드로이드오토 및 순정 기능 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDEwMjhfMTY3/MDAxNzMwMDgxNTU4NDgy.QkLE8AsYyDHwNyYj2ECAZ9dnjDSSczX8qBkRwL8GI9kg.w1Etd6AMc3EkUw9nWstrQkZC5IXPkv6bMf-v53lRJakg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "제네시스쿠페 / 중고로 구매해 오신 · 제네시스쿠페 / 중고로 구매해 오신 안드로이드 올인원 장착만 해드렸어요 / 순정네비 탈거후 사용하기 편한 안드로이드 올인원 장착 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224456043326?fromRss=true&trackingCode=rss",
-    "tags": [
-      "제네시스쿠페 / 중고로 구매해 오신",
-      "올인원·카플레이"
     ],
     "source": "naver"
   }
