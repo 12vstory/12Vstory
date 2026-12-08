@@ -1,6 +1,80 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-07 23:15", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-08 12:38", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224508239234",
+    "date": "2026-12-08",
+    "category": "옵틱글래스",
+    "car": "폴스타 4",
+    "title": "폴스타4 블랙박스 보조배터리 장착, 뒷유리 없는 전기차 후방 녹화부터 사이드미러 디밍 제거까지 한번에! 일산 12볼트스토리",
+    "summary": "안녕하세요~! 12볼트스토리입니다. ^^ 오늘 소개해 드릴 차량은 일반적인 차량과는 조금 다른 구조를 가지고 있는 폴스타4입니다. 폴스타4를 운행하시는 분들이라면 블랙박스를 장착할 때 한 번쯤 고민해 보셨을 부분이 있는데요.",
+    "description": "안녕하세요~! 12볼트스토리입니다. ^^ 오늘 소개해 드릴 차량은 일반적인 차량과는 조금 다른 구조를 가지고 있는 폴스타4입니다. 폴스타4를 운행하시는 분들이라면 블랙박스를 장착할 때 한 번쯤 고민해 보셨을 부분이 있는데요. 바로 후방 블랙박스 카메라를 어디에 장착해야 하는지에 대한 문제입니다. 일반 차량과 달리 폴스타4는 뒷유리가 없는 차량이기 때문에 기존의 실내형 후방카메라를 장착하는 방식과는 차이가 있습니다. 오늘은 폴스타4에 맞는 실외형 후방카메라 블랙박스와 주차 녹화를 위한 보조배터리, 그리고 운전석 사이드미러 디밍 제거 작업까지 함께 진행했습니다.",
+    "points": [
+      "차종과 순정 미러 사양 확인",
+      "기존 미러 탈거 후 차종 전용 제품 장착",
+      "장착 후 좌우 시야와 관련 기능 최종 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMjA3/MDAxNzk2NjkyOTQ0OTcz.mpIrv5dZCi1waL0eb_1W3hJqn3mSHxpEy6mcQa2-EjAg._1akd1H_-0gA7qbgVxYteEkrQGdj6f3ITBipjjFYnQgg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMTMz/MDAxNzk2NjkyOTUyNzEz.6jzj9VHqu0cgU_oMViPo0sM718IMisID8KqP1qsJmFEg.k667KX-fEE-QJplbtiPWrhyjJ9GGmKdLXrN7ZFj29Kog.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMTgz/MDAxNzk2NjkzMDExNDk2.QVVhCiCtJnpCkfF475HIxWIZ0xo9Djg2g94P_tkMerIg.cYXmNr4EdXaSAJxyrfMDRPqD_ECKyp9YETceO-v4su0g.JPEG/02_%EC%9E%A5%EC%B0%A9%EC%A0%9C%ED%92%88.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMTQ1/MDAxNzk2NjkzMDE3Nzg3.xSZ-ZLsr2aYjayedTmFu9B6FlY9ZCZabKl-ubuDvuiAg.X2Rj05vDFf3lsvlRqu9sqhxwO2Gmv0lWaB328oclInAg.JPEG/03_A%ED%95%84%EB%9F%AC_%EB%B0%B0%EC%84%A0%EC%9E%91%EC%97%85.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfNTkg/MDAxNzk2NjkzMDMwNDIy.S-R8dk5hcS6z6mZXE2ZDw3K-sEsMBppb3Ufhq9Ks_ugg.W60lmJ_aSaqguihBnVggan99OsJRHCNsPfwJ2MOSnRYg.JPEG/04_A%ED%95%84%EB%9F%AC_%EB%B0%B0%EC%84%A0%EA%B3%A0%EC%A0%95.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMTEz/MDAxNzk2NjkzMDQwODQ2.Oxx03N0aJ9328nLSZT-KtQxg3gl26jGL2ZzYDRUIEv4g.VtfLn5DlFxuwU8R6zOgsj-IdoF6dG4CUjOFiHwZJInog.JPEG/05_%ED%8A%B8%EB%A0%81%ED%81%AC_%EC%A0%84%EC%9B%90%EC%97%B0%EA%B2%B0.jpg?type=w800"
+    ],
+    "captions": [
+      "폴스타 4 · 폴스타4 블랙박스 보조배터리 장착, 뒷유리 없는 전기차 후방 녹화부터 사이드미러 디밍 제거까지 한번에! 일산 12볼트스토리 작업사진 1",
+      "폴스타 4 · 폴스타4 블랙박스 보조배터리 장착, 뒷유리 없는 전기차 후방 녹화부터 사이드미러 디밍 제거까지 한번에! 일산 12볼트스토리 작업사진 2",
+      "폴스타 4 · 폴스타4 블랙박스 보조배터리 장착, 뒷유리 없는 전기차 후방 녹화부터 사이드미러 디밍 제거까지 한번에! 일산 12볼트스토리 작업사진 3",
+      "폴스타 4 · 폴스타4 블랙박스 보조배터리 장착, 뒷유리 없는 전기차 후방 녹화부터 사이드미러 디밍 제거까지 한번에! 일산 12볼트스토리 작업사진 4",
+      "폴스타 4 · 폴스타4 블랙박스 보조배터리 장착, 뒷유리 없는 전기차 후방 녹화부터 사이드미러 디밍 제거까지 한번에! 일산 12볼트스토리 작업사진 5",
+      "폴스타 4 · 폴스타4 블랙박스 보조배터리 장착, 뒷유리 없는 전기차 후방 녹화부터 사이드미러 디밍 제거까지 한번에! 일산 12볼트스토리 작업사진 6"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224508239234?fromRss=true&trackingCode=rss",
+    "tags": [
+      "폴스타 4",
+      "옵틱글래스",
+      "폴스타4,폴스타4블랙박스,폴스타4블랙박스장착,폴스타4보조배터리,폴스타4후방카메라,폴스타4디밍제거,폴스타4사이드미러,파인뷰LXQEX,파인뷰블랙박스,아이로드파워팩프로,블랙박스보조배터리,실외형후방카메라,전기차블랙박스,일산블랙박스,파주블랙박스,김포블랙박스,고양블랙박스,12볼트스토리"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224508181325",
+    "date": "2026-12-08",
+    "category": "사이드미러",
+    "car": "로체 이노베이션",
+    "title": "로체 이노베이션 사이드미러 안 접힘, 완전히 부서진 폴딩기어 교체로 30분 만에 수리! 일산 파주 김포",
+    "summary": "안녕하세요~! 12볼트스토리입니다. ^^ 오늘 소개해 드릴 작업은 기아 로체 이노베이션 차량의 운전석 사이드미러 부분수리입니다. 연식이 오래된 차량일수록 부품 하나를 교체하는 것도 비용 때문에 고민되는 경우가 많으시죠?",
+    "description": "안녕하세요~! 12볼트스토리입니다. ^^ 오늘 소개해 드릴 작업은 기아 로체 이노베이션 차량의 운전석 사이드미러 부분수리입니다. 연식이 오래된 차량일수록 부품 하나를 교체하는 것도 비용 때문에 고민되는 경우가 많으시죠? 사이드미러가 접히지 않는다고 해서 무조건 사이드미러 전체를 교체해야 하는 것은 아닙니다. 이번 로체 차량도 내부 폴딩기어가 완전히 파손되어 있었는데요. 기존 사이드미러를 그대로 살리고 문제가 되는 기어만 교체하여 수리를 진행했습니다. ■ 오늘의 작업 내용 차량 : 기아 로체 이노베이션 수리 위치 : 운전석 사이드미러 고장 원인 : 내부 폴딩기어 파손 수리 방법 : 폴딩기어 부분교체 작업시간 : 약 30분 ■ 로체 사이드미러가 접히지 않아요! 사이드미러 접힘 불량으로 문의하시는 분들의 증상을 들어보면 비슷한 경우가 많습니다.",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfNzYg/MDAxNzk2NjkwMzI1NTMz.LKZD03ziJfbsiUZ09ihLU2Q_4cIlhzuyCQ3TC2bY_aog.ZQzCfAfOJC4gKHAqTEOwQSSOzmkswY4pwlbgnrvXn4Ug.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMjA5/MDAxNzk2NjkwMzM2NTY5.cNRIHEGXNBWK1gg2PMTlYEDYjeeqF9EsvFsEoeCu8kkg.vcaxz1yjlBYLpLaBQNC_DonIoD7cS7InJk0kEhULN-Ig.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfOTkg/MDAxNzk2NjkwNDE0MjM0.zPDfcrEZU3RY94KzOvfkR5TQSwlKk39s_X5wj6hFvRYg.iLyMXFJ8mwH6jHK01wR-HoBv9v0uQeo1AfjYENGgI0Eg.JPEG/02_%EC%9A%B4%EC%A0%84%EC%84%9D%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMyAg/MDAxNzk2NjkwNDIwOTI1.AUgO4xdDpscalfDPud1djDJSJTm3WEibv2p7D-9eVCwg.U_K8gdbiBOkBx-nYJ8YSzwUUxkYSML28kAeR3eF_vVkg.JPEG/03_%EA%B1%B0%EC%9A%B8%ED%83%88%EA%B1%B0_%EB%82%B4%EB%B6%80%EA%B5%AC%EC%A1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMTA2/MDAxNzk2NjkwNDI4NzE1.AJ1EJHt1jWQXtK4hgziojadGzC1lvrKji2nLWGFtgSog.jxSWdr3wvVSEJFFdXPdo9ju8zZ4gYbXoQMMpYEclggAg.JPEG/04_%EC%BB%A4%EB%B2%84_%EA%B5%AC%EB%8F%99%EB%B6%80%EB%B6%84%EB%A6%AC.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMTA4/MDAxNzk2NjkwNDMyNjAw.WxApcdIwsExS78rhoX5LJzSqKu39IfeYNUA-O2aP6uQg.8dDj9TVNlUr6eTFtK1z4i5HSL3yonfCKAgprulcipBUg.JPEG/05_%ED%8F%B4%EB%94%A9%EA%B5%AC%EB%8F%99%EB%B6%80.jpg?type=w800"
+    ],
+    "captions": [
+      "로체 이노베이션 · 로체 이노베이션 사이드미러 안 접힘, 완전히 부서진 폴딩기어 교체로 30분 만에 수리! 일산 파주 김포 작업사진 1",
+      "로체 이노베이션 · 로체 이노베이션 사이드미러 안 접힘, 완전히 부서진 폴딩기어 교체로 30분 만에 수리! 일산 파주 김포 작업사진 2",
+      "로체 이노베이션 · 로체 이노베이션 사이드미러 안 접힘, 완전히 부서진 폴딩기어 교체로 30분 만에 수리! 일산 파주 김포 작업사진 3",
+      "로체 이노베이션 · 로체 이노베이션 사이드미러 안 접힘, 완전히 부서진 폴딩기어 교체로 30분 만에 수리! 일산 파주 김포 작업사진 4",
+      "로체 이노베이션 · 로체 이노베이션 사이드미러 안 접힘, 완전히 부서진 폴딩기어 교체로 30분 만에 수리! 일산 파주 김포 작업사진 5",
+      "로체 이노베이션 · 로체 이노베이션 사이드미러 안 접힘, 완전히 부서진 폴딩기어 교체로 30분 만에 수리! 일산 파주 김포 작업사진 6"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224508181325?fromRss=true&trackingCode=rss",
+    "tags": [
+      "로체 이노베이션",
+      "사이드미러",
+      "로체,로체이노베이션,로체사이드미러수리,로체이노베이션사이드미러,로체백미러수리,사이드미러안접힘,사이드미러폴딩불량,폴딩기어파손,폴딩기어교체,사이드미러부분수리,백미러수리,전동접이사이드미러수리,일산사이드미러수리,파주사이드미러수리,운정사이드미러수리,김포사이드미러수리,고양사이드미러수리,12볼트스토리"
+    ],
+    "source": "naver"
+  },
   {
     "id": "naver-224507511912",
     "date": "2026-12-07",
@@ -8212,58 +8286,6 @@ window.WORKS_DATA = [
       "G70",
       "블랙박스",
       "제네시스G70,G70블랙박스,제네시스블랙박스,블랙박스터치불량,블랙박스터치먹통,블랙박스교체,파인뷰SF500,파인뷰블랙박스,블랙박스배선철거,블랙박스신규장착,일산블랙박스,일산블랙박스교체,고양시블랙박스,12VStory"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224456044437",
-    "date": "2026-10-28",
-    "category": "기타작업",
-    "car": "[일산 파주 운정 김포 고양]K7 프",
-    "title": "[일산 파주 운정 김포 고양]K7 프리미어 / 순정AVN 차량 / 주행중 DMB 락프리 / 주행중 동영상 락해제 / 핸들리모콘 연동",
-    "summary": "2019.10.28. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : K7 픠미어 작업내용 : 주행중 DMB락해제 / 동영상락프리 작업시간 : 40분 ~ 1시간 주행중 지루할 아이를 위해 USB를 사용해 만화를 틀어주고자 하시는데 동영상 락 으로 인…",
-    "description": "2019.10.28. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : K7 픠미어 작업내용 : 주행중 DMB락해제 / 동영상락프리 작업시간 : 40분 ~ 1시간 주행중 지루할 아이를 위해 USB를 사용해 만화를 틀어주고자 하시는데 동영상 락 으로 인해 보여줄수가 없다고 하시네요 .. 물론 안전을 위해 걸어둔건 이해됩니다 .. 그러나 너무 불편한... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTEwMjhfNjQg/MDAxNTcyMjM2ODI0NDMw.NqKkuBkdalNh032nQc2uAocxyy1BzF7EA5ktwLzCgBUg.-t9udDZNWlgannI_Hb6qzVA7mihDNGtWy32SLpBtVfMg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양]K7 프 · [일산 파주 운정 김포 고양]K7 프리미어 / 순정AVN 차량 / 주행중 DMB 락프리 / 주행중 동영상 락해제 / 핸들리모콘 연동 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224456044437?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양]K7 프",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224456044308",
-    "date": "2026-10-28",
-    "category": "기타작업",
-    "car": "[일산 파주 운정 김포 고양]포터2",
-    "title": "[일산 파주 운정 김포 고양]포터2 냉동탑차 / 리모콘 분실로 인한 단순도어 경보기 / 이지카경보기 뉴E1 장착",
-    "summary": "2019.10.28. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 포터2 냉동탑차 작업내용 : 도어경보기 장착 작업시간 : 1시간 ~1시간 30분 차량 리모콘을 분실하셔서 키로 문을 열고 잠그고 하다보니 번거로워 단순 도어 열림 잠김 가능한 제품…",
-    "description": "2019.10.28. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 포터2 냉동탑차 작업내용 : 도어경보기 장착 작업시간 : 1시간 ~1시간 30분 차량 리모콘을 분실하셔서 키로 문을 열고 잠그고 하다보니 번거로워 단순 도어 열림 잠김 가능한 제품을 장착하기 위해 방문해 주셨습니다 오늘 장착될 이지카 경보기 제품은로 뉴E1 이라는 모델입니... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTEwMjhfOTUg/MDAxNTcyMjQ1MzkwNDE0.fCCQN6FZOIVRZZa2tI2EmhvjvpRizvNbGvzZSMXMNJkg.H9x1z9jkvOyqdqcyofjYeBtd0gPLm_McStHZilmSssAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양]포터2 · [일산 파주 운정 김포 고양]포터2 냉동탑차 / 리모콘 분실로 인한 단순도어 경보기 / 이지카경보기 뉴E1 장착 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224456044308?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양]포터2",
-      "기타작업"
     ],
     "source": "naver"
   }
