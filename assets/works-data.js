@@ -1,6 +1,80 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-09 10:19", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-09 22:41", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224509919075",
+    "date": "2026-12-09",
+    "category": "사이드미러",
+    "car": "블랙박스 때문에 자동차 배터리가 방전",
+    "title": "블랙박스 때문에 자동차 배터리가 방전되는 이유! 겨울철 주차녹화 설정과 예방법",
+    "summary": "안녕하세요~! 12볼트스토리입니다. ^^ 날씨가 추워지면서 아침에 출근하려고 시동을 걸었는데 배터리가 방전되어 당황하시는 분들이 많아지는 시기입니다.",
+    "description": "안녕하세요~! 12볼트스토리입니다. ^^ 날씨가 추워지면서 아침에 출근하려고 시동을 걸었는데 배터리가 방전되어 당황하시는 분들이 많아지는 시기입니다. 특히 배터리를 교체한 지 얼마 되지 않았는데도 방전이 반복된다면 블랙박스 주차녹화 설정을 한번 확인해 볼 필요가 있습니다. 오늘은 블랙박스 때문에 자동차 배터리가 방전되는 이유와 이를 예방하는 방법에 대해 알아보겠습니다. **시동을 꺼도 블랙박스는 전기를 사용합니다.** 블랙박스는 크게 주행녹화와 주차녹화로 나뉩니다. 주행 중에는 차량의 충전 시스템에서 전력을 공급받지만, 시동을 끈 상태에서 주차녹화를 사용하면 자동차 배터리의 전력을 사용하게 됩니다. 쉽게 말씀드리면 주행하면서 충전되는 양보다 주차 중 사용하는 전력량이 많아질수록 배터리 충전량은 점점 줄어들게 됩니다.",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfMTQy/MDAxNzk2Nzk2MTQ1NTg2.dXnOLXG-Lz2lGrHirC-RPyqHvNHl2s7vWDk9f-ZfpsAg.grbTubjP6efmjUf-jdR7A-eNPqGmUmLddyLygK6zvcMg.JPEG/00_%EB%8C%80%ED%91%9C%EC%9D%B4%EB%AF%B8%EC%A7%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfNSAg/MDAxNzk2Nzk2MTU1MzY4.sUE4ivkLTcL1jNMazoQw0fek4BigwtE1B6_uSFH51ywg.Ys1A2lcn2sHLs3oq-PtNtm56zoxy1eaSkSAL9r0R6cQg.JPEG/01_%EB%B8%94%EB%9E%99%EB%B0%95%EC%8A%A4_%EC%9E%A5%EC%B0%A9.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfOTUg/MDAxNzk2Nzk2MTcxMjIx.zle7TXbykox8AooSo2nWToC-1GAv2PV8XG6wJDtFcqMg.dLYCq5mhC3TzET2vbvfrfe0mYPiKp1vETgd4ML1U0Qog.JPEG/02_%EC%A0%84%ED%9B%84%EB%B0%A9_%EB%85%B9%ED%99%94%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfMzgg/MDAxNzk2Nzk2MTgzNzY1.YujrI-aHHdZPsBt25ywXPLyNgS0TE1RExnczTJz2jugg.RbTCyO5-fmd6NtI4U8x4hzIUaJknvVwpIn6MKhaWVQ8g.JPEG/04_%EB%B3%B4%EC%A1%B0%EB%B0%B0%ED%84%B0%EB%A6%AC_%EC%A0%84%EC%9A%A9%EC%84%A4%EC%A0%95_%EC%82%AC%EB%A1%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfODcg/MDAxNzk2Nzk2MjAxNzM4.l_47oJAPZBtcu-xAblxuyGgf9Qff1OCr0dbN7odNaWMg.4qeuBoT2GJ0Vhe52bLerFy7BhgG7-k1-ywPpr1Awqewg.JPEG/05_%ED%93%A8%EC%A6%88%EB%B0%95%EC%8A%A4_%EC%A0%84%EC%9B%90%EB%B0%B0%EC%84%A0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfMjU5/MDAxNzk2Nzk2MjA4OTMx.l_wrjmc0aJ4w_cSvbU4v65kYwK5_ZKaAFSEjQktwFDEg.EjDqxs5qtOlkYNZ5Tx2bjFPHFEdk3hsy9jrUyoM4_2cg.JPEG/06_%EB%B3%B4%EC%A1%B0%EB%B0%B0%ED%84%B0%EB%A6%AC_%EC%A0%9C%ED%92%88.jpg?type=w800"
+    ],
+    "captions": [
+      "블랙박스 때문에 자동차 배터리가 방전 · 블랙박스 때문에 자동차 배터리가 방전되는 이유! 겨울철 주차녹화 설정과 예방법 작업사진 1",
+      "블랙박스 때문에 자동차 배터리가 방전 · 블랙박스 때문에 자동차 배터리가 방전되는 이유! 겨울철 주차녹화 설정과 예방법 작업사진 2",
+      "블랙박스 때문에 자동차 배터리가 방전 · 블랙박스 때문에 자동차 배터리가 방전되는 이유! 겨울철 주차녹화 설정과 예방법 작업사진 3",
+      "블랙박스 때문에 자동차 배터리가 방전 · 블랙박스 때문에 자동차 배터리가 방전되는 이유! 겨울철 주차녹화 설정과 예방법 작업사진 4",
+      "블랙박스 때문에 자동차 배터리가 방전 · 블랙박스 때문에 자동차 배터리가 방전되는 이유! 겨울철 주차녹화 설정과 예방법 작업사진 5",
+      "블랙박스 때문에 자동차 배터리가 방전 · 블랙박스 때문에 자동차 배터리가 방전되는 이유! 겨울철 주차녹화 설정과 예방법 작업사진 6"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224509919075?fromRss=true&trackingCode=rss",
+    "tags": [
+      "블랙박스 때문에 자동차 배터리가 방전",
+      "사이드미러",
+      "블랙박스방전,자동차배터리방전,겨울철배터리방전,블랙박스주차녹화,블랙박스저전압차단,블랙박스방전방지,블랙박스보조배터리,자동차배터리관리,전기차블랙박스,일산블랙박스,파주블랙박스,김포블랙박스,고양시블랙박스,일산보조배터리,12볼트스토리"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224509805027",
+    "date": "2026-12-09",
+    "category": "사이드미러",
+    "car": "그랜저IG 하이브리드",
+    "title": "그랜저IG 하이브리드 블랙박스 교체, 파인뷰 LX2000 탈거 후 아이나비 Z1 장착 (일산 파주)",
+    "summary": "안녕하세요~! 12볼트스토리입니다. ^^ 블랙박스, 사이드미러, 후방카메라처럼 자주 사용하는 자동차 전장 부품을 점검하고 수리하며, 차량에 필요한 기능을 추가하는 업그레이드 작업도 함께 진행하고 있습니다.",
+    "description": "안녕하세요~! 12볼트스토리입니다. ^^ 블랙박스, 사이드미러, 후방카메라처럼 자주 사용하는 자동차 전장 부품을 점검하고 수리하며, 차량에 필요한 기능을 추가하는 업그레이드 작업도 함께 진행하고 있습니다. 오늘 소개해 드릴 차량은 현대 그랜저IG 하이브리드입니다. 기존에 사용하시던 파인뷰 LX2000 블랙박스를 탈거하고 전방 QHD 화질을 지원하는 아이나비 Z1 제품으로 교체하는 작업입니다. 작업시간은 약 40분~1시간 정도 소요됩니다. ■ 기존 파인뷰 LX2000 블랙박스 탈거 블랙박스도 오랜 기간 사용하다 보면 교체가 필요한 시기가 찾아옵니다. 전원이 간헐적으로 꺼지거나 재부팅되는 증상, 녹화 누락, 터치 불량 등 다양한 문제가 발생할 수 있는데요.",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfOTMg/MDAxNzk2NzkxMTM2Mjg5.D8V3QwH_16c9ctKBpbHwH56HFj71uj4RDRXSely6ucMg.egoDAZtkU-CBWQJZaUljrBRiuIOgUlS0wJlbz4SH7c4g.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfMTQz/MDAxNzk2NzkwOTg2Mzg3.LAXeYkkUi7Yz8VfJVAFIUN4TnsnmzQakYDsRK3EbmYEg._2LgeG_vdmMLG3fZlCa1ssrzJJY-ra055Y3im_8O6Kog.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfMzAg/MDAxNzk2NzkwOTk4OTEw.wz0K9KY-eAqdvqgWv2qs4EYS31EXgq_b8WD8O_0AmUQg.D_6jROaoeVvGGpeAXRgWXC9AdkTGw3nHKELnk-18me4g.JPEG/02_%EA%B8%B0%EC%A1%B4_%ED%8C%8C%EC%9D%B8%EB%B7%B0LX2000.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfMjAw/MDAxNzk2NzkxMDA0MDEy.nTfoelzHx-EVh1CxvLtW5UdadG5ieg1wfSb_e5JTMOYg.JX6KGAFjlfY0LS-a7WVPluKNgoAKjvNW1_7HupGRaGog.JPEG/03_%EC%8B%A0%ED%92%88_%EC%95%84%EC%9D%B4%EB%82%98%EB%B9%84Z1.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfMTQz/MDAxNzk2NzkxMDExMTIx.SG-aQshVZmk2TP6cHNovj-XId71BX-dCpK4yWwZIQBgg.P7X6aEnFmXvmtVUwu8Ae2uPaiJGaDWn8JzgPKGIItnkg.JPEG/04_%EA%B8%B0%EC%A1%B4_%ED%93%A8%EC%A6%88%EB%B0%95%EC%8A%A4_%EB%B0%B0%EC%84%A0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDlfNCAg/MDAxNzk2NzkxMDI2ODMx.i6t2EQLgqlAo1GiXcmwg7w3csVV7BnaGQGhXvGLRh1kg.MVAHZvuNTXZ3UCCub78mgk-gxLec7kJma6b5c4TkbhAg.JPEG/05_A%ED%95%84%EB%9F%AC_%EB%B0%B0%EC%84%A0%EC%A0%95%EB%A6%AC.jpg?type=w800"
+    ],
+    "captions": [
+      "그랜저IG 하이브리드 · 그랜저IG 하이브리드 블랙박스 교체, 파인뷰 LX2000 탈거 후 아이나비 Z1 장착 (일산 파주) 작업사진 1",
+      "그랜저IG 하이브리드 · 그랜저IG 하이브리드 블랙박스 교체, 파인뷰 LX2000 탈거 후 아이나비 Z1 장착 (일산 파주) 작업사진 2",
+      "그랜저IG 하이브리드 · 그랜저IG 하이브리드 블랙박스 교체, 파인뷰 LX2000 탈거 후 아이나비 Z1 장착 (일산 파주) 작업사진 3",
+      "그랜저IG 하이브리드 · 그랜저IG 하이브리드 블랙박스 교체, 파인뷰 LX2000 탈거 후 아이나비 Z1 장착 (일산 파주) 작업사진 4",
+      "그랜저IG 하이브리드 · 그랜저IG 하이브리드 블랙박스 교체, 파인뷰 LX2000 탈거 후 아이나비 Z1 장착 (일산 파주) 작업사진 5",
+      "그랜저IG 하이브리드 · 그랜저IG 하이브리드 블랙박스 교체, 파인뷰 LX2000 탈거 후 아이나비 Z1 장착 (일산 파주) 작업사진 6"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224509805027?fromRss=true&trackingCode=rss",
+    "tags": [
+      "그랜저IG 하이브리드",
+      "사이드미러",
+      "그랜저IG,그랜저IG하이브리드,그랜저IG블랙박스,그랜저블랙박스교체,아이나비Z1,아이나비블랙박스,파인뷰LX2000,블랙박스교체,블랙박스배선교체,QHD블랙박스,일산블랙박스,파주블랙박스,고양블랙박스,김포블랙박스,12볼트스토리"
+    ],
+    "source": "naver"
+  },
   {
     "id": "naver-224509464526",
     "date": "2026-12-09",
@@ -8212,69 +8286,6 @@ window.WORKS_DATA = [
     "tags": [
       "그랜저HG",
       "후방카메라"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224458643679",
-    "date": "2026-10-30",
-    "category": "옵틱글래스",
-    "car": "네비게이터",
-    "title": "네비게이터 옵틱글래스 광각미러 장착 / 차량크기에 비해 사각지대 많고 답답한 사이드미러 / 와이드미러로 교체하고 안전운전 하세요 ! [일산 파주 운정 김포 고양",
-    "summary": "2025.10.30. 1년 전 오늘 ] 안녕하세요 12볼트스토리 입니다 작업차량 : 링컨 네비게이터 작업내용 : 옵틱글래스 광각미러 작업시간 : 30~40분 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "description": "2025.10.30. 1년 전 오늘 ] 안녕하세요 12볼트스토리 입니다 작업차량 : 링컨 네비게이터 작업내용 : 옵틱글래스 광각미러 작업시간 : 30~40분 12볼트스토리 채널홈을 폰으로 접속해보세요. 차량길이가 짧지 않은 네비게이터 차량이 입고되었습니다 물론 바디가 길다보니 사각지대는 그만큼 많을 수 밖에 없구요 운전중에 깜짝 놀라는 경험 한번씩은 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 순정 미러 사양 확인",
-      "기존 미러 탈거 후 차종 전용 제품 장착",
-      "장착 후 좌우 시야와 관련 기능 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNTEwMzBfMTEx/MDAxNzYxODExNzg5NzUy.-wCNPlKe0dDertCI0YiBZssJbbzKmhUvuf_iQ8J-h9wg.L5dz6C4clJCw4ivPsyNA4ZIqItszE4HSVWCKJYFPJW0g.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "네비게이터 · 네비게이터 옵틱글래스 광각미러 장착 / 차량크기에 비해 사각지대 많고 답답한 사이드미러 / 와이드미러로 교체하고 안전운전 하세요 ! [일산 파주 운정 김포 고양 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224458643679?fromRss=true&trackingCode=rss",
-    "tags": [
-      "네비게이터",
-      "옵틱글래스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224457946454",
-    "date": "2026-10-29",
-    "category": "사이드미러",
-    "car": "XM3",
-    "title": "일산 XM3 안드로이드 올인원 카나로 알파 프로 장착 | 360도 어라운드뷰 시공 후기 [일산 파주 운정 김포 고양]",
-    "summary": "오늘 소개해 드릴 차량은 르노삼성 XM3 GTe입니다. 기존 순정 오디오를 카나로 안드로이드 올인원으로 교체하고, 차량 주변을 다양한 각도에서 확인할 수 있는 360도 어라운드뷰 시스템까지 함께 장착한 작업입니다.",
-    "description": "오늘 소개해 드릴 차량은 르노삼성 XM3 GTe입니다. 기존 순정 오디오를 카나로 안드로이드 올인원으로 교체하고, 차량 주변을 다양한 각도에서 확인할 수 있는 360도 어라운드뷰 시스템까지 함께 장착한 작업입니다. 단순히 모니터만 커지는 시공이 아니라, 내비게이션과 다양한 안드로이드 앱 활용은 물론 주차 시 주변 확인까지 한 번에 개선할 수 있는 구성입니다. ■ XM3 순정 오디오, 어떤 점이 달라질까요? 시공 전 XM3에는 작은 디스플레이가 적용된 순정 오디오가 장착되어 있었습니다. 기본적인 오디오 기능은 사용할 수 있지만, 스마트폰처럼 다양한 앱을 직접 실행하거나 넓은 화면으로 지도를 확인하기에는 아쉬움이 있는 구성입니다. 이번 작업에서는 기존 오디오를 탈거하고 대화면 카나로 안드로이드 올인원을 장착했습니다.",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjlfMjIx/MDAxNzkzMjU4MDQ4ODYw.Rq7HiOJrspc_lcZG8xlK2_yk_or7KZz9VqU0QdxN_-0g.i2-8r9M1VWHvZJM3twFcdnbNQvAR3xHEmU5KWS4TzmYg.JPEG/KakaoTalk_20261029_093104128_01.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjlfMjQw/MDAxNzkzMjU4MDc0MTA0.7xcBU0b0cQijOuNpTJq8nN73xGfHvBBq67qPaOzyjOEg.y3s3LbW11Ub7vx6K81igNuZPLDI-0kLOQ-r7CdvTv78g.JPEG/KakaoTalk_20261029_093104128_05.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjlfMTIw/MDAxNzkzMjU4MDg1NTU0.Ymt8jeDZWaepavge7AMkcTBA1tRv7oCNE-Z-SteT_zwg.vUDsGWvdAbItnM3iITZjHndm7PsZ5Pjvefvy0rARm34g.JPEG/KakaoTalk_20261029_093104128_06.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjlfMTUx/MDAxNzkzMjU4MDk0MTI4.aLAZ2aE-5zVjOFkw-4AlTeJdTmqGyWBmT6MPflrfyQkg.cjDAmCk9dJkIltEfB99Wif6fHg5oZTfqUEshGXGspUMg.JPEG/KakaoTalk_20261029_093104128_07.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjlfNjMg/MDAxNzkzMjU4MTEwMjcx.HvzuAggsKf-r5hhdjUpFY0VIxJb4WyXfidfgzKV5srkg.duR4QNY8P9MlvYDegKv4v2j0tONfHSNmkPd1faEcVP4g.JPEG/KakaoTalk_20261029_093104128_14.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjlfNjAg/MDAxNzkzMjU4MTI2MjE4.C1-ODtSG2lV0ojrsfS9dWl-49IHB2avBjIXgEMX2KTEg.PKsGDBpFBStWVCP1xI5Phxt0ZN4HmTvPhVrvRos2rRIg.JPEG/KakaoTalk_20261029_093104128_18.jpg?type=w800"
-    ],
-    "captions": [
-      "XM3 · 일산 XM3 안드로이드 올인원 카나로 알파 프로 장착 | 360도 어라운드뷰 시공 후기 [일산 파주 운정 김포 고양] 작업사진 1",
-      "XM3 · 일산 XM3 안드로이드 올인원 카나로 알파 프로 장착 | 360도 어라운드뷰 시공 후기 [일산 파주 운정 김포 고양] 작업사진 2",
-      "XM3 · 일산 XM3 안드로이드 올인원 카나로 알파 프로 장착 | 360도 어라운드뷰 시공 후기 [일산 파주 운정 김포 고양] 작업사진 3",
-      "XM3 · 일산 XM3 안드로이드 올인원 카나로 알파 프로 장착 | 360도 어라운드뷰 시공 후기 [일산 파주 운정 김포 고양] 작업사진 4",
-      "XM3 · 일산 XM3 안드로이드 올인원 카나로 알파 프로 장착 | 360도 어라운드뷰 시공 후기 [일산 파주 운정 김포 고양] 작업사진 5",
-      "XM3 · 일산 XM3 안드로이드 올인원 카나로 알파 프로 장착 | 360도 어라운드뷰 시공 후기 [일산 파주 운정 김포 고양] 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224457946454?fromRss=true&trackingCode=rss",
-    "tags": [
-      "XM3",
-      "사이드미러",
-      "XM3,XM3안드로이드올인원,XM3어라운드뷰,카나로올인원,360도어라운드뷰,XM3튜닝,일산안드로이드올인원,일산어라운드뷰,일산자동차튜닝,12VStory,카나로안드로이드올인원,카나로알파프로,모터스밸류,MV7870"
     ],
     "source": "naver"
   }
