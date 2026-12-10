@@ -1,6 +1,303 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-09 22:41", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-10 13:39", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224510925445",
+    "date": "2026-12-10",
+    "category": "기타작업",
+    "car": "[일산 파주 운정 김포 고양] 신형싼",
+    "title": "[일산 파주 운정 김포 고양] 신형싼타페TM / 튜익스 순정품 / 테일게이트램프 시공",
+    "summary": "2018.12.10. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 싼타페TM 작업내용 : 튜익스 테일게이트 램프 시공 작업시간 : 1시간 테일게이트 램프 작업을 위해 입고된 싼타페TM 차량입니다 색상이 이쁘네요 ^^ 오늘 작업할 제품이구요…",
+    "description": "2018.12.10. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 싼타페TM 작업내용 : 튜익스 테일게이트 램프 시공 작업시간 : 1시간 테일게이트 램프 작업을 위해 입고된 싼타페TM 차량입니다 색상이 이쁘네요 ^^ 오늘 작업할 제품이구요 차종별로 튜익스 순정 튜닝킷으로 나오는 제품인데요 .. 생각보다 시공 퀄리티 만들기가 쉽지 ... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "차종과 요청 작업 사전 확인",
+      "차량 상태에 맞춰 작업 진행",
+      "완료 후 관련 기능을 최종 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxODEyMTBfMTQ2/MDAxNTQ0NDAzNTYwNzA2.nkNVvjTbpTzbVYXL6ljomATzAsBHJsFWtUp8vqh2ji4g.AuOoBFGRfQQTG67nYE6enJvOVQLVwkmHc68CeU-GsQ0g.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "[일산 파주 운정 김포 고양] 신형싼 · [일산 파주 운정 김포 고양] 신형싼타페TM / 튜익스 순정품 / 테일게이트램프 시공 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510925445?fromRss=true&trackingCode=rss",
+    "tags": [
+      "[일산 파주 운정 김포 고양] 신형싼",
+      "기타작업"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510925125",
+    "date": "2026-12-10",
+    "category": "기타작업",
+    "car": "그랜저TG / 뒷범퍼",
+    "title": "그랜저TG / 뒷범퍼 수리후 4채널 후방센서 / 완벽한 장착 / [일산 파주 운정 김포 고양]",
+    "summary": "2020.12.10. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 그랜저TG 작업내용 : 4채널 후방센서 작업시간 : 1시간 후방 사고로 인해 뒷범퍼 교체후 후방센서 장착을 위해 입고된 차량입니다 ~ 범퍼 도색을 어디서 하셨는지...",
+    "description": "2020.12.10. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 그랜저TG 작업내용 : 4채널 후방센서 작업시간 : 1시간 후방 사고로 인해 뒷범퍼 교체후 후방센서 장착을 위해 입고된 차량입니다 ~ 범퍼 도색을 어디서 하셨는지... 사실 마감이 그리 좋지 않은상태이네요 ㅠㅜㅠ 입고된 차량으 뒷부분이구요 센서가 없는 상태라 깔끔?? 해 ... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "차종과 요청 작업 사전 확인",
+      "차량 상태에 맞춰 작업 진행",
+      "완료 후 관련 기능을 최종 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMTBfMjA1/MDAxNjA3NTYyNjAzNzQ3.TB63808A-AFpLkTxEsA6YSiQ9PyEcq0aoeFAUlGmISwg.MKfqco8tRJYJSfBpgvK1R4NpLndi35QoApsCXBpRNUog.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "그랜저TG / 뒷범퍼 · 그랜저TG / 뒷범퍼 수리후 4채널 후방센서 / 완벽한 장착 / [일산 파주 운정 김포 고양] 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510925125?fromRss=true&trackingCode=rss",
+    "tags": [
+      "그랜저TG / 뒷범퍼",
+      "기타작업"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510924854",
+    "date": "2026-12-10",
+    "category": "후방카메라",
+    "car": "아반떼MD",
+    "title": "아반떼MD / 후방카메라 교체 / 기존 카메라 고장으로 인한 / CCD후방카메라 설치 [일산 파주 운정 김포 고양]",
+    "summary": "2020.12.10. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 아반떼MD 작업내용 : CCD후방카메라 교체 장착 작업시간 : 30~40분 후방카메라가 고장난 아반떼MD 차량이 입고되었습니다 차량 연식에 비해 정말 깨끗하게 관리가 잘되었네요 ^…",
+    "description": "2020.12.10. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 아반떼MD 작업내용 : CCD후방카메라 교체 장착 작업시간 : 30~40분 후방카메라가 고장난 아반떼MD 차량이 입고되었습니다 차량 연식에 비해 정말 깨끗하게 관리가 잘되었네요 ^^ 입고된 차량에는 후방카메라가 장착되어 있구요 음.. 외관 상태만 보아서는 크게 문제가 없... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "기존 영상불량 원인과 모니터 입력 확인",
+      "순정 위치를 활용해 카메라 교체 및 배선 정리",
+      "후진 연동과 실제 화면 화질 최종 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMTBfMjkw/MDAxNjA3NTY4Njk3MDgx.kIGxDMumgyaQvZ0fggcZI-ff6Qwo0SbyPmWDBuTBrKAg.MWpLDvb2cvK0H0hfZcc-pVSnqMznia12uXkNUunu5ssg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "아반떼MD · 아반떼MD / 후방카메라 교체 / 기존 카메라 고장으로 인한 / CCD후방카메라 설치 [일산 파주 운정 김포 고양] 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510924854?fromRss=true&trackingCode=rss",
+    "tags": [
+      "아반떼MD",
+      "후방카메라"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510924628",
+    "date": "2026-12-10",
+    "category": "사이드미러",
+    "car": "베라크루즈 / 전동",
+    "title": "베라크루즈 / 전동사이드미러 접힘불량 수리 / 사이드미러 전체교체말고 부분수리로 저렴하게 수리가능합니다 / 사이드미러모터 / 사이드미러 기어 수리 [일산 파주 운",
+    "summary": "2021.12.10. 5년 전 오늘 정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 베라크루즈 작업내용 : 사이드미러수리 작업시간 : 1시간 사이드미러 수리를 위해 갑자기 찾아주신 베라크루즈 차량입니다 다행히도 예약 시간과 겹치지 않아 바로 작업을…",
+    "description": "2021.12.10. 5년 전 오늘 정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 베라크루즈 작업내용 : 사이드미러수리 작업시간 : 1시간 사이드미러 수리를 위해 갑자기 찾아주신 베라크루즈 차량입니다 다행히도 예약 시간과 겹치지 않아 바로 작업을 해드릴수 있었습니다 ㅎㅎ 입고시 차량의 증상입니다 .. 영상에는 운전석만 불량증상이 있는데 고객님께... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTBfMjEx/MDAxNjM5MDk4NTQwNTA1.5KsRteIGLB_KdU18CK2nEboZ1TQkYSELH_QsI8ndPRwg.0QPktxe1yuAKiCXto2GiaLOX8J-Qfo0Lpt1MR7eL7Pkg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "베라크루즈 / 전동 · 베라크루즈 / 전동사이드미러 접힘불량 수리 / 사이드미러 전체교체말고 부분수리로 저렴하게 수리가능합니다 / 사이드미러모터 / 사이드미러 기어 수리 [일산 파주 운 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510924628?fromRss=true&trackingCode=rss",
+    "tags": [
+      "베라크루즈 / 전동",
+      "사이드미러"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510924405",
+    "date": "2026-12-10",
+    "category": "사이드미러",
+    "car": "제네시스 BH",
+    "title": "제네시스BH 사이드미러 폴딩불량 / 사이드미러 부분수리로 저렴하게 수리하세요!! 사이드미러 모터 및 기어교체 / 사이드미러파손 수리[일산 파주 운정 김포 고양]",
+    "summary": "2021.12.10. 5년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 제네시스BH 작업내용 : 사이드미러 부분수리 / 기어교체 작업시간 : 30~40분 사이드미러 수리를 위해 입고된 제네시스BH 차량입니다 사전에 예약 해주시고 방문해주셨답니다 ~~!…",
+    "description": "2021.12.10. 5년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 제네시스BH 작업내용 : 사이드미러 부분수리 / 기어교체 작업시간 : 30~40분 사이드미러 수리를 위해 입고된 제네시스BH 차량입니다 사전에 예약 해주시고 방문해주셨답니다 ~~!! 입고된 차량의 증상을 살펴볼게요 한쪽만 접히고 펴지고 동작이 되죠 ?? 운전석이 고장난게 ... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTBfODIg/MDAxNjM5MDk5NTUwMzEw.66lSjAF017TecOmtqxIkJx-MfA9Mg9T_s6iNpsZyWqYg.NOHE8hAVWRMz4gCPefl6LTvT_zRa8S9sP9fNnLRXPBUg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "제네시스 BH · 제네시스BH 사이드미러 폴딩불량 / 사이드미러 부분수리로 저렴하게 수리하세요!! 사이드미러 모터 및 기어교체 / 사이드미러파손 수리[일산 파주 운정 김포 고양] 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510924405?fromRss=true&trackingCode=rss",
+    "tags": [
+      "제네시스 BH",
+      "사이드미러"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510924213",
+    "date": "2026-12-10",
+    "category": "블랙박스",
+    "car": "폭스바겐",
+    "title": "폭스바겐 폴로 / CCD후방카메라 + 5인치 룸미러 모니터 / 2채널 가성비 블랙박스 RG11 장착으로 안전한 차량 만들기 !! [일산 파주 운정 김포 고양]",
+    "summary": "2021.12.10. 5년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 폭스바겐 폴로 작업내용 : 후방카메라 + 모니터 / 블랙박스 작업시간 : 3시간 후방카메라와 5인치 룸미러 모니터 그리고 블랙박스 장착을 위해 입고된 폭스바겐 폴로 차량입니다 파랑…",
+    "description": "2021.12.10. 5년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 폭스바겐 폴로 작업내용 : 후방카메라 + 모니터 / 블랙박스 작업시간 : 3시간 후방카메라와 5인치 룸미러 모니터 그리고 블랙박스 장착을 위해 입고된 폭스바겐 폴로 차량입니다 파랑파랑한게 색상 참 이쁘네요 ~~ 개인적으로는 골프보다 폴로가 귀여운듯 합니다 ^^ 입고된 차량... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "차량 전원 특성과 장착 위치 확인",
+      "배선 노출을 줄여 순정 느낌으로 정리",
+      "전·후방 영상과 주차녹화 동작 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTBfNDcg/MDAxNjM5MTAwMzcxNzUx.LRPco-lD0rXz7tTxSEt2CeUAcM2XCmguw3Ob_2HNcowg.LR4RYFt3l6kbrjpDXTBjZ0nbjSBrwc2NYMXmuCI8iBcg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "폭스바겐 · 폭스바겐 폴로 / CCD후방카메라 + 5인치 룸미러 모니터 / 2채널 가성비 블랙박스 RG11 장착으로 안전한 차량 만들기 !! [일산 파주 운정 김포 고양] 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510924213?fromRss=true&trackingCode=rss",
+    "tags": [
+      "폭스바겐",
+      "블랙박스"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510924051",
+    "date": "2026-12-10",
+    "category": "사이드미러",
+    "car": "아반떼HD",
+    "title": "아반떼HD 사이드미러 고장 / 접히고 펴지지 않는 사이드미러 폴딩모터만 부분수리로 완벽하게 고쳐드렸습니다 / 저렴하게 수리해서 쓰세요 ! [일산 파주 운정 김포",
+    "summary": "2025.12.10. 1년 전 오늘 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 아반떼HD 작업내용 : 사이드미러 수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요.",
+    "description": "2025.12.10. 1년 전 오늘 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 아반떼HD 작업내용 : 사이드미러 수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 사이드미러 접힘 펴짐 동작이 정상적으로 되지 않는 아반테HD 차량이 사이드미러부분수리를 위해 12볼트스토리를 찾아주셨습니다 . 우선 정확한 수리를 위해 차량의 상태... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTBfMTY3/MDAxNzY1MzMwMDA3MDQ1.wNjWwSnMeo6scB9sUUR5gaJkXKcOQEOj8shdJcGSnawg.wGE79hGZ5PB3P8W51WgrNG7Ql-8xb8GOXgy-vLsqwgog.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "아반떼HD · 아반떼HD 사이드미러 고장 / 접히고 펴지지 않는 사이드미러 폴딩모터만 부분수리로 완벽하게 고쳐드렸습니다 / 저렴하게 수리해서 쓰세요 ! [일산 파주 운정 김포 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510924051?fromRss=true&trackingCode=rss",
+    "tags": [
+      "아반떼HD",
+      "사이드미러"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510923854",
+    "date": "2026-12-10",
+    "category": "후방카메라",
+    "car": "i40 뿌연 순정",
+    "title": "i40 뿌연 순정후방카메라 사제 후방카메라로 교체 / 순정자리에 순정처럼 장착해드렸습니다 ! 순정후방카메라 교체도 12볼트스토리가 잘해요 ! [일산 파주 운",
+    "summary": "2025.12.10. 1년 전 오늘 정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : i40 작업내용 : 순정 후방카메라 교체 작업시간 : 1시간 이내 12볼트스토리 채널홈을 폰으로 접속해보세요.",
+    "description": "2025.12.10. 1년 전 오늘 정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : i40 작업내용 : 순정 후방카메라 교체 작업시간 : 1시간 이내 12볼트스토리 채널홈을 폰으로 접속해보세요. 순정 후방카메라가 선명하지 않고 뿌옇게 나온다고 후방카메라 교체를 위해 예약해 주시고 찾아주셨습니다 우선 입고시 차량의 상태부터 확인해 볼까요 ? 차량에는 순정... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "기존 영상불량 원인과 모니터 입력 확인",
+      "순정 위치를 활용해 카메라 교체 및 배선 정리",
+      "후진 연동과 실제 화면 화질 최종 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTBfMjQ3/MDAxNzY1MzMxMjk1MTkw.hyvoBBKJLkCNdD9HgvC5YUDeG95yEm1KKwPEnoJ_B0Ag.8m0ChCmtnCwLkX284-DYoF6cTnx7iyKcn4faqekfQsEg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "i40 뿌연 순정 · i40 뿌연 순정후방카메라 사제 후방카메라로 교체 / 순정자리에 순정처럼 장착해드렸습니다 ! 순정후방카메라 교체도 12볼트스토리가 잘해요 ! [일산 파주 운 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510923854?fromRss=true&trackingCode=rss",
+    "tags": [
+      "i40 뿌연 순정",
+      "후방카메라"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510923612",
+    "date": "2026-12-10",
+    "category": "기타작업",
+    "car": "스타리아",
+    "title": "스타리아 시트탈거후 계속적으로 반복되는 안전벨트 경고음 소거 하러 오셨어요 ... / 완벽하게 제거하시려면 12볼트스토리로 오세요 ! [일산 파주 운정 김포 고양",
+    "summary": "2025.12.10. 1년 전 오늘 ] 안녕하세요 12볼트스토리 입니다 작업차량 : 스타리아 작업내용 : 시트벨트 경고음 제거 작업시간 : 1시간 이내 12볼트스토리 채널홈을 폰으로 접속해보세요.",
+    "description": "2025.12.10. 1년 전 오늘 ] 안녕하세요 12볼트스토리 입니다 작업차량 : 스타리아 작업내용 : 시트벨트 경고음 제거 작업시간 : 1시간 이내 12볼트스토리 채널홈을 폰으로 접속해보세요. 차박용으로 사용하시는 스타리아 차량에 시트벨트 경고음이 지속되어 제거를 위해 방문해 주셨습니다 스타리아 안전벨트 경고음과 경고등 작업은 완벽한게 중요하... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "차종과 요청 작업 사전 확인",
+      "차량 상태에 맞춰 작업 진행",
+      "완료 후 관련 기능을 최종 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTBfMiAg/MDAxNzY1MzQxNDUzODIw.YJbfjkRdIeHkxV1qBDg76DfHRXgr6zF-9plYQ-DxV-Eg.e-U-6_aNWA3_a_XFqDeJTZBYk8iq37UwZFSNAOMK3Swg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "스타리아 · 스타리아 시트탈거후 계속적으로 반복되는 안전벨트 경고음 소거 하러 오셨어요 ... / 완벽하게 제거하시려면 12볼트스토리로 오세요 ! [일산 파주 운정 김포 고양 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510923612?fromRss=true&trackingCode=rss",
+    "tags": [
+      "스타리아",
+      "기타작업"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510923416",
+    "date": "2026-12-10",
+    "category": "사이드미러",
+    "car": "넥스트 스파크",
+    "title": "쉐보레 넥스트스파크 / 사이드미러 접히다 멈추는 증상으로 부분수리를 위해 방문해 주셨어요 ! / 사이드미러 폴딩모터 교체 [일산 파주 운정 김포 고양]",
+    "summary": "2025.12.10. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 넥스트스파크 작업내용 : 사이드미러 폴딩모터 교체 작업시간 : 30~40분 12볼트스토리 채널홈을 폰으로 접속해보세요.",
+    "description": "2025.12.10. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 넥스트스파크 작업내용 : 사이드미러 폴딩모터 교체 작업시간 : 30~40분 12볼트스토리 채널홈을 폰으로 접속해보세요. 사이드미러가 끝까지 접히지 않고 기어가 파손된듯한 소리가 나는 넥스트스파크 차량이 사이드미러 부분수리를 위해 입고되었습니다 우선 입고된 차량의 상태... 12V STORY | 자동차 전장 전문",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTBfMjY5/MDAxNzY1MzQzMDI2NjEx.tUIdPFIm3lIOdt2k3MLFAfUy2DGtEcrUO2lWFBJeEQ4g.4Do1hz7eJUB9tR5m_GLK9yqzHp5OqxdAhcpsjeNgt-kg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [
+      "넥스트 스파크 · 쉐보레 넥스트스파크 / 사이드미러 접히다 멈추는 증상으로 부분수리를 위해 방문해 주셨어요 ! / 사이드미러 폴딩모터 교체 [일산 파주 운정 김포 고양] 작업사진 1"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510923416?fromRss=true&trackingCode=rss",
+    "tags": [
+      "넥스트 스파크",
+      "사이드미러"
+    ],
+    "source": "naver"
+  },
+  {
+    "id": "naver-224510891906",
+    "date": "2026-12-10",
+    "category": "사이드미러",
+    "car": "자동차",
+    "title": "자동차 비상등 버튼 하나 때문에 전체 부품을 교체한다고요? 실제로 분해해 봤습니다",
+    "summary": "안녕하세요~! 12볼트스토리입니다. ^^ 자동차 비상등 버튼을 눌렀는데 작동하지 않거나 여러 번 눌러야 작동했던 경험이 있으신가요? 버튼 하나가 고장 났으니 버튼만 교체하면 될 것 같지만, 차량에 따라서는 주변 스위치까지 포함된 부품 전체를 교체해야 하는 경우…",
+    "description": "안녕하세요~! 12볼트스토리입니다. ^^ 자동차 비상등 버튼을 눌렀는데 작동하지 않거나 여러 번 눌러야 작동했던 경험이 있으신가요? 버튼 하나가 고장 났으니 버튼만 교체하면 될 것 같지만, 차량에 따라서는 주변 스위치까지 포함된 부품 전체를 교체해야 하는 경우가 있습니다. 멀쩡한 기능이 많은데 비상등 버튼 하나 때문에 전체 부품을 교체해야 한다니 조금 아깝다는 생각이 들기도 합니다. 그렇다면 부분수리는 불가능할까요? 오늘은 실제 기아 스팅어 수리 사례를 통해 알아보겠습니다. ■ 비상등 버튼을 여러 번 눌러야 작동한다면? 비상등 스위치에 문제가 발생하면 다음과 같은 증상이 나타날 수 있습니다.",
+    "points": [
+      "폴딩 불량 증상과 작동 상태 확인",
+      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
+      "조립 후 접힘·펼침 동작 반복 확인"
+    ],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfMiAg/MDAxNzk2ODY2NzI0MzI0.o2MKNxhpIP6By8eFQk8fel2TL9WQthqWWjBMY0HAHOgg.qpRNRYTQdm-3-fE_f2RkPFnQqbYKrB0xGy8IRSSYxQsg.JPEG/00_%EB%8C%80%ED%91%9C%EC%9D%B4%EB%AF%B8%EC%A7%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfMjMy/MDAxNzk2ODY2NzQ2ODI1.JKw7lExYtVE3IYnpJLsUkk_NYUxYJr-uChDzUs6CVo4g.z7SBJqE9DmIdGkeu4fJJTe1cnUiophQZGPVLFIvD10Qg.JPEG/01_%EB%B9%84%EC%83%81%EB%93%B1_%EC%9E%91%EB%8F%99%EC%A0%90%EA%B2%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfOTMg/MDAxNzk2ODY2NzUzMTIz.zyF2cPjmTynTu3aWayEPllN1JagqiQiH0Atb2AO0sokg.3ZnZ_XKuy6swDeTXLJcHGNHiM1g-3KY9YvEl22_AAnUg.JPEG/02_%EC%8A%A4%ED%8C%85%EC%96%B4_%EC%9E%85%EA%B3%A0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfNjYg/MDAxNzk2ODY2NzU3ODU2.WmB58OZUlnuIpaz9qmVy5zqjhcjLoAdWMw4N4gXbHXEg.H7ARdN7iKou7r8421aHuK7AWrv5jsB2nWSO3o-DYzHkg.JPEG/03_%EC%84%BC%ED%84%B0%ED%8E%98%EC%8B%9C%EC%95%84_%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfNDEg/MDAxNzk2ODY2NzY1Nzc2.tj54BH_0nyE5b_iLHTYrzrwz7l6nyWtSEThxLJhu9wwg.ILIy-A1eC4CWT6MkLgVSBcnGcou_EHmVz48BD03ryUgg.JPEG/04_%ED%86%B5%ED%95%A9%EC%8A%A4%EC%9C%84%EC%B9%98_%ED%8C%A8%EB%84%90.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfMTE5/MDAxNzk2ODY2NzY5OTA1._TPJHN8rLjp5pgaVRj1ei0gvX5eOWdaZxFoWIyciID4g.Sv-eFItgf3tKBKtNYEDPKAnUjhnIZUHm7QqBfBeZb_og.JPEG/05_%EB%82%B4%EB%B6%80%ED%9A%8C%EB%A1%9C%EA%B8%B0%ED%8C%90.jpg?type=w800"
+    ],
+    "captions": [
+      "자동차 · 자동차 비상등 버튼 하나 때문에 전체 부품을 교체한다고요? 실제로 분해해 봤습니다 작업사진 1",
+      "자동차 · 자동차 비상등 버튼 하나 때문에 전체 부품을 교체한다고요? 실제로 분해해 봤습니다 작업사진 2",
+      "자동차 · 자동차 비상등 버튼 하나 때문에 전체 부품을 교체한다고요? 실제로 분해해 봤습니다 작업사진 3",
+      "자동차 · 자동차 비상등 버튼 하나 때문에 전체 부품을 교체한다고요? 실제로 분해해 봤습니다 작업사진 4",
+      "자동차 · 자동차 비상등 버튼 하나 때문에 전체 부품을 교체한다고요? 실제로 분해해 봤습니다 작업사진 5",
+      "자동차 · 자동차 비상등 버튼 하나 때문에 전체 부품을 교체한다고요? 실제로 분해해 봤습니다 작업사진 6"
+    ],
+    "blog": "https://blog.naver.com/uh2816/224510891906?fromRss=true&trackingCode=rss",
+    "tags": [
+      "자동차",
+      "사이드미러",
+      "자동차비상등,비상등버튼고장,비상등스위치,비상등안켜짐,비상등접촉불량,스팅어비상등,비상등부분수리,자동차부분수리,자동차관리,자동차상식,자동차전장,12볼트스토리"
+    ],
+    "source": "naver"
+  },
   {
     "id": "naver-224509919075",
     "date": "2026-12-09",
@@ -7978,314 +8275,6 @@ window.WORKS_DATA = [
     "tags": [
       "K7하이브리드 / 유라이브",
       "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224461002530",
-    "date": "2026-11-01",
-    "category": "블랙박스",
-    "car": "그랜드카니발 / 뉴카니발 / 2채널",
-    "title": "[일산 파주 운정 김포 고양]그랜드카니발 / 뉴카니발 / 2채널 블랙박스 교체 / 파인뷰 LX2000 / FHD+FHD 32G",
-    "summary": "2019.11.1. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 뉴카니발 9인승 숏바디 작업내용 : 블랙박스 교체 작업시간 : 40분 기존 유라이브 알바트로스 제품이 장착된 뉴카니발 차량이 블랙박스 교체를 위해 입고되었습니다 블랙박스가 꺼졌다 켜…",
-    "description": "2019.11.1. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 뉴카니발 9인승 숏바디 작업내용 : 블랙박스 교체 작업시간 : 40분 기존 유라이브 알바트로스 제품이 장착된 뉴카니발 차량이 블랙박스 교체를 위해 입고되었습니다 블랙박스가 꺼졌다 켜졌다를 반복해서 불안한 마음에 결정하셨다고 하십니다 오늘 장착될 제품은 파인뷰 LX20... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTExMDFfNTkg/MDAxNTcyNTc0MzM5MTc2._Vt-C5pykBK_x9we1EnGh_Py7g0iOkrVbzOXk_WzuFUg.bLDxjaj60fpsTeIXK6VibVJC1rDDJkNAhh3ZP1t5el8g.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "그랜드카니발 / 뉴카니발 / 2채널 · [일산 파주 운정 김포 고양]그랜드카니발 / 뉴카니발 / 2채널 블랙박스 교체 / 파인뷰 LX2000 / FHD+FHD 32G 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224461002530?fromRss=true&trackingCode=rss",
-    "tags": [
-      "그랜드카니발 / 뉴카니발 / 2채널",
-      "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224461002423",
-    "date": "2026-11-01",
-    "category": "후방카메라",
-    "car": "폭스바겐",
-    "title": "폭스바겐 폴로 / 룸미러 모니터 + CCD후방카메라 / 넓은 화각 / 뛰어난 야간화질 까지 / 가성비 최고 !! [일산 파주 운정 김포 고양]",
-    "summary": "2021.11.1. 5년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 폭스바겐 폴로 작업내용 : 후방카메라 + 룸미러모니터 작업시간 : 1시간 30분 후방카메라 장착을 위해 입고된 폭스바겐 폴로 차량입니다 오늘 차량의 경우 별도의 모니터가 없어서 룸미…",
-    "description": "2021.11.1. 5년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 폭스바겐 폴로 작업내용 : 후방카메라 + 룸미러모니터 작업시간 : 1시간 30분 후방카메라 장착을 위해 입고된 폭스바겐 폴로 차량입니다 오늘 차량의 경우 별도의 모니터가 없어서 룸미러타입의 5인치 모니터가 함께 시공됩니다 후방카메라 장착위치는 요기에 번호판 위쪽으로 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "기존 영상불량 원인과 모니터 입력 확인",
-      "순정 위치를 활용해 카메라 교체 및 배선 정리",
-      "후진 연동과 실제 화면 화질 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMTExMDFfMjI4/MDAxNjM1NzM1MjA3MDIx.kYdkNsxiIJiK19ieTKxTD792dm9F04AIzyMZHpPIAyQg.KgLdJGqMTk9NimW-4mh49JB0-bTuel4CoCDqaK3GwAYg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "폭스바겐 · 폭스바겐 폴로 / 룸미러 모니터 + CCD후방카메라 / 넓은 화각 / 뛰어난 야간화질 까지 / 가성비 최고 !! [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224461002423?fromRss=true&trackingCode=rss",
-    "tags": [
-      "폭스바겐",
-      "후방카메라"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224461002323",
-    "date": "2026-11-01",
-    "category": "후방카메라",
-    "car": "뉴 SM5 / 하제엠텍 네비게이션 고장으로",
-    "title": "뉴 SM5 / 하제엠텍 네비게이션 고장으로 교체 / 저렴한 모델로 기존후방카메라 연동 / 최저 비용으로 교체 [일산 파주 운정 김포 고양]",
-    "summary": "2023.11.1. 3년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 뉴SM5 작업내용 : 네비게이션 교체 작업시간 : 1시간 30분 네비게이션 고장으로 인해 교체를 하시고자 방문 해주셨습니다 우선 차량에 있는 네비게이션을 볼까요 ??",
-    "description": "2023.11.1. 3년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 뉴SM5 작업내용 : 네비게이션 교체 작업시간 : 1시간 30분 네비게이션 고장으로 인해 교체를 하시고자 방문 해주셨습니다 우선 차량에 있는 네비게이션을 볼까요 ?? 입고시 차량에 장착된 모델입니다 하제엠텍 제품으로 전용으로 나온모델입니다 .. 여기에 네비게이션 교체는 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "기존 영상불량 원인과 모니터 입력 확인",
-      "순정 위치를 활용해 카메라 교체 및 배선 정리",
-      "후진 연동과 실제 화면 화질 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMzExMDFfMzkg/MDAxNjk4ODA5MzA0ODA2.xs194YPjqYWbmCudAiItSIr394D2XxNmKQjMJPd17uYg.KsVFweQX6n-2XIgTQHGps65uB3CIXC2Jfxj5TBY3FU8g.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
-    ],
-    "captions": [
-      "뉴 SM5 / 하제엠텍 네비게이션 고장으로 · 뉴 SM5 / 하제엠텍 네비게이션 고장으로 교체 / 저렴한 모델로 기존후방카메라 연동 / 최저 비용으로 교체 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224461002323?fromRss=true&trackingCode=rss",
-    "tags": [
-      "뉴 SM5 / 하제엠텍 네비게이션 고장으로",
-      "후방카메라"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224459995825",
-    "date": "2026-10-31",
-    "category": "사이드미러",
-    "car": "YF쏘나타",
-    "title": "YF쏘나타 사이드미러 폴딩불량 수리 | 접히지 않는 백미러, 폴딩기어 부분수리로 해결 [일산 파주 운정 김포 고양]",
-    "summary": "YF쏘나타 사이드미러 폴딩불량 수리 | 접히지 않는 백미러, 폴딩기어 부분수리 안녕하세요. 경기도 고양시 일산서구 자동차 전장 전문점 12V Story입니다. 오늘 소개해 드릴 작업은 현대 YF쏘나타의 사이드미러 폴딩불량 부분수리 사례입니다.",
-    "description": "YF쏘나타 사이드미러 폴딩불량 수리 | 접히지 않는 백미러, 폴딩기어 부분수리 안녕하세요. 경기도 고양시 일산서구 자동차 전장 전문점 12V Story입니다. 오늘 소개해 드릴 작업은 현대 YF쏘나타의 사이드미러 폴딩불량 부분수리 사례입니다. 사이드미러는 주차하거나 좁은 공간을 통과할 때 자주 사용하는 편의장치인데요. 어느 날 갑자기 사이드미러가 접히지 않거나, 접히는 도중 멈추거나, 모터 소리만 나면서 움직이지 않는 증상이 발생할 수 있습니다. 이러한 증상은 폴딩모터 자체의 문제일 수도 있지만, 내부 기어의 마모나 파손으로 발생하는 경우도 있습니다. 이번 YF쏘나타는 사이드미러 내부 폴딩기어를 확인하고 손상된 부분을 중심으로 수리를 진행한 사례입니다.",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTU4/MDAxNzkzNDE1NjMzNjAy.gJ2mjyYnlzhTRW42yFBhhvp_Hu6JHhY3UkT7mw_0C7Ag.-FC86Q9WbYjAQQ5GDko-pzM7McNSV_y8fpbnYGD65Ysg.JPEG/KakaoTalk_20261031_101805743_01.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfOTMg/MDAxNzkzNDE1NjQ0Mjk1.rWsvKQrYqE8rdydNlI0aD57lagkuehg3JrWkJFYhH6kg.xrZqhMjr8RTQvn3dItMNdShF5gySqPDGBQKK2si-un4g.JPEG/KakaoTalk_20261031_101805743.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTE3/MDAxNzkzNDE1OTE3MDg1.AarWCf6S4HUUc4LUHD-KRL4dCDhA4HihLyow2IMOHngg.5IyYnMnIsPiG9xiom7sFfvtnboWJEuTPSeqiS1sz09Yg.JPEG/KakaoTalk_20261031_101805743_02.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNjkg/MDAxNzkzNDE1OTMxMzI4.6JRgQQMNZLJh8ROFxRyzs5SDF9hX4NcHnNuf6pbHaCwg._LxJJPdv9ftF7-_9HiOgri0hT3u537Tx5HFerXYJ3sQg.JPEG/KakaoTalk_20261031_101805743_05.jpg?type=w400",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMjEz/MDAxNzkzNDE1OTMxMzU5.3IBILeUW4lghWYzPR2QVTmtrSzjxUKMig7QDyG83WVYg.h9bEemP96RUG1St1zfhMDdNdijg09NEVIzNRgCg3jZcg.JPEG/KakaoTalk_20261031_101805743_03.jpg?type=w400",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNjUg/MDAxNzkzNDE1OTQxNTY1.SgneA6FTgNARQGQITPhhMJXp8ugmWM4-_IR02hhL7D0g.2Tca1GcLEZmtBh3X6tVN0V9e5y6wHYQI7VjbkPbOhB0g.JPEG/KakaoTalk_20261031_101805743_06.jpg?type=w800"
-    ],
-    "captions": [
-      "YF쏘나타 · YF쏘나타 사이드미러 폴딩불량 수리 | 접히지 않는 백미러, 폴딩기어 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 1",
-      "YF쏘나타 · YF쏘나타 사이드미러 폴딩불량 수리 | 접히지 않는 백미러, 폴딩기어 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 2",
-      "YF쏘나타 · YF쏘나타 사이드미러 폴딩불량 수리 | 접히지 않는 백미러, 폴딩기어 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 3",
-      "YF쏘나타 · YF쏘나타 사이드미러 폴딩불량 수리 | 접히지 않는 백미러, 폴딩기어 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 4",
-      "YF쏘나타 · YF쏘나타 사이드미러 폴딩불량 수리 | 접히지 않는 백미러, 폴딩기어 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 5",
-      "YF쏘나타 · YF쏘나타 사이드미러 폴딩불량 수리 | 접히지 않는 백미러, 폴딩기어 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224459995825?fromRss=true&trackingCode=rss",
-    "tags": [
-      "YF쏘나타",
-      "사이드미러",
-      "YF쏘나타,YF소나타,YF쏘나타사이드미러,YF쏘나타사이드미러수리,YF쏘나타폴딩불량,쏘나타사이드미러수리,사이드미러수리,사이드미러폴딩불량,사이드미러안접힘,백미러수리,백미러폴딩불량,폴딩기어수리,폴딩기어부분수리,사이드미러부분수리,자동차사이드미러,고양시사이드미러수리,일산사이드미러수리,일산자동차수리,고양시자동차전장,일산자동차전장,12VStory"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224459933053",
-    "date": "2026-10-31",
-    "category": "기타작업",
-    "car": "[일산 파주 운정 김포 고양] 그랜져",
-    "title": "[일산 파주 운정 김포 고양] 그랜져HG / 카비스 후측방감지기 / 측후방감지기 / BSA / BSD / BSW / 사각지대 감지 시스템 시공",
-    "summary": "2018.10.31. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 그랜저HG 작업내용 : 카비스 측후방감지기 / BSA / BSD / BSW 작업시간 : 2시간 30분 측후방 감지기 작업을 위해 입고된 그랜져 차량입니다 오늘 작업은 사각지대…",
-    "description": "2018.10.31. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 그랜저HG 작업내용 : 카비스 측후방감지기 / BSA / BSD / BSW 작업시간 : 2시간 30분 측후방 감지기 작업을 위해 입고된 그랜져 차량입니다 오늘 작업은 사각지대 물체를 감지해서 위험을 알려주는 BSA작업이구요 카비스 버젼 2.0 제품을 사용합니다 입고시 차... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODEwMzFfNTQg/MDAxNTQwOTc3ODAwODA3.WS_klKIPk9X6s2L5gkRzyjYgRFTYd_JUclpGZSIfvC8g.3_ikFFPI6aDsILzefN8pysK6EETnHofaPnQVNn-RMYMg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양] 그랜져 · [일산 파주 운정 김포 고양] 그랜져HG / 카비스 후측방감지기 / 측후방감지기 / BSA / BSD / BSW / 사각지대 감지 시스템 시공 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224459933053?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양] 그랜져",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224459932933",
-    "date": "2026-10-31",
-    "category": "블랙박스",
-    "car": "[일산 파주 운정 김포 고양] 스포티",
-    "title": "[일산 파주 운정 김포 고양] 스포티지 QL 더볼드 / 꼼꼼한 신차검수 / 썬팅 / 2채널 블랙박스 / 지넷 H2 / 브렌톤 엠블럼 시공",
-    "summary": "2019.10.31. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 스포티지 더볼드 작업내용 : 신차검수 / 썬팅 / 블랙박스 / 엠블럼 작업시간 : 4시간 신차검수패키지를 위해 입고된 차량이구요 기본작업으로 실용적인 패키지를 선택하셨습니다 ~~…",
-    "description": "2019.10.31. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 스포티지 더볼드 작업내용 : 신차검수 / 썬팅 / 블랙박스 / 엠블럼 작업시간 : 4시간 신차검수패키지를 위해 입고된 차량이구요 기본작업으로 실용적인 패키지를 선택하셨습니다 ~~ 차량은 전체적으로 이상없어 보이구요 다음은 눈에 보이지 않는 내부를 확인해볼게요 차량진단... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTEwMzFfMjkw/MDAxNTcyNDg3ODU4ODEw.39e5hjcqm-ESQKYD0rCYO8qibPXjzUtR_DEiNpFPKe4g.DbeTH3C-T0M2irYpJ7d-sEk8K3F0mdTkbq3OQd4mu8Ag.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양] 스포티 · [일산 파주 운정 김포 고양] 스포티지 QL 더볼드 / 꼼꼼한 신차검수 / 썬팅 / 2채널 블랙박스 / 지넷 H2 / 브렌톤 엠블럼 시공 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224459932933?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양] 스포티",
-      "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224459932851",
-    "date": "2026-10-31",
-    "category": "사이드미러",
-    "car": "쉐보레 윈스톰",
-    "title": "쉐보레 윈스톰 / 사이드미러 폴딩불량 / 접힘펴짐 안되는 사이드미러 / 저렴하게 수리가능합니다 ! / 사이드미러폴딩모터 및 기어 교체 [일산 파주 운정 김포 고양",
-    "summary": "2024.10.31. 2년 전 오늘 ] 안녕하세요 12볼트스토리 입니다 작업차량 : 윈스톰 작업내용 : 사이드미러 수리 작업시간 : 30분 사이드미러가 접히지 않고 소리만 나는 증상으로 수리를 위해 입고된 윈스톰 차량입니다 우선 증상은 이러합니다 ..",
-    "description": "2024.10.31. 2년 전 오늘 ] 안녕하세요 12볼트스토리 입니다 작업차량 : 윈스톰 작업내용 : 사이드미러 수리 작업시간 : 30분 사이드미러가 접히지 않고 소리만 나는 증상으로 수리를 위해 입고된 윈스톰 차량입니다 우선 증상은 이러합니다 .. 소리만 나고 아무런 반응이 없어요 .. 예상되는 증상이 있습니다 !!! 수리를 위해 사이드미러를 탈거해야... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDEwMzFfMjAx/MDAxNzMwMzQ0Njk0Mjcx.l7w9HXvd0oBk5nwkCTNkyt3PsE3BlgZceq8a2CHo9xkg.j3lnWaGGruj4GIrAV5p5-vhHIjSPEq-BeA0nbaw5JKEg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "쉐보레 윈스톰 · 쉐보레 윈스톰 / 사이드미러 폴딩불량 / 접힘펴짐 안되는 사이드미러 / 저렴하게 수리가능합니다 ! / 사이드미러폴딩모터 및 기어 교체 [일산 파주 운정 김포 고양 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224459932851?fromRss=true&trackingCode=rss",
-    "tags": [
-      "쉐보레 윈스톰",
-      "사이드미러"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224458941547",
-    "date": "2026-10-30",
-    "category": "전장수리",
-    "car": "스팅어",
-    "title": "기아 스팅어 비상등 스위치 접촉불량 수리｜전체 교체 대신 부분수리로 해결 [일산 파주 운정 김포 고양]",
-    "summary": "오늘 소개해 드릴 작업은 기아 스팅어 차량의 비상등 스위치 접촉불량 부분수리 사례입니다. 자동차 비상등은 긴급 정차나 돌발 상황에서 주변 차량에 위험을 알리는 중요한 안전장치입니다.",
-    "description": "오늘 소개해 드릴 작업은 기아 스팅어 차량의 비상등 스위치 접촉불량 부분수리 사례입니다. 자동차 비상등은 긴급 정차나 돌발 상황에서 주변 차량에 위험을 알리는 중요한 안전장치입니다. 그런데 비상등 버튼을 눌렀을 때 반응이 일정하지 않거나 여러 번 눌러야 작동한다면 스위치 접촉불량을 의심해 볼 수 있습니다. 이번에 입고된 스팅어는 비상등 스위치 접촉불량 문제로 수리를 진행했습니다. 작업차량 : 스팅어 작업내용 : 비상등 스위치 부분수리 작업시간 : 1시간 12볼트스토리 채널홈을 폰으로 접속해보세요. ■ 스팅어 비상등 스위치, 왜 접촉불량이 발생할까요? 비상등 스위치는 운전자가 반복적으로 사용하는 부품입니다.",
-    "points": [
-      "불량 증상 재현 후 원인 구간 확인",
-      "필요 부품 또는 회로를 부분수리",
-      "조립 후 기능을 반복 테스트해 마무리"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzBfMTkz/MDAxNzkzMzMyNjQwNjcw.KQ6J72gqGp8_k5GWSu01sIjO2C7dnR17pDiHpz0cbMkg.tfCHRtFUNbjML01VOlGUgWB_EuOJCCWbTiaHF_mEdSwg.JPEG/KakaoTalk_20261030_124050893_01.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzBfMjgg/MDAxNzkzMzMyNzgzMjg3.sGADUNlKo2DlU5WWNada6-UXZxqrrdyqocaTQA-cZg4g.ZpJVVYTIQsq0GJ18RaRNdhZcDreNKU9Alfqb9vECr40g.JPEG/KakaoTalk_20261030_124050893_02.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzBfMTUz/MDAxNzkzMzMyNzkzNjk1.xFCAe8ZmSkFMfLs6HTMfX0kz0PyUJ7LOyYHVPAl__Usg.IZtI9R-DijfcufffWvpzeSvsn_-qrJnKGPm2yih6EJ4g.JPEG/KakaoTalk_20261030_124050893_03.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzBfMTAz/MDAxNzkzMzMyODA0OTQ1.xErGSR1_4IYPdnpibaOZCr6JEf9puoQ3N5AiBK7BSN8g.gFN1ia3dhd1FH0RlhCyAo_j8FuLoCLwIclk3MZSqSLAg.JPEG/KakaoTalk_20261030_124050893_04.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzBfMjYx/MDAxNzkzMzMyODA3NjE0._SqPUpf0UmOaodpxnmpMCZJ1b5DM2ulXI-OCQ1cKo4og.W1p2hOrCsiTh8xykm-TxrfMPgBO0qh-Jy_OVQ3PVcEog.JPEG/KakaoTalk_20261030_124050893_05.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzBfMTk2/MDAxNzkzMzMyOTE4NjM3.ZvwW8hhUmT4rTEJ0JdeJimtYtE5u_Ixv9-JeYJZFOAsg.v2HOmib2glfjIaG6nowdB8OypzVLcDbgk3chevIehD4g.JPEG/KakaoTalk_20261030_124050893.jpg?type=w800"
-    ],
-    "captions": [
-      "스팅어 · 기아 스팅어 비상등 스위치 접촉불량 수리｜전체 교체 대신 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 1",
-      "스팅어 · 기아 스팅어 비상등 스위치 접촉불량 수리｜전체 교체 대신 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 2",
-      "스팅어 · 기아 스팅어 비상등 스위치 접촉불량 수리｜전체 교체 대신 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 3",
-      "스팅어 · 기아 스팅어 비상등 스위치 접촉불량 수리｜전체 교체 대신 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 4",
-      "스팅어 · 기아 스팅어 비상등 스위치 접촉불량 수리｜전체 교체 대신 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 5",
-      "스팅어 · 기아 스팅어 비상등 스위치 접촉불량 수리｜전체 교체 대신 부분수리로 해결 [일산 파주 운정 김포 고양] 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224458941547?fromRss=true&trackingCode=rss",
-    "tags": [
-      "스팅어",
-      "전장수리",
-      "스팅어,기아스팅어,스팅어수리,스팅어비상등,스팅어비상등스위치,스팅어비상등고장,스팅어스위치수리,비상등스위치고장,비상등접촉불량,비상등수리,자동차스위치수리,자동차전장수리,스위치부분수리,센터페시아탈거,스팅어정비,일산자동차수리,일산전장수리,고양시자동차수리,일산서구자동차수리,12V스토리,12VStory"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224458644069",
-    "date": "2026-10-30",
-    "category": "기타작업",
-    "car": "[일산 파주 운정 김포 고양] 201",
-    "title": "[일산 파주 운정 김포 고양] 2018년식 더뉴레이 전용 / 카비스 측후방감지기 Ver2 / BSA / BSD / BSW 시공",
-    "summary": "2018.10.30. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 2018년식 더뉴레이 작업내용 : 카비스 측후방감지기 BSA 작업시간 : 2시간 30분작업을 위해 입고된 따끈한 더뉴레이 차량입니다 2018년식 출고후 300km 주행하셨네요…",
-    "description": "2018.10.30. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 2018년식 더뉴레이 작업내용 : 카비스 측후방감지기 BSA 작업시간 : 2시간 30분작업을 위해 입고된 따끈한 더뉴레이 차량입니다 2018년식 출고후 300km 주행하셨네요 입고당시 차량의 순정 범퍼 부분입니다 저 좁은 공간속에 자리잡아 타공을 진행해야겠죠 ?? 범퍼에 정확... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODEwMzBfMjMy/MDAxNTQwODkzNDE4NjQx.G1sC5BnoYRqlvTh1bzJEPlyhNO3NH3mNjMQlfcSAaZ8g.0f_-DUOqlbQdTqLUDxeFVGIHRfHYMRFzgjtF87URZ74g.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양] 201 · [일산 파주 운정 김포 고양] 2018년식 더뉴레이 전용 / 카비스 측후방감지기 Ver2 / BSA / BSD / BSW 시공 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224458644069?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양] 201",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224458643923",
-    "date": "2026-10-30",
-    "category": "기타작업",
-    "car": "[일산 파주 운정 김포 고양]스포티지",
-    "title": "[일산 파주 운정 김포 고양]스포티지 더볼드 / 순정네비게이션 / 주행중DMB락프리 / 주행중 동영상 락해제 / 핸들리모콘 연동",
-    "summary": "2019.10.30. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 스포티지 더볼드 작업내용 : 주행중 DMB락해제 / 동영상 락프리 작업시간 : 40분 주행중 동영상이 나오지 않아 불편하시다며 DMB락해제 작업을 위해 입고해주셨습니다 작업전 차량…",
-    "description": "2019.10.30. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 스포티지 더볼드 작업내용 : 주행중 DMB락해제 / 동영상 락프리 작업시간 : 40분 주행중 동영상이 나오지 않아 불편하시다며 DMB락해제 작업을 위해 입고해주셨습니다 작업전 차량의 순정상태 동작이구요 기어P단에서는 DMB가 잘 나오네요 ~~ 순정 상태에서 D단에 넣... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTEwMzBfMTc4/MDAxNTcyNDAxNTE5OTM0.ATTBB2EIGVK3zgyJTbGgPzS4egxu3e9jw9U0lW1ki5og.Rgk-xVZw5CAWsknYq0_c7UxwwWo80l3q-ZNaFzCugAog.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양]스포티지 · [일산 파주 운정 김포 고양]스포티지 더볼드 / 순정네비게이션 / 주행중DMB락프리 / 주행중 동영상 락해제 / 핸들리모콘 연동 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224458643923?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양]스포티지",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224458643797",
-    "date": "2026-10-30",
-    "category": "후방카메라",
-    "car": "그랜저HG",
-    "title": "그랜저 HG / 파인드라이브 BF200 / 메인보드 고장 / 파인드라이브 몬스터8 + CCD 후방카메라 교체 [일산 파주 운정 김포 고양]",
-    "summary": "2020.10.30. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 그랜저HG 작업내용 : 네비게이션 및 후방카메라 교체 작업시간 : 2시간 네비게이션 전원이 들어오지 않아 문의주시고 점검차 방문해 주신 그랜저 HG 차량입니다 파인드라이브 단말기가…",
-    "description": "2020.10.30. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 그랜저HG 작업내용 : 네비게이션 및 후방카메라 교체 작업시간 : 2시간 네비게이션 전원이 들어오지 않아 문의주시고 점검차 방문해 주신 그랜저 HG 차량입니다 파인드라이브 단말기가 매립되어 있다고 하시는데 .. 증상을 보니 느낌적인 느낌으로 파인드라이브 BF 200 제... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "기존 영상불량 원인과 모니터 입력 확인",
-      "순정 위치를 활용해 카메라 교체 및 배선 정리",
-      "후진 연동과 실제 화면 화질 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMDEwMzBfMTcw/MDAxNjA0MDM2MjQ1NDAx.nnpz9x96umMpG7-PDF8M1k86RvMO16UC6Z8DjxIjbOwg.UMdrBGQDCQwQX7nEjc0i2knBSuS-dplyNUoHtu-KKYAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "그랜저HG · 그랜저 HG / 파인드라이브 BF200 / 메인보드 고장 / 파인드라이브 몬스터8 + CCD 후방카메라 교체 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224458643797?fromRss=true&trackingCode=rss",
-    "tags": [
-      "그랜저HG",
-      "후방카메라"
     ],
     "source": "naver"
   }
