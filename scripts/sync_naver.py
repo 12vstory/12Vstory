@@ -158,20 +158,71 @@ def is_content_image(url: str) -> bool:
     u = (host+p.path).lower()
     return not any(x in u for x in ('profile','blogpf','sticker','emoticon','favicon','banner','/map/','/logo','/icon')) and not p.path.lower().endswith('.svg')
 
+def image_url(img) -> str:
+    for attr in ('data-lazy-src', 'data-src', 'data-original', 'src'):
+        u = normalize_image_url(img.get(attr, ''))
+        if is_content_image(u):
+            return u
+    return ''
+
+
+def image_key(url: str) -> tuple[str, str]:
+    p = urlparse(url)
+    return p.netloc.lower(), p.path
+
+
 def collect_images(container) -> list[str]:
     urls, seen = [], set()
     for img in container.find_all('img'):
-        for attr in ('data-lazy-src','data-src','data-original','src'):
-            u = normalize_image_url(img.get(attr,''))
-            if not is_content_image(u):
-                continue
-            p = urlparse(u)
-            key = (p.netloc.lower(),p.path)
-            if key not in seen:
-                seen.add(key)
-                urls.append(u)
-            break
+        u = image_url(img)
+        if u and image_key(u) not in seen:
+            seen.add(image_key(u))
+            urls.append(u)
     return urls[:MAX_IMAGES_PER_POST]
+
+
+def ordered_blocks(container, title: str) -> list[dict]:
+    """원문 DOM 순서대로 텍스트/이미지 블록만 추출. HTML 자체는 저장하지 않는다."""
+    from bs4 import NavigableString, Tag, Comment
+    blocks, buf, seen = [], [], set()
+    boundary = {'p','div','section','article','blockquote','li','ul','ol','h1','h2','h3','h4','h5','h6','figure','tr','td','table','br'}
+    skipped = {'script','style','noscript','iframe','video','audio','svg','button','figcaption'}
+    skip_classes = {'se-oglink','se-module-oglink','se-module-map','se-section-map','se-sticker','se-module-sticker','se-section-documentTitle','se-section-video','se-module-video','se-section-oglink','se-section-sticker','se-caption','se-module-caption','se-image-caption','se-section-file','se-module-file'}
+    def flush():
+        if not buf:
+            return
+        raw = ''.join(buf); buf.clear()
+        text = meaningful_text(raw, title)
+        if text:
+            blocks.append({'type':'text','text':text})
+    def walk(node):
+        if isinstance(node, Comment):
+            return
+        if isinstance(node, NavigableString):
+            buf.append(str(node)); return
+        if not isinstance(node, Tag):
+            return
+        classes = set(node.get('class', []))
+        if node.name in skipped or classes & skip_classes or node.has_attr('hidden') or node.get('aria-hidden') == 'true':
+            return
+        if node.name == 'img':
+            u = image_url(node)
+            if u and image_key(u) not in seen and len(seen) < MAX_IMAGES_PER_POST:
+                flush(); seen.add(image_key(u))
+                blocks.append({'type':'image','src':u})
+            return
+        is_boundary = node.name in boundary
+        if is_boundary:
+            flush()
+        for child in node.children:
+            walk(child)
+        if is_boundary:
+            flush()
+    walk(container); flush()
+    # 단순 장식 이미지/빈 본문만 있는 경우 기존 상세페이지 방식을 사용한다.
+    if not seen or not any(b['type']=='text' for b in blocks):
+        return []
+    return blocks
 
 def extract_images_from_html(raw_html: str) -> list[str]:
     return collect_images(BeautifulSoup(raw_html or '', 'html.parser'))
@@ -183,7 +234,7 @@ def parse_log_no(link: str) -> str:
     m = re.search(r'[?&]logNo=(\d+)', link or '')
     return m.group(1) if m else ''
 
-def fetch_post_details(link: str, rss_description: str) -> tuple[str,list[str],str]:
+def fetch_post_details(link: str, rss_description: str, title: str = '') -> tuple[str,list[str],str,list[dict]]:
     fallback_text = post_text(rss_description or '')
     fallback_images = extract_images_from_html(rss_description)
     log_no = parse_log_no(link)
@@ -198,17 +249,18 @@ def fetch_post_details(link: str, rss_description: str) -> tuple[str,list[str],s
             container = soup.select_one('.se-main-container') or soup.select_one('#postViewArea') or soup.select_one('.se_component_wrap') or soup.select_one('article')
             if container is None:
                 continue
-            imgs = collect_images(container)
+            blocks = ordered_blocks(container, title)
+            imgs = [b['src'] for b in blocks if b['type']=='image'] if blocks else collect_images(container)
             text = post_text(container)
             if not imgs:
                 og = soup.find('meta',attrs={'property':'og:image'})
                 u = normalize_image_url(og.get('content','')) if og else ''
                 imgs = fallback_images or ([u] if is_content_image(u) else [])
             if len(clean_text(text)) >= 35:
-                return text, imgs[:MAX_IMAGES_PER_POST], 'html'
+                return text, imgs[:MAX_IMAGES_PER_POST], 'html', blocks
         except Exception as exc:
             print(f'[warn] 포스트 상세 읽기 실패 {url}: {exc}',file=sys.stderr)
-    return fallback_text, fallback_images[:MAX_IMAGES_PER_POST], 'rss'
+    return fallback_text, fallback_images[:MAX_IMAGES_PER_POST], 'rss', []
 
 def title_categories(title: str) -> list[tuple[int,int,str]]:
     t = norm(title)
@@ -401,7 +453,7 @@ def load_history() -> list[dict]:
 
 def create_work(item: dict) -> dict:
     title=item['title'] or '12V STORY 작업사례';link=item['link']
-    body,images,quality=fetch_post_details(link,item.get('description',''))
+    body,images,quality,blocks=fetch_post_details(link,item.get('description',''),title)
     category=classify(title,body)
     summary,description=build_summary(title,body,category)
     car=extract_car(title,category)
@@ -410,7 +462,7 @@ def create_work(item: dict) -> dict:
         t=clean_text(t).lstrip('#')
         if t and t not in tags:
             tags.append(t)
-    return {'id':make_id(link),'date':date_iso(item.get('pubDate','')),'category':category,'car':car,'title':title,'summary':summary,'description':description,'points':[], 'images':images,'captions':[f'{car} · {title} 작업사진 {i+1}' for i in range(len(images))],'blog':link,'tags':tags[:8],'source':'naver','contentSource':quality}
+    return {'id':make_id(link),'date':date_iso(item.get('pubDate','')),'category':category,'car':car,'title':title,'summary':summary,'description':description,'points':[], 'images':images,'captions':[], 'contentBlocks':blocks,'blog':link,'tags':tags[:8],'source':'naver','contentSource':quality}
 
 def correct_old_category(w: dict) -> dict:
     # RSS에서 빠진 글은 재수집하지 않는다. 명확한 제목 분류 오류만 수정한다.
@@ -436,6 +488,17 @@ def merge_history(old: list[dict],fresh: list[dict]) -> list[dict]:
     for w in fresh:
         prev=merged.get(w['id'],{});w=dict(w)
         if prev:
+            # 원문 차단 또는 부분 수집 때 이전 순서 데이터까지 함께 보호한다.
+            prev_blocks=prev.get('contentBlocks') or []
+            old_count=len(prev.get('images') or [])
+            new_count=len(w.get('images') or [])
+            if prev_blocks and (not w.get('contentBlocks') or new_count<old_count):
+                for key in ('contentBlocks','images','captions','description','summary','contentSource'):
+                    if key in prev:
+                        w[key]=prev[key]
+            elif new_count<old_count:
+                # 이전 이미지가 더 많지만 배치 순서가 알려지지 않은 경우 기존 표시 방식 사용.
+                w['contentBlocks']=[]
             # RSS 폴백이나 부분 응답으로 기존 본문/사진이 축소되는 경우 보호.
             if len(w.get('images') or [])<len(prev.get('images') or []):
                 w['images']=prev['images'];w['captions']=prev.get('captions',[])
