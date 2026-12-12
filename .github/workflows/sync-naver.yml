@@ -3,7 +3,6 @@ name: 네이버 블로그 자동연동
 on:
   workflow_dispatch:
   schedule:
-    # 매시 17분/47분: 약 30분 간격. 정각 혼잡을 피하도록 시간을 비켜 둠.
     - cron: '17,47 * * * *'
 
 permissions:
@@ -35,16 +34,58 @@ jobs:
       - name: 네이버 블로그 동기화
         run: python scripts/sync_naver.py
 
+      - name: 검색엔진 사이트맵 생성
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import urlencode
+          import xml.etree.ElementTree as ET
+
+          base = 'https://12vstory.github.io/12Vstory/'
+          pages = [
+              'index.html', 'works.html', 'side-mirror.html',
+              'allinone-carplay.html', 'blackbox.html',
+              'rear-camera.html', 'opticglass.html', 'oem.html',
+          ]
+          urls = [base + ('' if p == 'index.html' else p)
+                  for p in pages if Path(p).is_file()]
+          data = json.loads(Path('assets/naver-works.json').read_text(encoding='utf-8'))
+          if not isinstance(data, list):
+              raise ValueError('작업 데이터가 목록 형식이 아닙니다.')
+          if not Path('work.html').is_file():
+              raise FileNotFoundError('work.html')
+          for work in data:
+              if not isinstance(work, dict):
+                  raise ValueError('잘못된 작업 데이터')
+              wid = work.get('id')
+              if isinstance(wid, str) and wid.strip():
+                  urls.append(base + 'work.html?' + urlencode({'id': wid}))
+
+          ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+          ET.register_namespace('', ns)
+          root = ET.Element(f'{{{ns}}}urlset')
+          for url in dict.fromkeys(urls):
+              entry = ET.SubElement(root, f'{{{ns}}}url')
+              ET.SubElement(entry, f'{{{ns}}}loc').text = url
+          ET.indent(root, space='  ')
+          temp = Path('sitemap.xml.tmp')
+          ET.ElementTree(root).write(temp, encoding='utf-8', xml_declaration=True)
+          temp.replace('sitemap.xml')
+          print(f'사이트맵 생성: {len(set(urls))}개 URL')
+          PY
+
       - name: 변경사항 저장
         shell: bash
         run: |
           git config user.name "12V STORY Auto Sync"
           git config user.email "actions@users.noreply.github.com"
-          git add assets/naver-works.json assets/works-data.js
+          git add assets/naver-works.json assets/works-data.js sitemap.xml
           if git diff --cached --quiet; then
             echo "새로운 변경사항이 없습니다."
             exit 0
           fi
-          git commit -m "자동 업데이트: 네이버 블로그 작업갤러리"
+          git commit -m "자동 업데이트: 네이버 블로그 작업갤러리 및 사이트맵"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
