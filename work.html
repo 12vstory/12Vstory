@@ -1,175 +1,60 @@
-<!doctype html><html lang="ko"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="12V STORY 자동차 전장 작업 안내"><title>작업상세 | 12V STORY</title>
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>작업상세 | 12V STORY</title>
+<meta name="description" content="일산 12볼트스토리 자동차 전장 수리 및 장착 작업사례. 실제 작업사진과 네이버 블로그 원문을 확인하고 상담 및 예약하세요.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="12V STORY"><meta property="og:title" content="작업상세 | 12V STORY"><meta property="og:description" content="일산 12볼트스토리 자동차 전장 작업사례"><meta property="og:image" content=""><meta property="og:url" content="https://12vstory.github.io/12Vstory/work.html">
+<meta name="theme-color" content="#05070a">
 <style>
-:root{
-  --bg:#05070a;--bg2:#090d12;--panel:#0e131a;--panel2:#111821;
-  --line:rgba(255,255,255,.11);--line2:rgba(231,189,101,.30);
-  --text:#f3f6fa;--muted:#8f9aaa;--gold:#e7bd65;--gold2:#bd8735;
-  --green:#03c75a;--blue:#2868ef;--radius:20px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR','Pretendard','Segoe UI',sans-serif;
-  background:radial-gradient(circle at 50% -15%,rgba(231,189,101,.06),transparent 26%),linear-gradient(180deg,#05070a,#080c11 48%,#05070a);
-  color:var(--text);line-height:1.65;word-break:keep-all;
-}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1240px,calc(100% - 40px));margin:0 auto}
-.nav{height:78px;position:sticky;top:0;z-index:50;background:rgba(4,6,9,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(231,189,101,.13)}
-.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:22px}
-.brand{display:flex;align-items:center;gap:12px}
-.brand-mark{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,#fff7df,#e7bd65 43%,#65491f);color:#090704;font-weight:1000}
-.brand-title{font-size:21px;font-weight:1000;line-height:1}.brand-sub{font-size:9px;letter-spacing:2.5px;color:#a99468;margin-top:5px}
-.menu{display:flex;gap:26px;font-size:14px;font-weight:850}.menu a{opacity:.84}.menu a:hover{opacity:1;color:var(--gold)}
-.nav-call{padding:10px 15px;border:1px solid rgba(231,189,101,.33);border-radius:999px;font-weight:950}
-.kicker{color:var(--gold);font-size:11px;font-weight:1000;letter-spacing:4px;text-transform:uppercase}
-.page-hero{padding:82px 0 50px;border-bottom:1px solid rgba(255,255,255,.06)}
-.page-hero h1{font-size:clamp(44px,6vw,72px);line-height:1.04;letter-spacing:-3px;margin:12px 0 18px}
-.page-hero p{max-width:820px;color:#b4bfcc;font-size:17px}
-.hero-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:25px}
-.hero-tag{padding:8px 12px;border:1px solid rgba(231,189,101,.20);border-radius:999px;background:rgba(231,189,101,.035);font-size:13px;color:#d8dee7;font-weight:800}
-section{padding:64px 0}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:25px}
-.section-head h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-1.5px;margin-top:7px}
-.section-head p{max-width:560px;color:var(--muted);font-size:14px}
-.panel{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.018));padding:26px}
-.panel h3{font-size:22px;margin-bottom:9px}.panel p,.panel li{color:#aab5c2}
-.btn{min-height:52px;padding:0 19px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;font-weight:950;border:1px solid transparent}
-.btn.gold{background:linear-gradient(180deg,#efca79,#c58f36);color:#161006;border-color:#f1d28e}
-.btn.dark{background:rgba(255,255,255,.045);border-color:rgba(231,189,101,.26)}
-.btn.talk{background:var(--green);color:#fff}
-.actions{display:flex;gap:10px;flex-wrap:wrap}
-.floating{position:fixed;right:16px;bottom:16px;z-index:60;display:grid;gap:8px}
-.floating a{width:72px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:950;box-shadow:0 12px 30px rgba(0,0,0,.35)}
-.floating .talk{background:var(--green)}.floating .reserve{background:var(--blue)}.floating .phone{background:#202733;border:1px solid var(--line)}
-footer{padding:38px 0 82px;border-top:1px solid var(--line);color:var(--muted)}
-.footer-grid{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-links{display:flex;gap:9px;flex-wrap:wrap}.footer-links a{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:#d6dde7;font-weight:850;font-size:13px}
+:root{--bg:#05070a;--panel:#111821;--line:rgba(255,255,255,.12);--gold:#e7bd65;--text:#f3f6fa;--muted:#aab5c2;--green:#03c75a;--blue:#2868ef}
+*{box-sizing:border-box}html{scroll-padding-top:90px}body{margin:0;color:var(--text);background:radial-gradient(ellipse at 50% 0,rgba(231,189,101,.075),transparent 32%),linear-gradient(180deg,#05070a,#090d12 50%,#05070a);font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR','Pretendard','Segoe UI',sans-serif;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}h1,h2,h3,p,figure{margin:0} .wrap{width:min(1180px,calc(100% - 40px));margin:auto}.nav{position:sticky;top:0;z-index:50;background:rgba(4,6,9,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(231,189,101,.18)}.nav .wrap{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:11px;flex-shrink:0}.brand-mark{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,#fff7df,#e7bd65 43%,#65491f);color:#090704;font-weight:1000}.brand-title{font-size:21px;font-weight:900;line-height:1}.brand-sub{font-size:9px;letter-spacing:2px;color:#b9a378;margin-top:5px}.menu{display:flex;gap:24px;font-size:14px;font-weight:750}.nav-call{border:1px solid rgba(231,189,101,.34);border-radius:999px;padding:8px 14px;font-weight:850;white-space:nowrap}.breadcrumb{font-size:13px;color:var(--muted);padding:24px 0 0;display:flex;gap:8px;flex-wrap:wrap}.breadcrumb a{color:var(--gold)}.hero{padding:30px 0 26px}.kicker{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:850}.hero h1{font-size:clamp(27px,4.2vw,49px);line-height:1.25;letter-spacing:-.045em;margin:9px 0 16px}.hero p{max-width:900px;color:#c5ced9;font-size:16px}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0 0}.facts div{padding:13px 16px;border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:15px}.facts small{display:block;color:var(--muted);font-size:12px}.facts b{font-size:15px}.lead{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:start}.panel{border:1px solid var(--line);border-radius:20px;padding:24px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.018))}.panel h2{font-size:22px;line-height:1.35;margin-bottom:12px}.panel p{color:#c5ced9;white-space:pre-line}.panel h3{font-size:16px;margin:20px 0 8px}.panel ul{padding-left:20px;margin:8px 0;color:#b7c1ce}.panel li+li{margin-top:5px}.muted{color:var(--muted);font-size:13px}.contact{border-color:rgba(231,189,101,.32)}.contact .muted{margin-top:12px}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 16px;border-radius:12px;font-weight:850;font-size:14px;border:1px solid var(--line);text-align:center;background:#202733;color:#fff}.btn.gold{background:linear-gradient(180deg,#efca79,#c58f36);color:#171008;border-color:#efca79}.btn.talk{background:var(--green);color:#06230e;border-color:transparent}.btn.reserve{background:var(--blue);border-color:transparent}.btn:hover{filter:brightness(1.12)}.section{padding:42px 0 0}.section h2{font-size:clamp(23px,3vw,33px);line-height:1.3;letter-spacing:-.035em;margin:5px 0 8px}.section-head{margin-bottom:18px}.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.photo{border:1px solid var(--line);border-radius:17px;overflow:hidden;background:#0b0f15}.photo button{position:relative;width:100%;display:block;padding:0;background:transparent;border:0;color:#fff;text-align:left}.photo img{width:100%;height:auto;display:block}.zoom-label{position:absolute;right:10px;bottom:10px;border-radius:9px;background:rgba(0,0,0,.78);color:white;padding:5px 10px;font-size:12px}.photo figcaption{padding:10px 14px;color:var(--muted);font-size:13px}.image-fallback{padding:38px 12px;text-align:center;color:var(--muted);background:#121821}.original{border-color:rgba(231,189,101,.25);margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:16px}.original h3{margin:0 0 5px}.related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.work-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#10151c;display:block}.work-card:hover{border-color:var(--gold)}.visual{aspect-ratio:16/10;background:#141a23;display:grid;place-items:center;overflow:hidden}.visual img{width:100%;height:100%;object-fit:cover}.card-body{padding:14px}.card-body small{color:var(--gold);font-size:12px}.card-body h3{font-size:16px;line-height:1.45;margin-top:7px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.cta{margin:42px 0 0;border:1px solid rgba(231,189,101,.28);border-radius:22px;padding:25px;background:linear-gradient(120deg,rgba(231,189,101,.09),rgba(255,255,255,.02))}.cta h2{font-size:25px;line-height:1.35;margin-bottom:8px}.cta p{color:var(--muted)}.back{padding:24px 0 45px}.empty{margin:45px 0;padding:30px;border:1px dashed var(--line);border-radius:16px;text-align:center;color:var(--muted)}footer{border-top:1px solid var(--line);padding:28px 0 105px;color:var(--muted);font-size:13px}.footer-grid{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.footer-links{display:flex;flex-wrap:wrap;gap:16px}.floating{position:fixed;bottom:0;left:0;right:0;z-index:60;padding:9px 12px calc(9px + env(safe-area-inset-bottom,0px));background:rgba(5,7,10,.96);border-top:1px solid rgba(231,189,101,.25);backdrop-filter:blur(14px)}.floating-inner{max-width:600px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.floating .btn{min-height:48px;padding:8px 4px}.viewer{padding:0;border:1px solid var(--line);border-radius:15px;background:#080b10;color:white;width:min(94vw,1000px);max-width:94vw;max-height:94dvh;overflow:auto}.viewer::backdrop{background:rgba(0,0,0,.87)}.viewer-head{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;gap:12px}.viewer img{display:block;max-width:100%;max-height:74dvh;width:auto;height:auto;margin:auto;object-fit:contain}.viewer-controls{display:flex;justify-content:center;align-items:center;gap:12px;padding:12px}.viewer .btn{min-height:40px;padding:6px 13px}.viewer button:disabled{opacity:.35;cursor:default}.viewer-caption{padding:0 14px 12px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:820px){.menu{display:none}.lead{grid-template-columns:1fr}.related{grid-template-columns:repeat(2,minmax(0,1fr))}.nav .wrap{min-height:66px}.panel{padding:19px}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}.brand-mark{width:36px;height:36px}.brand-title{font-size:17px}.brand-sub{display:none}.nav-call{font-size:12px;padding:7px 10px}.hero{padding:20px 0}.hero p{font-size:15px}.facts{gap:6px}.facts div{padding:10px 8px}.facts b{font-size:13px}.facts small{font-size:11px}.photos{grid-template-columns:1fr}.original{display:block}.original .btn{margin-top:12px;width:100%}.related{gap:9px}.card-body{padding:10px}.card-body h3{font-size:14px}.cta{padding:20px}.actions .btn{flex:1 1 120px}.section{padding-top:32px}.breadcrumb{padding-top:16px}.floating .btn{font-size:14px}.footer-grid{display:block}.footer-links{margin-top:12px}}
 
-/* work cards */
-.work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.work-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.018));transition:.18s}
-.work-card:hover{transform:translateY(-3px);border-color:rgba(231,189,101,.42)}
-.work-card .visual{height:178px;background:#0a0d12;overflow:hidden}.work-card .visual img{width:100%;height:100%;object-fit:cover;display:block}
-.work-card .body{padding:16px}.work-card small{display:block;color:#9c8861;font-size:11px;font-weight:900;margin-bottom:6px}
-.work-card h3{font-size:17px;line-height:1.42;min-height:48px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-.work-card p{font-size:13px;color:var(--muted);margin-top:7px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-.no-image{height:100%;display:grid;place-items:center;color:#4e5a69;font-weight:900;background:linear-gradient(135deg,#111721,#080b10)}
-.gallery-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.filter-btn{border:1px solid var(--line);background:rgba(255,255,255,.035);color:#dce3ec;border-radius:999px;padding:9px 13px;font:inherit;font-size:13px;font-weight:900;cursor:pointer}
-.filter-btn:hover,.filter-btn.active{background:var(--gold);color:#161006;border-color:var(--gold)}
-.gallery-summary{display:flex;gap:10px;align-items:center;margin-top:22px;color:var(--muted);font-size:13px}
-.gallery-summary strong{color:#edeff3;border:1px solid var(--line);border-radius:999px;padding:7px 11px}
-.empty{padding:42px;text-align:center;border:1px dashed var(--line);border-radius:18px;color:var(--muted)}
-
-/* service */
-.service-intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
-.check-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
-.check-card{padding:20px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.025)}
-.check-card b{display:block;color:#f1f4f8;font-size:18px;margin-bottom:6px}.check-card span{color:var(--muted);font-size:13px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.step{padding:21px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.025)}
-.step em{display:block;font-style:normal;color:var(--gold);font-weight:1000;font-size:12px;letter-spacing:2px;margin-bottom:11px}.step b{font-size:18px}.step p{font-size:13px;color:var(--muted);margin-top:7px}
-.note-box{border:1px solid rgba(231,189,101,.20);border-radius:18px;padding:20px;background:rgba(231,189,101,.035);color:#b7c1cd}
-.cta-box{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:24px;border:1px solid rgba(231,189,101,.24);border-radius:24px;padding:32px;background:linear-gradient(110deg,rgba(231,189,101,.055),rgba(255,255,255,.02))}
-.cta-box h2{font-size:clamp(28px,4vw,42px);line-height:1.08}.cta-box p{color:#9aa6b5;margin-top:9px}.cta-box .actions{justify-content:flex-end}
-
-/* detail */
-.detail-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:17px}.detail-facts div{padding:15px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.03)}.detail-facts small{display:block;color:#8d99a8;font-size:11px;font-weight:900;letter-spacing:1px}.detail-facts b{font-size:16px}
-.detail-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}.detail-grid h2{font-size:27px;margin-bottom:12px}.detail-grid h3{font-size:17px;margin:20px 0 8px}
-.point-list{padding-left:19px;display:grid;gap:7px;color:#b6c0cc}
-.photo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.photo-grid figure{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#080b0f}.photo-grid img{display:block;width:100%;height:auto}.photo-grid figcaption{padding:11px 13px;color:var(--muted);font-size:12px}
-.detail-bottom{display:flex;gap:10px;flex-wrap:wrap;padding-top:26px}
-
-@media(max-width:1050px){.work-grid{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:820px){.menu{display:none}.work-grid{grid-template-columns:repeat(2,1fr)}.service-intro-grid,.detail-grid,.cta-box{grid-template-columns:1fr}.cta-box .actions{justify-content:flex-start}.check-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.wrap{width:min(100% - 26px,1240px)}.nav{height:68px}.brand-mark{width:37px;height:37px}.brand-title{font-size:18px}.brand-sub{display:none}.nav-call{font-size:12px;padding:8px 10px}.page-hero{padding:56px 0 38px}.page-hero h1{letter-spacing:-2px}.work-grid,.check-grid,.steps,.photo-grid,.detail-facts{grid-template-columns:1fr}.work-card .visual{height:210px}.section-head{display:block}.section-head p{margin-top:9px}.cta-box{padding:24px}.btn{width:100%}.floating{left:9px;right:9px;bottom:9px;grid-template-columns:repeat(3,1fr)}.floating a{width:auto}}
+.work-copy{display:grid;gap:15px}.work-copy p{white-space:pre-wrap;line-height:1.8;font-size:15px;color:#d4dce6}.work-copy h3{margin:9px 0 0;color:var(--gold);font-size:17px;line-height:1.5}.work-copy dl{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgba(255,255,255,.025)}.work-copy .fact-row{display:grid;grid-template-columns:minmax(85px,29%) 1fr;gap:10px;padding:10px 13px;align-items:baseline}.work-copy .fact-row+.fact-row{border-top:1px solid var(--line)}.work-copy dt{color:#b4bfcc;font-size:13px;font-weight:700}.work-copy dd{margin:0;color:var(--text);font-size:14px}.work-copy .source-note{font-size:12px;color:var(--muted)}.hero-summary{display:grid;gap:8px}.hero-summary p{line-height:1.75}.work-time{color:var(--gold)}@media(max-width:560px){.work-copy{gap:12px}.work-copy p{font-size:15px;line-height:1.8}.work-copy .fact-row{grid-template-columns:minmax(75px,30%) 1fr;padding:9px 10px}.panel{padding:17px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:last-child:nth-child(odd){grid-column:1/-1}}
 </style></head><body>
-<nav class="nav"><div class="wrap">
-<a class="brand" href="index.html"><div class="brand-mark">12V</div><div><div class="brand-title">12V STORY</div><div class="brand-sub">WORK DETAIL</div></div></a>
-<div class="menu"><a href="index.html">HOME</a><a href="works.html">작업갤러리</a><a href="index.html#contact">예약상담</a><a href="index.html#location">오시는 길</a></div>
-<a class="nav-call" href="tel:031-912-8812">☎ 031-912-8812</a></div></nav>
-<main><div class="wrap" id="detail" style="padding-bottom:70px"></div></main>
-<footer><div class="wrap footer-grid"><a class="brand" href="index.html"><div class="brand-mark">12V</div><div><div class="brand-title">12V STORY</div></div></a><div class="footer-links"><a href="works.html">WORKS</a><a href="https://blog.naver.com/uh2816" target="_blank" rel="noopener">NAVER BLOG</a><a href="http://talk.naver.com/WC6P8L" target="_blank" rel="noopener">상담하기</a></div></div></footer>
-<div class="floating"><a class="talk" href="http://talk.naver.com/WC6P8L" target="_blank" rel="noopener">톡톡</a><a class="reserve" href="https://booking.naver.com/booking/6/bizes/475955" target="_blank" rel="noopener">예약</a><a class="phone" href="tel:031-912-8812">전화</a></div>
+<nav class="nav" aria-label="주 메뉴"><div class="wrap"><a class="brand" href="index.html"><div class="brand-mark">12V</div><div><div class="brand-title">12V STORY</div><div class="brand-sub">WORK DETAIL</div></div></a><div class="menu"><a href="index.html">HOME</a><a href="works.html">작업갤러리</a><a href="index.html#contact">예약상담</a><a href="index.html#location">오시는 길</a></div><a class="nav-call" href="tel:0319128812">☎ 031-912-8812</a></div></nav>
+<main class="wrap" id="detail"><div class="empty" role="status">작업사례를 불러오는 중입니다.</div><noscript>작업사례를 확인하려면 자바스크립트를 활성화해 주세요. <a href="https://blog.naver.com/uh2816">네이버 블로그 보기</a></noscript></main>
+<footer><div class="wrap footer-grid"><div><strong>12V STORY · 12볼트스토리</strong><br>일산 자동차 전장 작업 · 031-912-8812</div><div class="footer-links"><a href="index.html">홈</a><a href="works.html">작업갤러리</a><a href="https://blog.naver.com/uh2816" target="_blank" rel="noopener">네이버 블로그</a></div></div></footer>
+<div class="floating" aria-label="빠른 상담 및 예약"><div class="floating-inner"><a class="btn talk" href="http://talk.naver.com/WC6P8L" target="_blank" rel="noopener">네이버 톡톡</a><a class="btn reserve" href="https://booking.naver.com/booking/6/bizes/475955" target="_blank" rel="noopener">방문 예약</a><a class="btn" href="tel:0319128812">전화 문의</a></div></div>
+<dialog class="viewer" id="viewer" aria-label="작업사진 확대"><div class="viewer-head"><b id="viewer-count"></b><button class="btn" id="viewer-close" type="button">닫기 ×</button></div><img id="viewer-image" alt="" referrerpolicy="no-referrer"><div class="viewer-caption" id="viewer-caption"></div><div class="viewer-controls"><button class="btn" id="viewer-prev" type="button">← 이전</button><button class="btn" id="viewer-next" type="button">다음 →</button></div></dialog>
 <script>
-const DATA_PATHS=[
-  'assets/works-data.js',
-  'works-data.js',
-  'https://12vstory.github.io/12Vstory/works-data.js',
-  'https://12vstory.github.io/12Vstory/assets/works-data.js'
-];
-function esc(v=''){return String(v).replace(/[&<>'"]/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[s]));}
-function fmtDate(v=''){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(v);return m?`${m[1]}.${m[2]}.${m[3]}`:v;}
-function safeCar(w){
-  const car=String(w.car||'').trim();
-  if(!car || /^(일산|파주|고양|운정|김포|삼송)/.test(car)) return '작업차량';
-  return car;
-}
-function cleanTask(w){
-  const t=String(w.title||'').replace(/\s+/g,' ').trim();
-  const l=t.toLowerCase();
-  if(/사이드\s*미러|사이드미러/.test(l)&&/폴딩|기어|모터|접히|펴지/.test(l)) return '사이드미러 폴딩불량 수리';
-  if(/사이드\s*미러|사이드미러/.test(l)) return '사이드미러 수리';
-  if(/옵틱\s*글래스|옵틱글래스|광각\s*미러|광각미러/.test(l)) return '옵틱글래스 광각미러 장착';
-  if(/블랙\s*박스|블랙박스|파인뷰|아이나비/.test(l)) return '블랙박스 장착';
-  if(/후방\s*카메라|후방카메라|리어\s*카메라/.test(l)) return /교체|고장|불량/.test(l)?'후방카메라 교체':'후방카메라 장착';
-  if(/안드로이드\s*올인원|안드로이드올인원|올인원/.test(l)) return '안드로이드 올인원 장착';
-  if(/카플레이/.test(l)) return '카플레이 장착';
-  if(/크루즈\s*컨트롤|크루즈컨트롤/.test(l)) return '크루즈컨트롤 순정옵션 시공';
-  if(/오토\s*라이트|오토라이트/.test(l)) return '오토라이트 순정옵션 시공';
-  if(/비상등/.test(l)) return '비상등 스위치 수리';
-  if(/네비게이션|내비게이션|아틀란|jy-n/i.test(t)) return '내비게이션 매립';
-  let parts=t.replace(/^[\[【(][^\]】)]*(?:일산|파주|고양|운정|김포|삼송)[^\]】)]*[\]】)]\s*/,'').split(/\s*[\/|｜]\s*/).map(x=>x.trim()).filter(Boolean);
-  let picked=parts.find(x=>/수리|교체|장착|시공|매립|활성화|튜닝/.test(x))||parts[0]||w.category||'자동차 전장 작업';
-  picked=picked.replace(/#[^\s]+/g,'').trim();
-  if(picked.length>38)picked=picked.slice(0,38)+'…';
-  return picked;
-}
-function cardTitle(w){
-  const car=safeCar(w), task=cleanTask(w);
-  return car==='작업차량'?task:`${car} ${task}`;
-}
-function summary(w){
-  let s=String(w.summary||'').replace(/^\s*\d{4}[.\-/]\d{1,2}[.\-/]\d{1,2}\.?\s*/,'').replace(/^\s*\d+\s*년\s*전\s*오늘\s*/,'').replace(/^\s*안녕하세요[.! ]*/,'').replace(/^\s*(?:12볼트스토리|12V\s*STORY)(?:입니다)?[.! ]*/i,'').replace(/\s+/g,' ').trim();
-  if(!s)s=`${cardTitle(w)} 작업사례입니다.`;
-  return s.length>100?s.slice(0,100)+'…':s;
-}
-function image(w){return Array.isArray(w.images)&&w.images.length?w.images[0]:'';}
-function workCard(w){
-  const img=image(w);
-  return `<a class="work-card" href="work.html?id=${encodeURIComponent(w.id)}">
-    <div class="visual">${img?`<img src="${esc(img)}" alt="${esc(cardTitle(w))}" loading="lazy" referrerpolicy="no-referrer">`:`<div class="no-image">12V STORY</div>`}</div>
-    <div class="body"><small>${esc(w.category||'기타작업')} · ${esc(fmtDate(w.date||''))}</small><h3>${esc(cardTitle(w))}</h3><p>${esc(summary(w))}</p></div>
-  </a>`;
-}
-function loadWorks(){
-  return new Promise(resolve=>{
-    if(Array.isArray(window.WORKS_DATA)){resolve(window.WORKS_DATA);return;}
-    let i=0;
-    const next=()=>{
-      if(i>=DATA_PATHS.length){resolve([]);return;}
-      const s=document.createElement('script');s.src=DATA_PATHS[i++]+'?v='+Date.now();
-      s.onload=()=>resolve(Array.isArray(window.WORKS_DATA)?window.WORKS_DATA:[]);
-      s.onerror=()=>{s.remove();next();};
-      document.head.appendChild(s);
-    };
-    next();
-  });
-}
+'use strict';
+const DATA_PATHS=['assets/works-data.js','works-data.js','https://12vstory.github.io/12Vstory/works-data.js','https://12vstory.github.io/12Vstory/assets/works-data.js'];
+const TALK='http://talk.naver.com/WC6P8L',BOOK='https://booking.naver.com/booking/6/bizes/475955';
+const esc=v=>String(v??'').replace(/[&<>'"]/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[s]));
+const plain=v=>String(v??'').trim();
+const norm=v=>plain(v).toLowerCase().replace(/\s+/g,'');
+const fmtDate=v=>plain(v).replace(/^(\d{4})-(\d{2})-(\d{2})$/,'$1.$2.$3');
+function safeCar(w){const c=plain(w.car);return !c||/^(일산|파주|고양|운정|김포|삼송)/.test(c)?'':c;}
+function title(w){return plain(w.title)||[safeCar(w),plain(w.category)].filter(Boolean).join(' ')||'자동차 전장 작업사례';}
+function shortSummary(w){return plain(w.summary).replace(/^\s*\d{4}[.\-/]\d{1,2}[.\-/]\d{1,2}\.?\s*/,'').replace(/^안녕하세요[.! ]*/,'').replace(/^(?:12볼트스토리|12V\s*STORY)(?:입니다)?[.! ]*/i,'').trim();}
 
-loadWorks().then(data=>{
-  const works=data||[], id=new URLSearchParams(location.search).get('id'), w=works.find(x=>x.id===id), root=document.getElementById('detail');
-  if(!w){root.innerHTML='<div class="empty" style="margin-top:70px">작업을 찾을 수 없습니다.<br><br><a class="btn dark" href="works.html">작업갤러리로</a></div>';return;}
-  document.title=`${cardTitle(w)} | 12V STORY`;
-  const points=(w.points||[]).map(x=>`<li>${esc(x)}</li>`).join('');
-  const photos=(w.images||[]).map((src,i)=>`<figure><img src="${esc(src)}" alt="${esc((w.captions||[])[i]||cardTitle(w))}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${esc((w.captions||[])[i]||`${cardTitle(w)} 작업사진 ${i+1}`)}</figcaption></figure>`).join('');
-  root.innerHTML=`
-    <header class="page-hero" style="padding-left:0;padding-right:0"><div class="kicker">${esc(w.category||'작업사례')} · ${esc(fmtDate(w.date||''))}</div><h1>${esc(cardTitle(w))}</h1><p>${esc(summary(w))}</p></header>
-    <section style="padding-top:34px"><div class="detail-facts"><div><small>차종</small><b>${esc(safeCar(w))}</b></div><div><small>작업</small><b>${esc(w.category||'자동차 전장')}</b></div><div><small>등록일</small><b>${esc(fmtDate(w.date||''))}</b></div></div>
-    <div class="detail-grid"><article class="panel"><h2>작업 내용</h2><p>${esc(w.description||w.summary||'')}</p>${points?`<h3>작업 포인트</h3><ul class="point-list">${points}</ul>`:''}</article>
-    <aside class="panel"><h2>상담 안내</h2><p>같은 차종이라도 연식과 옵션에 따라 작업 방식이 달라질 수 있습니다. 차종·연식·증상 또는 원하는 작업을 함께 보내주시면 확인 후 안내드립니다.</p><div class="actions" style="margin-top:18px"><a class="btn talk" href="http://talk.naver.com/WC6P8L" target="_blank" rel="noopener">네이버 톡톡</a><a class="btn dark" href="tel:031-912-8812">전화 문의</a></div></aside></div></section>
-    ${photos?`<section><div class="section-head"><div><div class="kicker">WORK PHOTOS</div><h2>주요 작업사진</h2></div><p>작업 과정 중 주요 사진을 정리했습니다.</p></div><div class="photo-grid">${photos}</div></section>`:''}
-    <div class="detail-bottom"><a class="btn dark" href="works.html">← 작업갤러리</a>${w.blog?`<a class="btn gold" href="${esc(w.blog)}" target="_blank" rel="noopener">네이버 블로그 원문 보기 →</a>`:''}</div>`;
-});
+// 원문에서 실제로 확인되는 문구만 재배치한다. 임의의 작업 결과나 시간은 만들지 않는다.
+function cleanCopy(v){return plain(v).replace(/^\s*(?:\^\^|[~ㅋ]+)\s*/, '').replace(/\u200b|\ufeff/g,'').trim();}
+function paragraphs(v){const chunks=cleanCopy(v).split(/\n+/).filter(Boolean),out=[];for(const chunk of chunks){const parts=chunk.split(/(?<=[.!?。！？])\s+/);let buf='';for(const part of parts){const t=part.trim();if(!t)continue;if(buf&&buf.length+t.length>155){out.push(buf);buf='';}buf+=(buf?' ':'')+t;}if(buf)out.push(buf);}return out.map(t=>`<p>${esc(t)}</p>`).join('');}
+const FIELD_PATTERN=/(?:^|\s)(차량|차종|고장\s*증상|불량\s*증상|증상|작업\s*내용|작업\s*위치|장착\s*위치|사용\s*제품|제품명|작업\s*시간|소요\s*시간|작업\s*결과|연동\s*기능|유지\s*기능)\s*[:：]\s*/g;
+function factRows(v){const matches=[...v.matchAll(FIELD_PATTERN)];if(matches.length<2)return '';const rows=matches.map((m,i)=>({label:m[1].replace(/\s+/g,' '),value:v.slice(m.index+m[0].length,matches[i+1]?.index??v.length).trim()}));if(rows.some(r=>!r.value||r.value.length>270))return '';const before=v.slice(0,matches[0].index).trim();return (before?paragraphs(before):'')+`<dl>${rows.map(r=>`<div class="fact-row"><dt>${esc(r.label)}</dt><dd>${esc(r.value)}</dd></div>`).join('')}</dl>`;}
+function formatDescription(v){const blocks=cleanCopy(v).split(/[■□▪◼◆▶]+\s*/);return blocks.map((block,i)=>{let t=block.trim();if(!t)return '';if(i===0)return factRows(t)||paragraphs(t);const known=/^(오늘의\s*작업\s*내용|작업\s*내용\s*정리|작업\s*요약|작업\s*정보|작업\s*개요|작업\s*결과)\s*/.exec(t);if(known){const rest=t.slice(known[0].length);return `<h3>${esc(known[1])}</h3>`+(factRows(rest)||paragraphs(rest));}const heading=/^([^.!?。！？\n]{3,60}[!?！？])\s+/.exec(t);if(heading){return `<h3>${esc(heading[1])}</h3>`+paragraphs(t.slice(heading[0].length));}return factRows(t)||paragraphs(t);}).join('');}
+function duration(w){const t=plain(w.description)+' '+plain(w.summary);const m=t.match(/(?:작업\s*시간|소요\s*시간)\s*[:：]\s*((?:약\s*)?\d+\s*(?:(?:시간|분)(?:\s*(?:~|～|–|-|에서)\s*\d+\s*(?:시간|분))?|(?:~|～|–|-|에서)\s*\d+\s*(?:시간|분))(?:\s*\d+\s*분)?)/);return m?m[1].trim():'';}
+
+function safeUrl(v){try{if(!plain(v))return '';const u=new URL(v,location.href);return /^https?:$/.test(u.protocol)?u.href:'';}catch{return '';}}
+function photos(w){return (Array.isArray(w.images)?w.images:[]).map((src,i)=>({src:safeUrl(src),caption:plain(Array.isArray(w.captions)?w.captions[i]:'')||`${title(w)} 작업사진 ${i+1}`})).filter(p=>p.src);}
+function blogUrl(w){return safeUrl(w.blog);}
+function contactButtons(){return `<div class="actions"><a class="btn talk" href="${TALK}" target="_blank" rel="noopener">네이버 톡톡</a><a class="btn reserve" href="${BOOK}" target="_blank" rel="noopener">방문 예약</a><a class="btn" href="tel:0319128812">전화 문의</a></div>`;}
+function relatedWorks(data,w){const car=norm(safeCar(w)),cat=norm(w.category);return data.filter(x=>x&&String(x.id)!==String(w.id)).map((x,i)=>({x,i,score:(car&&norm(safeCar(x))===car?2:0)+(cat&&norm(x.category)===cat?1:0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.i-b.i).slice(0,6).map(o=>o.x);}
+function card(w){const p=photos(w)[0];return `<a class="work-card" href="work.html?id=${encodeURIComponent(w.id)}"><div class="visual">${p?`<img src="${esc(p.src)}" alt="${esc(title(w))}" loading="lazy" referrerpolicy="no-referrer">`:'<span class="muted">12V STORY</span>'}</div><div class="card-body"><small>${esc(w.category||'작업사례')} · ${esc(fmtDate(w.date))}</small><h3>${esc(title(w))}</h3></div></a>`;}
+function loadWorks(id){return new Promise(resolve=>{let i=0,best=Array.isArray(window.WORKS_DATA)?window.WORKS_DATA:[];const contains=d=>d.some(w=>w&&String(w.id)===id);if(contains(best)){resolve(best);return;}function next(){if(i>=DATA_PATHS.length){resolve(best);return;}const s=document.createElement('script');let done=false;const finish=()=>{if(done)return;done=true;clearTimeout(timer);const d=window.WORKS_DATA;if(Array.isArray(d)&&d.length){if(contains(d)){resolve(d);return;}if(d.length>best.length)best=d;}s.remove();next();};const timer=setTimeout(finish,8000);s.src=DATA_PATHS[i++]+'?v='+Date.now();s.onload=finish;s.onerror=finish;document.head.appendChild(s);}next();});}
+function updateMeta(w,p){const t=title(w)+' | 일산 12볼트스토리',d=(shortSummary(w)||plain(w.description)||title(w)).slice(0,160),u=new URL('work.html',location.href);u.searchParams.set('id',String(w.id));document.title=t;document.querySelector('meta[name="description"]').content=d;for(const [key,value] of Object.entries({'og:title':t,'og:description':d,'og:url':u.href,'og:image':p[0]?.src||''})){document.querySelector(`meta[property="${key}"]`).content=value;}let c=document.createElement('link');c.rel='canonical';c.href=u.href;document.head.appendChild(c);}
+function bindImages(root){root.querySelectorAll('img').forEach(img=>{function fail(){if(img.dataset.failed)return;img.dataset.failed='1';const msg=document.createElement('div');msg.className='image-fallback';msg.textContent='사진을 불러오지 못했습니다';img.replaceWith(msg);}img.addEventListener('error',fail,{once:true});if(img.complete&&!img.naturalWidth)fail();});}
+function bindViewer(p){const dlg=document.getElementById('viewer'),img=document.getElementById('viewer-image'),prev=document.getElementById('viewer-prev'),next=document.getElementById('viewer-next');let i=0;function show(n){i=Math.max(0,Math.min(n,p.length-1));img.src=p[i].src;img.alt=p[i].caption;document.getElementById('viewer-count').textContent=`${i+1} / ${p.length}`;document.getElementById('viewer-caption').textContent=p[i].caption;prev.disabled=i===0;next.disabled=i===p.length-1;}document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',()=>{const n=Number(b.dataset.photo);if(typeof dlg.showModal!=='function'){window.open(p[n].src,'_blank','noopener');return;}show(n);dlg.showModal();}));prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);document.getElementById('viewer-close').onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});}
+async function init(){const root=document.getElementById('detail'),id=new URLSearchParams(location.search).get('id');if(!id){root.innerHTML='<div class="empty">작업사례를 선택해 주세요.<br><a class="btn gold" href="works.html">작업갤러리로</a></div>';return;}const data=await loadWorks(id),w=data.find(x=>x&&String(x.id)===id);if(!w){root.innerHTML='<div class="empty">작업사례를 찾을 수 없습니다. 주소 또는 자동연동 상태를 확인해 주세요.<div class="actions" style="justify-content:center"><a class="btn gold" href="works.html">작업갤러리로</a><a class="btn" href="https://blog.naver.com/uh2816" target="_blank" rel="noopener">네이버 블로그</a></div></div>';return;}
+const p=photos(w),blog=blogUrl(w),related=relatedWorks(data,w),s=shortSummary(w),description=plain(w.description)||s,workTime=duration(w),points=(Array.isArray(w.points)?w.points:[]).map(plain).filter(Boolean);updateMeta(w,p);
+root.innerHTML=`<div class="breadcrumb"><a href="index.html">홈</a><span>›</span><a href="works.html">작업갤러리</a><span>› 작업상세</span></div><header class="hero"><div class="kicker">${esc(w.category||'작업사례')} ${w.date?' · '+esc(fmtDate(w.date)):''}</div><h1>${esc(title(w))}</h1>${s?`<div class="hero-summary">${paragraphs(s)}</div>`:''}<div class="facts"><div><small>차종</small><b>${esc(safeCar(w)||'원문 참고')}</b></div><div><small>작업 분야</small><b>${esc(w.category||'자동차 전장')}</b></div><div><small>등록일</small><b>${esc(fmtDate(w.date)||'원문 참고')}</b></div>${workTime?`<div><small>작업시간</small><b class="work-time">${esc(workTime)}</b></div>`:''}</div></header>
+<div class="lead"><article class="panel"><h2>작업 내용</h2>${description?`<div class="work-copy">${formatDescription(description)}</div>`:'<p>자세한 내용은 네이버 블로그 원문을 참고해 주세요.</p>'}${points.length?`<h3>작업 분야별 참고 사항</h3><ul>${points.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="muted">자동 분류된 작업 분야의 일반적인 참고 항목입니다. 실제 작업 내용은 원문을 확인해 주세요.</div>`:''}</article><aside class="panel contact"><div class="kicker">CONTACT</div><h2>내 차도 같은 작업이 가능할까요?</h2><p>차종, 연식, 현재 증상 또는 원하는 작업을 알려주시면 확인 후 안내드립니다.</p>${contactButtons()}<p class="muted">차량 상태와 순정 옵션에 따라 작업 방법이 달라질 수 있습니다.</p></aside></div>
+${p.length?`<section class="section" aria-labelledby="photos-heading"><div class="section-head"><div class="kicker">WORK PHOTOS</div><h2 id="photos-heading">실제 작업사진 <span class="muted">${p.length}장</span></h2><p class="muted">사진을 누르면 크게 볼 수 있습니다.</p></div><div class="photos">${p.map((x,i)=>`<figure class="photo"><button type="button" data-photo="${i}" aria-label="작업사진 ${i+1} 확대"><img src="${esc(x.src)}" alt="${esc(x.caption)}" ${i===0?'':'loading="lazy"'} referrerpolicy="no-referrer"><span class="zoom-label">확대 ↗</span></button><figcaption>${esc(x.caption)}</figcaption></figure>`).join('')}</div></section>`:''}
+${blog?`<aside class="panel original"><div><h3>더 자세한 작업 과정이 궁금하신가요?</h3><p>사진과 설명은 네이버 블로그 원문에서도 확인할 수 있습니다.</p></div><a class="btn gold" href="${esc(blog)}" target="_blank" rel="noopener">블로그 원문 보기 ↗</a></aside>`:''}
+${related.length?`<section class="section"><div class="section-head"><div class="kicker">RELATED WORKS</div><h2>관련 작업사례</h2><p class="muted">같은 차종과 비슷한 작업 분야의 실제 작업입니다.</p></div><div class="related">${related.map(card).join('')}</div></section>`:''}
+<section class="cta"><div class="kicker">12V STORY · 일산</div><h2>자동차 전장 수리 및 장착 상담</h2><p>필요한 작업을 확인하고 방문 일정을 상담해 보세요.</p>${contactButtons()}<div class="actions"><a class="btn" href="index.html#location">오시는 길</a></div></section><div class="back"><a class="btn" href="works.html">← 전체 작업갤러리</a></div>`;bindImages(root);if(p.length)bindViewer(p);}
+init().catch(()=>{document.getElementById('detail').innerHTML='<div class="empty">작업사례를 불러오지 못했습니다.<br><a class="btn" href="works.html">작업갤러리로</a></div>';});
 </script></body></html>
