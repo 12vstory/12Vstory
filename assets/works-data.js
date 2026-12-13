@@ -1,6 +1,793 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-13 00:42", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-13 16:59", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224514290771",
+    "date": "2026-12-13",
+    "category": "블랙박스",
+    "car": "작업차량",
+    "title": "일산 파주 운정 김포 고양시 / 신차검수 패키지 / 아반테AD 스포츠 / 튜익스 / 썬팅 / 블랙박스 시공",
+    "summary": "이번 포스팅은 AD 차량의 신차패키지 작업 입니다 차량 인수하기전 꼼꼼하게 신차검수를 진행합니다 다행히도 아무 하자 없는 차량이 입고되었습니다 차량은 출고시 튜익스 스포일러 / 엔진오일 합성유 / 쇼바 작업까지 순정으로 되어 출고되었습니다 이제 시간이 걸리는... 12V STORY | 자동차 전장 전문",
+    "description": "이번 포스팅은 AD 차량의 신차패키지 작업 입니다 차량 인수하기전 꼼꼼하게 신차검수를 진행합니다 다행히도 아무 하자 없는 차량이 입고되었습니다 차량은 출고시 튜익스 스포일러 / 엔진오일 합성유 / 쇼바 작업까지 순정으로 되어 출고되었습니다 이제 시간이 걸리는... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxNzEyMTNfNDgg/MDAxNTEzMTY3ODgzMTYw.D8NAyM8Z8V0ADhCzWgWhFWrGQLgnfg0hn_oV8LdZ9lQg.2BqHdbBbGo-zYUuhAiRI7LwIHG_6VXDom7pVow4AUysg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxNzEyMTNfNDgg/MDAxNTEzMTY3ODgzMTYw.D8NAyM8Z8V0ADhCzWgWhFWrGQLgnfg0hn_oV8LdZ9lQg.2BqHdbBbGo-zYUuhAiRI7LwIHG_6VXDom7pVow4AUysg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "이번 포스팅은 AD 차량의 신차패키지 작업 입니다 차량 인수하기전 꼼꼼하게 신차검수를 진행합니다 다행히도 아무 하자 없는 차량이 입고되었습니다 차량은 출고시 튜익스 스포일러 / 엔진오일 합성유 / 쇼바 작업까지 순정으로 되어 출고되었습니다 이제 시간이 걸리는..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514290771?fromRss=true&trackingCode=rss",
+    "tags": [
+      "작업차량",
+      "블랙박스"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514290673",
+    "date": "2026-12-13",
+    "category": "블랙박스",
+    "car": "모하비",
+    "title": "[일산 파주 운정 김포 고양] 모하비 / FHD 2채널블랙박스 터치고K9 / 블랙박스보조배터리 아톰볼트 AI-660",
+    "summary": "^^ 작업차량 : 모하비 작업내용 : 블랙박스 교체장착 / 블랙박스 보조배터리 작업시간 : 1시간 일전에 사모님 차량 블랙박스 보조배터리 장착을 위해 방문해 주셨던 고객님께서 사용해 보시고 너무 만족하셔서 본인의 차량을 가지고 재방문 해주셨습니다 ^^ 감사합니다 오늘 방문 목적은 블...",
+    "description": "^^ 작업차량 : 모하비 작업내용 : 블랙박스 교체장착 / 블랙박스 보조배터리 작업시간 : 1시간 일전에 사모님 차량 블랙박스 보조배터리 장착을 위해 방문해 주셨던 고객님께서 사용해 보시고 너무 만족하셔서 본인의 차량을 가지고 재방문 해주셨습니다 ^^ 감사합니다 오늘 방문 목적은 블... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxODEyMTNfNDAg/MDAxNTQ0NjYzMzI0NzI2.2nXdIv-TShAtN4_xMzM3L50-j-5M4HXAR5LnUwN6hEAg.PzlE-l5msrRFhqMCMI4Ape57VF31kCVypmCEoZ9mX5wg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxODEyMTNfNDAg/MDAxNTQ0NjYzMzI0NzI2.2nXdIv-TShAtN4_xMzM3L50-j-5M4HXAR5LnUwN6hEAg.PzlE-l5msrRFhqMCMI4Ape57VF31kCVypmCEoZ9mX5wg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "^^ 작업차량 : 모하비 작업내용 : 블랙박스 교체장착 / 블랙박스 보조배터리 작업시간 : 1시간 일전에 사모님 차량 블랙박스 보조배터리 장착을 위해 방문해 주셨던 고객님께서 사용해 보시고 너무 만족하셔서 본인의 차량을 가지고 재방문 해주셨습니다 ^^ 감사합니다 오늘 방문 목적은 블..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514290673?fromRss=true&trackingCode=rss",
+    "tags": [
+      "모하비",
+      "블랙박스"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514290569",
+    "date": "2026-12-13",
+    "category": "순정옵션",
+    "car": "아반떼AD",
+    "title": "[일산 파주 운정 김포 고양]아반떼AD / 벨류플러스 / 빠진 순정옵션 / 크루즈컨트롤 시공 / 계기판 연동",
+    "summary": "작업차량 : 아반떼AD 작업내용 : 크루즈컨트롤 작업시간 : 30분 남들 다있는 크루즈컨트롤 (정속주행장치) 가 없으셔서 불편함을 느끼시고 장착을 위해 입고해주셨습니다 입고된 차량의 순정 핸들모습이구요 우측에 리모콘 자리가 비어있는것을 볼수 있습니다 핸들리모콘의 스위치를 교체... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 아반떼AD 작업내용 : 크루즈컨트롤 작업시간 : 30분 남들 다있는 크루즈컨트롤 (정속주행장치) 가 없으셔서 불편함을 느끼시고 장착을 위해 입고해주셨습니다 입고된 차량의 순정 핸들모습이구요 우측에 리모콘 자리가 비어있는것을 볼수 있습니다 핸들리모콘의 스위치를 교체... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMTNfMjky/MDAxNTc2MjAzNjIwNzY5.W_kerSzbKH0qEpIXEdBd9UqE47VnyraKuo3YucfUtPog.r3Qo1JS_-BV8ER8eOfyamZAEXhkEzgrJ7Z5_Sco58kYg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMTNfMjky/MDAxNTc2MjAzNjIwNzY5.W_kerSzbKH0qEpIXEdBd9UqE47VnyraKuo3YucfUtPog.r3Qo1JS_-BV8ER8eOfyamZAEXhkEzgrJ7Z5_Sco58kYg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 아반떼AD 작업내용 : 크루즈컨트롤 작업시간 : 30분 남들 다있는 크루즈컨트롤 (정속주행장치) 가 없으셔서 불편함을 느끼시고 장착을 위해 입고해주셨습니다 입고된 차량의 순정 핸들모습이구요 우측에 리모콘 자리가 비어있는것을 볼수 있습니다 핸들리모콘의 스위치를 교체..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514290569?fromRss=true&trackingCode=rss",
+    "tags": [
+      "아반떼AD",
+      "순정옵션"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514290463",
+    "date": "2026-12-13",
+    "category": "기타작업",
+    "car": "작업차량",
+    "title": "[일산 파주 운정 김포 고양]k7 프리미어 / 브렌톤 엠블럼 / 트렁크버튼도 문제없이 / 3세대 브랜톤엠블럼",
+    "summary": "작업차량 : 올뉴K7 프리미어 작업내용 : KIA 엠블럼 교체 (브렌톤) 작업시간 : 40분~1시간 요즘 너무 인기좋은 K7프리미어 차량이 입고되었습니다 동그라미 부분에 KIA 로고가 마음에 들지 않으신답니다~~~ 저도 고객님 의견에 동의합니다 ㅎㅎ 그러나 K7 프리미어의 경우 트렁크... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 올뉴K7 프리미어 작업내용 : KIA 엠블럼 교체 (브렌톤) 작업시간 : 40분~1시간 요즘 너무 인기좋은 K7프리미어 차량이 입고되었습니다 동그라미 부분에 KIA 로고가 마음에 들지 않으신답니다~~~ 저도 고객님 의견에 동의합니다 ㅎㅎ 그러나 K7 프리미어의 경우 트렁크... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMTNfMjYy/MDAxNTc2MjE3ODcxMjM5._FL6rbJibpv-Tl1GSDWIbmPD_sNCKAbMNMFk-fGk6Ykg.PCIIXyMyIuiFs_SNqETUY3C8Xgw_B8lMVkx9mSrcFp8g.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMTNfMjYy/MDAxNTc2MjE3ODcxMjM5._FL6rbJibpv-Tl1GSDWIbmPD_sNCKAbMNMFk-fGk6Ykg.PCIIXyMyIuiFs_SNqETUY3C8Xgw_B8lMVkx9mSrcFp8g.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 올뉴K7 프리미어 작업내용 : KIA 엠블럼 교체 (브렌톤) 작업시간 : 40분~1시간 요즘 너무 인기좋은 K7프리미어 차량이 입고되었습니다 동그라미 부분에 KIA 로고가 마음에 들지 않으신답니다~~~ 저도 고객님 의견에 동의합니다 ㅎㅎ 그러나 K7 프리미어의 경우 트렁크..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514290463?fromRss=true&trackingCode=rss",
+    "tags": [
+      "작업차량",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514290351",
+    "date": "2026-12-13",
+    "category": "후방카메라",
+    "car": "알페온",
+    "title": "알페온 후방카메라 블루스크린 / 후방카메라 고장으로 인한 CCD 후방카메라 교체 / 화질 좋고 화각 좋은 후방카메라 장착[일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 알페온 작업내용 : 후방카메라 교체 작업시간 : 1시간 이내 후방카메라 블루스크린으로 인해 점검 받으러 오신 알페온 차량입니다 입고시 차량에 장착된 후방카메라 입니다 .. 저렴이 적외선 후방카메라 인듯 하네요 .. 차량내부에서 증상을 먼저 확인해 볼게요 ! 차량에 타서 ... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 알페온 작업내용 : 후방카메라 교체 작업시간 : 1시간 이내 후방카메라 블루스크린으로 인해 점검 받으러 오신 알페온 차량입니다 입고시 차량에 장착된 후방카메라 입니다 .. 저렴이 적외선 후방카메라 인듯 하네요 .. 차량내부에서 증상을 먼저 확인해 볼게요 ! 차량에 타서 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTNfMjY3/MDAxNjM5MzY1MTQ5MjU4.NwxE4r2-5uVSPym493xG3OarvDpWyP_znM5eW1rFrk4g.cKwqJA7LK5o46D_XdTOe0wQPdD3kcoC9EX01LDO48Rsg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTNfMjY3/MDAxNjM5MzY1MTQ5MjU4.NwxE4r2-5uVSPym493xG3OarvDpWyP_znM5eW1rFrk4g.cKwqJA7LK5o46D_XdTOe0wQPdD3kcoC9EX01LDO48Rsg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 알페온 작업내용 : 후방카메라 교체 작업시간 : 1시간 이내 후방카메라 블루스크린으로 인해 점검 받으러 오신 알페온 차량입니다 입고시 차량에 장착된 후방카메라 입니다 .. 저렴이 적외선 후방카메라 인듯 하네요 .. 차량내부에서 증상을 먼저 확인해 볼게요 ! 차량에 타서 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514290351?fromRss=true&trackingCode=rss",
+    "tags": [
+      "알페온",
+      "후방카메라"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514290274",
+    "date": "2026-12-13",
+    "category": "기타작업",
+    "car": "니로 하이브리드",
+    "title": "더뉴니로 하이브리드 / 오토홀드 및 땡큐릴레이 통합모듈 / 고객님께서 구매해오신 모듈 장착만 해드렸어요 !! [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 더뉴니로 하이브리드 작업내용 : 통합모듈 장착 작업시간 : 1시간 이내 더뉴니로 하이브리드 차량이 통합모듈 장착을 위해 입고되었습니다 고객님께서 모듈을 구매하셨는데 .. 장착을 하실줄 모르신다고 문의주셨구요 통합모듈의 기능은 후진할때 오토홀드를 풀어주는 기능과 땡... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 더뉴니로 하이브리드 작업내용 : 통합모듈 장착 작업시간 : 1시간 이내 더뉴니로 하이브리드 차량이 통합모듈 장착을 위해 입고되었습니다 고객님께서 모듈을 구매하셨는데 .. 장착을 하실줄 모르신다고 문의주셨구요 통합모듈의 기능은 후진할때 오토홀드를 풀어주는 기능과 땡... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTNfMjkg/MDAxNjM5MzY1NTc2MjE3.84M0TasxhMVeshtl6oHASbEpG_P5caRr_SMEIY1KWr8g.W_lWIEnyHM78SfyTk-Z8Bm-I4KLBXGBzZW01HY6cgtcg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTNfMjkg/MDAxNjM5MzY1NTc2MjE3.84M0TasxhMVeshtl6oHASbEpG_P5caRr_SMEIY1KWr8g.W_lWIEnyHM78SfyTk-Z8Bm-I4KLBXGBzZW01HY6cgtcg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 더뉴니로 하이브리드 작업내용 : 통합모듈 장착 작업시간 : 1시간 이내 더뉴니로 하이브리드 차량이 통합모듈 장착을 위해 입고되었습니다 고객님께서 모듈을 구매하셨는데 .. 장착을 하실줄 모르신다고 문의주셨구요 통합모듈의 기능은 후진할때 오토홀드를 풀어주는 기능과 땡..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514290274?fromRss=true&trackingCode=rss",
+    "tags": [
+      "니로 하이브리드",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514290178",
+    "date": "2026-12-13",
+    "category": "사이드미러",
+    "car": "그랜저HG",
+    "title": "전동접이식 사이드미러 고장으로 접히지 않는 백밀러 수리 / 그랜저HG 사이드미러 교체하지 마시고 수리하세요 !! / 저렴한 비용으로 정상적으로 수리 [일산 파주",
+    "summary": "전동접이식 사이드미러 고장으로 접히지 않는 백밀러 수리 / 그랜저HG 사이드미러 교체하지 마시고 수리하세요 !! / 저렴한 비용으로 정상적으로 수리 [일산 파주 운정 김포 고양] 작업차량 : 그랜저HG 작업내용 : 사이드미러수리 작업시간 : 30분 사이드미러가 고장난 그랜저HG 차량이 입고되었습니다",
+    "description": "전동접이식 사이드미러 고장으로 접히지 않는 백밀러 수리 / 그랜저HG 사이드미러 교체하지 마시고 수리하세요 !! / 저렴한 비용으로 정상적으로 수리 [일산 파주 운정 김포 고양] 작업차량 : 그랜저HG 작업내용 : 사이드미러수리 작업시간 : 30분 사이드미러가 고장난 그랜저HG 차량이 입고되었습니다 증상은 잘 접힐때도 있으나 덜접히거나 안접히는 경우가 더 많다고 하십니다 .. 그러던중 사이드미러 수리가 가능한 12볼트스토리를 알게 되셔서 방문해 주셨네요 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTNfMTk3/MDAxNjM5MzY2MDcwMDc0.-TPo9xZ9twzWAvYTeZ3AN5bEBHvkVamJfV6m5kWLRDYg.8kbNCMorce6FaljPd8W7KHR6lf1bXYd-kK3kD_kEnN4g.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTNfMTk3/MDAxNjM5MzY2MDcwMDc0.-TPo9xZ9twzWAvYTeZ3AN5bEBHvkVamJfV6m5kWLRDYg.8kbNCMorce6FaljPd8W7KHR6lf1bXYd-kK3kD_kEnN4g.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "전동접이식 사이드미러 고장으로 접히지 않는 백밀러 수리 / 그랜저HG 사이드미러 교체하지 마시고 수리하세요 !! / 저렴한 비용으로 정상적으로 수리 [일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 그랜저HG 작업내용 : 사이드미러수리 작업시간 : 30분 사이드미러가 고장난 그랜저HG 차량이 입고되었습니다 증상은 잘 접힐때도 있으나 덜접히거나 안접히는 경우가 더 많다고 하십니다 .. 그러던중 사이드미러 수리가 가능한 12볼트스토리를 알게 되셔서 방문해 주셨네요 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514290178?fromRss=true&trackingCode=rss",
+    "tags": [
+      "그랜저HG",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514290060",
+    "date": "2026-12-13",
+    "category": "블랙박스",
+    "car": "아우디A6",
+    "title": "아우디A6 / 블랙박스 교체 / 아이나비 QXD8000 /QHD+QHD / 수입차 블랙박스 저렴하게 장착하세요 !! [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 아우디A6 작업내용 : 블랙박스교체 작업시간 : 1시간 블랙박스 교체 장착을 위해 입고된 아우디A6 차량입니다 중고차를 입양해 오셨는데 전 차주가 블랙박스를 탈거해간 상태로 보입니다 .... 치사하게 ㅎㅎ 이렇게 되어 있었어요 ... 입고시에는 .. 오늘 차량에 장착될 제품... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 아우디A6 작업내용 : 블랙박스교체 작업시간 : 1시간 블랙박스 교체 장착을 위해 입고된 아우디A6 차량입니다 중고차를 입양해 오셨는데 전 차주가 블랙박스를 탈거해간 상태로 보입니다 .... 치사하게 ㅎㅎ 이렇게 되어 있었어요 ... 입고시에는 .. 오늘 차량에 장착될 제품... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMjEyMTNfNjYg/MDAxNjcwODk1NjcxNjg0.SSxPRqo0QajxVBLBNVnbZ6yjZsZfwocWnH66MVcRCJUg.Vbv1wxo41Mmqh9_N3a4msX12QC5jV4Nf1Hfb74PxQS8g.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMjEyMTNfNjYg/MDAxNjcwODk1NjcxNjg0.SSxPRqo0QajxVBLBNVnbZ6yjZsZfwocWnH66MVcRCJUg.Vbv1wxo41Mmqh9_N3a4msX12QC5jV4Nf1Hfb74PxQS8g.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 아우디A6 작업내용 : 블랙박스교체 작업시간 : 1시간 블랙박스 교체 장착을 위해 입고된 아우디A6 차량입니다 중고차를 입양해 오셨는데 전 차주가 블랙박스를 탈거해간 상태로 보입니다 .... 치사하게 ㅎㅎ 이렇게 되어 있었어요 ... 입고시에는 .. 오늘 차량에 장착될 제품..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514290060?fromRss=true&trackingCode=rss",
+    "tags": [
+      "아우디A6",
+      "블랙박스"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514289950",
+    "date": "2026-12-13",
+    "category": "블랙박스",
+    "car": "BMW 3GT / 사용하기 번거로운 순정",
+    "title": "BMW 3GT / 사용하기 번거로운 순정 블랙박스 탈거후 가성비 좋은 파인뷰LXQ500 Power 2채널 블랙박스 장착 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : BMW 3GT 작업내용 : 블랙박스 교체 작업시간 : 1시간 블랙박스 교체를 위해 소개받고 방문해주신 BMW 3gt 차량입니다 외관 정말 꺠긋하게 타셨네요 `~ 차량에는 순정 블랙박스가 장착이 되어 있었구요 고객님께서 사용하시기가 너무 불편하시다고 하네요 .. 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : BMW 3GT 작업내용 : 블랙박스 교체 작업시간 : 1시간 블랙박스 교체를 위해 소개받고 방문해주신 BMW 3gt 차량입니다 외관 정말 꺠긋하게 타셨네요 `~ 차량에는 순정 블랙박스가 장착이 되어 있었구요 고객님께서 사용하시기가 너무 불편하시다고 하네요 .. 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMTNfNzEg/MDAxNzAyNDI3NzkyNDUw.95WD6a1iWxaGYykmCGRJVFsvmNrbo-3fNpic1qOAZsIg.V_igDmi3mzAkqipIJ_NlRrUy97GLQa0TKMYQeQsQTxIg.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMTNfNzEg/MDAxNzAyNDI3NzkyNDUw.95WD6a1iWxaGYykmCGRJVFsvmNrbo-3fNpic1qOAZsIg.V_igDmi3mzAkqipIJ_NlRrUy97GLQa0TKMYQeQsQTxIg.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : BMW 3GT 작업내용 : 블랙박스 교체 작업시간 : 1시간 블랙박스 교체를 위해 소개받고 방문해주신 BMW 3gt 차량입니다 외관 정말 꺠긋하게 타셨네요 `~ 차량에는 순정 블랙박스가 장착이 되어 있었구요 고객님께서 사용하시기가 너무 불편하시다고 하네요 .. 맞습니..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514289950?fromRss=true&trackingCode=rss",
+    "tags": [
+      "BMW 3GT / 사용하기 번거로운 순정",
+      "블랙박스"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514289838",
+    "date": "2026-12-13",
+    "category": "기타작업",
+    "car": "그랜저IG",
+    "title": "그랜저IG 택시부활 차량 / 택시미터기 자리 자가용 마감재로 교체 작업 / 어색하게 마감하지 마시고 순정으로 마감하세요 ^^ [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 그랜저IG 작업내용 : 택시미터기 마감 작업시간 : 30~40분 택시로 운행하시던 차량을 자가용으로 운행하시기 위해 택시 부활 작업에 핵심인 미터기 마감 작업을 진행하러 방문해 주셨습니다 차량의 입고시 모습은 이러합니다 휑하니 뚫려있는 모습이에요 고객님께서 부품을 구...",
+    "description": "작업차량 : 그랜저IG 작업내용 : 택시미터기 마감 작업시간 : 30~40분 택시로 운행하시던 차량을 자가용으로 운행하시기 위해 택시 부활 작업에 핵심인 미터기 마감 작업을 진행하러 방문해 주셨습니다 차량의 입고시 모습은 이러합니다 휑하니 뚫려있는 모습이에요 고객님께서 부품을 구... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMTNfMTgw/MDAxNzM0MDYzNzQ3Nzg0.GcQYuGWNbksRfWWaiDvp-RlBaZccYfqEhaJiFQekxQAg.JmfqiuZSMWnQYpZROJqof29AndahcpVRcxXBKkP2jSAg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMTNfMTgw/MDAxNzM0MDYzNzQ3Nzg0.GcQYuGWNbksRfWWaiDvp-RlBaZccYfqEhaJiFQekxQAg.JmfqiuZSMWnQYpZROJqof29AndahcpVRcxXBKkP2jSAg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 그랜저IG 작업내용 : 택시미터기 마감 작업시간 : 30~40분 택시로 운행하시던 차량을 자가용으로 운행하시기 위해 택시 부활 작업에 핵심인 미터기 마감 작업을 진행하러 방문해 주셨습니다 차량의 입고시 모습은 이러합니다 휑하니 뚫려있는 모습이에요 고객님께서 부품을 구..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514289838?fromRss=true&trackingCode=rss",
+    "tags": [
+      "그랜저IG",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224514289722",
+    "date": "2026-12-13",
+    "category": "순정옵션",
+    "car": "레이",
+    "title": "쉐보레 이쿼녹스 / 카존3D 어라운드뷰 시즌5 / 고화질 10.25인치 전용모니터 사용으로 순정과 비교할수 없는 화질로 안전하게 운행하세요 ! [일산 파주 운정",
+    "summary": "작업차량 : 쉐보레 이쿼녹스 2018 작업내용 : 카존3D 어라운드뷰 시즌5 작업시간 : 6~8시간 카존 3D 어라운드뷰 시즌5 작업을 위해 예약해 주시고 입고해주신 쉐보레 이쿼녹스 2018년식 차량입니다 흔하지는 않은 차량이죠 ?? 오늘 차량에 장착될 제품입니다 이쁘게 장착 해볼게요 !!",
+    "description": "쉐보레 이쿼녹스 / 카존3D 어라운드뷰 시즌5 / 고화질 10.25인치 전용모니터 사용으로 순정과 비교할수 없는 화질로 안전하게 운행하세요 ! [일산 파주 운정 김포 고양] 작업차량 : 쉐보레 이쿼녹스 2018 작업내용 : 카존3D 어라운드뷰 시즌5 작업시간 : 6~8시간 카존 3D 어라운드뷰 시즌5 작업을 위해 예약해 주시고 입고해주신 쉐보레 이쿼녹스 2018년식 차량입니다 흔하지는 않은 차량이죠 ?? 오늘 차량에 장착될 제품입니다 이쁘게 장착 해볼게요 !! 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMTNfMTkg/MDAxNzM0MDY0NjcwMTc5.8KFYt612k6658FFPC6MYVTAc0Axfmsux5-DT8EvhveEg.R3q-LdxVSnHwOza-kCMJc4gUM8J18LfDTsgWwnTk_Mcg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMTNfMTkg/MDAxNzM0MDY0NjcwMTc5.8KFYt612k6658FFPC6MYVTAc0Axfmsux5-DT8EvhveEg.R3q-LdxVSnHwOza-kCMJc4gUM8J18LfDTsgWwnTk_Mcg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "쉐보레 이쿼녹스 / 카존3D 어라운드뷰 시즌5 / 고화질 10.25인치 전용모니터 사용으로 순정과 비교할수 없는 화질로 안전하게 운행하세요 ! [일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 쉐보레 이쿼녹스 2018 작업내용 : 카존3D 어라운드뷰 시즌5 작업시간 : 6~8시간 카존 3D 어라운드뷰 시즌5 작업을 위해 예약해 주시고 입고해주신 쉐보레 이쿼녹스 2018년식 차량입니다 흔하지는 않은 차량이죠 ?? 오늘 차량에 장착될 제품입니다 이쁘게 장착 해볼게요 !! 작..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224514289722?fromRss=true&trackingCode=rss",
+    "tags": [
+      "레이",
+      "순정옵션"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224513563231",
+    "date": "2026-12-13",
+    "category": "올인원·카플레이",
+    "car": "윈스톰",
+    "title": "윈스톰 안드로이드 올인원 해외직구 제품 장착 대행, 기존 후방카메라 연동 (일산 파주 김포)",
+    "summary": "이번 윈스톰은 기존 후방카메라를 교체하지 않고 새롭게 장착한 안드로이드 올인원 화면에서 확인할 수 있도록 작업했습니다. ■ 윈스톰 안드로이드 올인원 장착 완료! 기존 후방카메라까지 그대로 연동했으며 작업시간은 약 1시간~1시간 30분 정도 소요되었습니다. 차종과 연식, 고장 증상을 보내주시면 빠른 상담이 가능합니다.",
+    "description": "^^ 오늘 소개해 드릴 차량은 GM대우 윈스톰 익스트림입니다. 요즘은 해외직구를 통해 차량용 안드로이드 올인원을 직접 구매하시는 분들이 많으시죠? 하지만 제품을 구매하고 나서 막상 어디에서 장착해야 할지 고민하시는 분들도 계십니다. 이번 윈스톰 역시 고객님께서 해외직구로 직접 구매해 오신 안드로이드 올인원 제품으로 장착 작업만 진행했습니다. 기존에 사용하시던 후방카메라도 그대로 연동해 드렸습니다. ■ 오늘의 작업 내용 차량 : GM대우 윈스톰 익스트림 작업 내용 : 안드로이드 올인원 장착 대행 제품 : 고객님 해외직구 지참 제품 기존 후방카메라 연동 작업시간 : 약 1시간~1시간 30분 ■ 윈스톰 기존 내비게이션과 오디오 작업 전 윈스톰의 센터페시아 모습입니다. 상단에는 기존 내비게이션이 장착되어 있고 하단에는 오디오가 별도로 구성되어 있습니다. 윈스톰처럼 출시된 지 오래된 차량도 안드로이드 올인원을 장착하면 다양한 멀티미디어 기능을 이용할 수 있습니다. 차량을 바꾸지 않고도 실내 분위기와 편의성을 바꿀 수 있는 작업 중 하나죠. ■ 해외직구 안드로이드 올인원 장착 고객님께서 직접 구매해 오신 세로형 안드로이드 올인원을 장착한 모습입니다. 기존 내비게이션과 오디오가 있던 공간을 활용하여 세로형 대화면이 자리 잡았습니다. 기존 센터페시아와 비교해 보면 실내 분위기가 많이 달라진 것을 확인하실 수 있습니다. 하단의 공조기와 각종 버튼도 기존 위치에 자리하고 있습니다. ■ 안드로이드 올인원으로 어떤 기능을 사용할 수 있을까요? 안드로이드 올인원은 일반적인 내비게이션과 달리 스마트폰이나 태블릿처럼 다양한 애플리케이션을 활용할 수 있다는 장점이 있습니다. 블루투스, 라디오, 음악 재생, 지도, 차량 설정 등 여러 메뉴를 화면에서 확인할 수 있습니다. 물론 제품의 사양과 안드로이드 버전에 따라 지원되는 기능에는 차이가 있을 수 있습니다. ■ 구글 플레이스토어와 인터넷 사용 구글 플레이스토어 화면입니다. 구글 계정 로그인과 인터넷 연결을 통해 해당 기기에서 지원하는 애플리케이션을 설치할 수 있습니다. 영상 재생 화면과 애플리케이션 인터페이스도 확인했습니다. 정상적으로 사용하고 있는 후방카메라까지 불필요하게 교체할 필요는 없겠죠? ■ 윈스톰 안드로이드 올인원 장착 완료! 기존 후방카메라까지 그대로 연동했으며 작업시간은 약 1시간~1시간 30분 정도 소요되었습니다.",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTIg/MDAxNzk3MDU3OTQ3MTYy.iw1NEC-QPTgmlTRH7uQGpwts5DhMJ69DfSTxWKXI4t0g.oQI35lAPR3LTzUkgnJvnkIUEfsHjPg-ExMzMAx0kUssg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfNDEg/MDAxNzk3MDU3OTU2MDE4.gRPwlK3JMeBntxIcnMoK7KMGB-fylZvAtDSASFkNGDsg.JQpP-S4nSHFqwiyvg5kleoPP6lUBAQeRz1T3T0BsLi0g.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTkz/MDAxNzk3MDU3OTYwNTk0.1YvRs2UeXyGbjhhwkJuakuU73z35UtnWGVknrgv9Xiwg.Uh-tOeshHflEAUELkFduAcMPn20cwe-S0_EWvRANFeQg.JPEG/02_%EC%9E%A5%EC%B0%A9%EC%A0%84_%EA%B8%B0%EC%A1%B4%EB%82%B4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTQ0/MDAxNzk3MDU3OTY0Nzg5.n8cHsc3pO7TanVfywopSl58ahvowItsaabhGRQZnjOgg.nXAkNqQDmKPDNCikGOYZlW830s_VcbMXIE1qbduWQocg.JPEG/03_%EC%9E%A5%EC%B0%A9%ED%9B%84_%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfNDMg/MDAxNzk3MDU3OTcwMTkz.0K-7mzM9vm1R_WOYa_uHOPb-jx8h1GpJR0hVbLYtlgEg.VrzWWAySuGQzgKaCCHSUOJVBglWzHNepWdl1g6hKdycg.JPEG/04_%EC%95%B1%EB%AA%A9%EB%A1%9D_%EA%B8%B0%EB%B3%B8.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTQ3/MDAxNzk3MDU3OTcyMzIz.xpZ1D62pn6SehbHGDTtNIoHdGqHOH0jUFSnHsExxRngg.JinvEBTAQE9syTNtCbbhNU2fCamQW3WnlI1k0yt8Pdwg.JPEG/05_%EC%95%B1%EB%AA%A9%EB%A1%9D_%EC%B6%94%EA%B0%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMjYy/MDAxNzk3MDU3OTgyMDY1.C1YQjDlcU3rG6v9BwquDOveKJzhoi2qnWUdUQW4OeoQg.80ZBwApbYw4kJKtLYEwMgc7oXO_kMJDrPTtc8tFuJQ0g.JPEG/06_%EA%B5%AC%EA%B8%80%ED%94%8C%EB%A0%88%EC%9D%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTU1/MDAxNzk3MDU3OTg1OTI3.nEJ0WWFthwDXuzXf4y49XgIqJAw-kI8D0dD2TvWg7lgg.BRpbAth1oXdchy291rqQOEMrXjMPXHQd0dAnCbXwY6Ig.JPEG/07_%ED%81%AC%EB%A1%AC.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTIy/MDAxNzk3MDU3OTg5NTgy.QKbrrr3FinILORbW4inXmLDd1Ib53FhPuMQqiL-gEZsg.Wbgvve1x9KvjjdUdtC3_EUZajyo_jZLojNKYE84PU4Ag.JPEG/08_%EB%9D%BC%EB%94%94%EC%98%A4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfOTQg/MDAxNzk3MDU3OTk0Mjk5.-mzEeEh5-XJ-MV3x3geFy9rauMJrU8povBqtrkO_xT4g.JMOeHC6RO5UDlELj5HN4cI6LBtU4tDbqJfHHyoQTW2Ug.JPEG/09_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%ED%99%88.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTM3/MDAxNzk3MDU3OTk5NjYw.PKWoFQasldFH9gjzsJSbytGw4m1BqaWVKCUazbBINZEg.0HnLUVIxZxov89qNoubbazOHpdN7QdahgegZBdyC0RIg.JPEG/10_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%EC%9E%AC%EC%83%9D%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfOTgg/MDAxNzk3MDU4MDAyOTYw.z-_iwfyl0zK0NeQrIbfECFABmdAbc3A_jQisUDEgkiYg.sjakFZBpsMAOAZZvS8YJc4UTF7gc4vZrYH3_wlFtJ_gg.JPEG/11_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%EC%98%81%EC%83%81.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMjUg/MDAxNzk3MDU4MDA4NDYw.AApwLHOCM916N3azWoXtT_o_4FwPJ7Nm5XlyuDf-Zd4g.xhKsIAxip6QX7xvSLXCXPok3clcUgY0c5_3rj5Am-PEg.JPEG/12_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%EC%A0%84%EC%B2%B4%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTA2/MDAxNzk3MDU4MDEwMjQ2.jL3EEzqacaZIuPOD2HZfzBiFBpQPvqwqAR8z-wLW7osg.ahXahWuewIDfSAJBR3fzyT_eNrNzHoqyD6_eDxcGVqUg.JPEG/13_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%ED%99%95%EB%8C%80%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfNTAg/MDAxNzk3MDU4MDE5ODM2.nPz7-liJJhNVUySBH2UN3isC2EiSyCeKF-_XxCJbvN4g.7Qf-u6mTeuSppJmfWuHILUPalNhvTSuwbCp1gXumFeQg.JPEG/14_%EA%B8%B0%EC%A1%B4%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC%EC%97%B0%EB%8F%99.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTIg/MDAxNzk3MDU3OTQ3MTYy.iw1NEC-QPTgmlTRH7uQGpwts5DhMJ69DfSTxWKXI4t0g.oQI35lAPR3LTzUkgnJvnkIUEfsHjPg-ExMzMAx0kUssg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "~!"
+      },
+      {
+        "type": "text",
+        "text": "^^"
+      },
+      {
+        "type": "text",
+        "text": "오늘 소개해 드릴 차량은 GM대우 윈스톰 익스트림입니다."
+      },
+      {
+        "type": "text",
+        "text": "요즘은 해외직구를 통해 차량용 안드로이드 올인원을 직접 구매하시는 분들이 많으시죠?"
+      },
+      {
+        "type": "text",
+        "text": "하지만 제품을 구매하고 나서 막상 어디에서 장착해야 할지 고민하시는 분들도 계십니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 윈스톰 역시 고객님께서 해외직구로 직접 구매해 오신 안드로이드 올인원 제품으로 장착 작업만 진행했습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존에 사용하시던 후방카메라도 그대로 연동해 드렸습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfNDEg/MDAxNzk3MDU3OTU2MDE4.gRPwlK3JMeBntxIcnMoK7KMGB-fylZvAtDSASFkNGDsg.JQpP-S4nSHFqwiyvg5kleoPP6lUBAQeRz1T3T0BsLi0g.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "■ 오늘의 작업 내용"
+      },
+      {
+        "type": "text",
+        "text": "차량 : GM대우 윈스톰 익스트림"
+      },
+      {
+        "type": "text",
+        "text": "작업 내용 : 안드로이드 올인원 장착 대행"
+      },
+      {
+        "type": "text",
+        "text": "제품 : 고객님 해외직구 지참 제품"
+      },
+      {
+        "type": "text",
+        "text": "기존 후방카메라 연동"
+      },
+      {
+        "type": "text",
+        "text": "작업시간 : 약 1시간~1시간 30분"
+      },
+      {
+        "type": "text",
+        "text": "■ 윈스톰 기존 내비게이션과 오디오"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTkz/MDAxNzk3MDU3OTYwNTk0.1YvRs2UeXyGbjhhwkJuakuU73z35UtnWGVknrgv9Xiwg.Uh-tOeshHflEAUELkFduAcMPn20cwe-S0_EWvRANFeQg.JPEG/02_%EC%9E%A5%EC%B0%A9%EC%A0%84_%EA%B8%B0%EC%A1%B4%EB%82%B4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "작업 전 윈스톰의 센터페시아 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "상단에는 기존 내비게이션이 장착되어 있고 하단에는 오디오가 별도로 구성되어 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "윈스톰처럼 출시된 지 오래된 차량도 안드로이드 올인원을 장착하면 다양한 멀티미디어 기능을 이용할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "차량을 바꾸지 않고도 실내 분위기와 편의성을 바꿀 수 있는 작업 중 하나죠."
+      },
+      {
+        "type": "text",
+        "text": "■ 해외직구 안드로이드 올인원 장착"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTQ0/MDAxNzk3MDU3OTY0Nzg5.n8cHsc3pO7TanVfywopSl58ahvowItsaabhGRQZnjOgg.nXAkNqQDmKPDNCikGOYZlW830s_VcbMXIE1qbduWQocg.JPEG/03_%EC%9E%A5%EC%B0%A9%ED%9B%84_%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "고객님께서 직접 구매해 오신 세로형 안드로이드 올인원을 장착한 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 내비게이션과 오디오가 있던 공간을 활용하여 세로형 대화면이 자리 잡았습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 센터페시아와 비교해 보면 실내 분위기가 많이 달라진 것을 확인하실 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "하단의 공조기와 각종 버튼도 기존 위치에 자리하고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 안드로이드 올인원으로 어떤 기능을 사용할 수 있을까요?"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfNDMg/MDAxNzk3MDU3OTcwMTkz.0K-7mzM9vm1R_WOYa_uHOPb-jx8h1GpJR0hVbLYtlgEg.VrzWWAySuGQzgKaCCHSUOJVBglWzHNepWdl1g6hKdycg.JPEG/04_%EC%95%B1%EB%AA%A9%EB%A1%9D_%EA%B8%B0%EB%B3%B8.jpg?type=w800"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTQ3/MDAxNzk3MDU3OTcyMzIz.xpZ1D62pn6SehbHGDTtNIoHdGqHOH0jUFSnHsExxRngg.JinvEBTAQE9syTNtCbbhNU2fCamQW3WnlI1k0yt8Pdwg.JPEG/05_%EC%95%B1%EB%AA%A9%EB%A1%9D_%EC%B6%94%EA%B0%80.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "안드로이드 올인원은 일반적인 내비게이션과 달리 스마트폰이나 태블릿처럼 다양한 애플리케이션을 활용할 수 있다는 장점이 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "블루투스, 라디오, 음악 재생, 지도, 차량 설정 등 여러 메뉴를 화면에서 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "물론 제품의 사양과 안드로이드 버전에 따라 지원되는 기능에는 차이가 있을 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 구글 플레이스토어와 인터넷 사용"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMjYy/MDAxNzk3MDU3OTgyMDY1.C1YQjDlcU3rG6v9BwquDOveKJzhoi2qnWUdUQW4OeoQg.80ZBwApbYw4kJKtLYEwMgc7oXO_kMJDrPTtc8tFuJQ0g.JPEG/06_%EA%B5%AC%EA%B8%80%ED%94%8C%EB%A0%88%EC%9D%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "구글 플레이스토어 화면입니다."
+      },
+      {
+        "type": "text",
+        "text": "구글 계정 로그인과 인터넷 연결을 통해 해당 기기에서 지원하는 애플리케이션을 설치할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "티맵이나 카카오내비 같은 내비게이션 앱도 기기와 앱의 호환 여부에 따라 이용할 수 있습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTU1/MDAxNzk3MDU3OTg1OTI3.nEJ0WWFthwDXuzXf4y49XgIqJAw-kI8D0dD2TvWg7lgg.BRpbAth1oXdchy291rqQOEMrXjMPXHQd0dAnCbXwY6Ig.JPEG/07_%ED%81%AC%EB%A1%AC.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "크롬 인터넷 브라우저도 실행할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "스마트폰 핫스팟 등을 이용해 인터넷을 연결하면 지원되는 온라인 기능을 활용할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 기본적인 라디오 기능도 확인합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTIy/MDAxNzk3MDU3OTg5NTgy.QKbrrr3FinILORbW4inXmLDd1Ib53FhPuMQqiL-gEZsg.Wbgvve1x9KvjjdUdtC3_EUZajyo_jZLojNKYE84PU4Ag.JPEG/08_%EB%9D%BC%EB%94%94%EC%98%A4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "FM 라디오 화면입니다."
+      },
+      {
+        "type": "text",
+        "text": "안드로이드 올인원이라고 해서 인터넷을 이용하는 기능만 있는 것은 아닙니다."
+      },
+      {
+        "type": "text",
+        "text": "기본적인 라디오 기능도 사용할 수 있어 평소 라디오를 즐겨 들으시는 분들에게도 편리합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 윈스톰 안드로이드 올인원 유튜브 실행"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfOTQg/MDAxNzk3MDU3OTk0Mjk5.-mzEeEh5-XJ-MV3x3geFy9rauMJrU8povBqtrkO_xT4g.JMOeHC6RO5UDlELj5HN4cI6LBtU4tDbqJfHHyoQTW2Ug.JPEG/09_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%ED%99%88.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "유튜브 애플리케이션을 실행한 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 내비게이션에서는 이용하기 어려웠던 다양한 영상 콘텐츠를 안드로이드 올인원에서 이용할 수 있습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTM3/MDAxNzk3MDU3OTk5NjYw.PKWoFQasldFH9gjzsJSbytGw4m1BqaWVKCUazbBINZEg.0HnLUVIxZxov89qNoubbazOHpdN7QdahgegZBdyC0RIg.JPEG/10_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%EC%9E%AC%EC%83%9D%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfOTgg/MDAxNzk3MDU4MDAyOTYw.z-_iwfyl0zK0NeQrIbfECFABmdAbc3A_jQisUDEgkiYg.sjakFZBpsMAOAZZvS8YJc4UTF7gc4vZrYH3_wlFtJ_gg.JPEG/11_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%EC%98%81%EC%83%81.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "영상 재생 화면과 애플리케이션 인터페이스도 확인했습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMjUg/MDAxNzk3MDU4MDA4NDYw.AApwLHOCM916N3azWoXtT_o_4FwPJ7Nm5XlyuDf-Zd4g.xhKsIAxip6QX7xvSLXCXPok3clcUgY0c5_3rj5Am-PEg.JPEG/12_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%EC%A0%84%EC%B2%B4%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfMTA2/MDAxNzk3MDU4MDEwMjQ2.jL3EEzqacaZIuPOD2HZfzBiFBpQPvqwqAR8z-wLW7osg.ahXahWuewIDfSAJBR3fzyT_eNrNzHoqyD6_eDxcGVqUg.JPEG/13_%EC%9C%A0%ED%8A%9C%EB%B8%8C_%ED%99%95%EB%8C%80%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "전체화면으로 전환해 영상도 감상할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "차량에서 대기하는 시간이 많거나 캠핑, 차박 등을 즐기시는 분들에게 활용도가 높은 기능입니다."
+      },
+      {
+        "type": "text",
+        "text": "물론 동영상 시청과 인터넷 조작은 반드시 차량을 안전하게 정차한 상태에서 이용하셔야 합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 기존 후방카메라는 그대로 사용합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTJfNTAg/MDAxNzk3MDU4MDE5ODM2.nPz7-liJJhNVUySBH2UN3isC2EiSyCeKF-_XxCJbvN4g.7Qf-u6mTeuSppJmfWuHILUPalNhvTSuwbCp1gXumFeQg.JPEG/14_%EA%B8%B0%EC%A1%B4%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC%EC%97%B0%EB%8F%99.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "안드로이드 올인원 장착 시 기존에 사용하던 후방카메라까지 교체해야 하는지 궁금해하시는 분들이 계시는데요."
+      },
+      {
+        "type": "text",
+        "text": "기존 후방카메라의 영상 신호와 전원 규격이 호환된다면 그대로 연동하는 것도 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 윈스톰은 기존 후방카메라를 교체하지 않고 새롭게 장착한 안드로이드 올인원 화면에서 확인할 수 있도록 작업했습니다."
+      },
+      {
+        "type": "text",
+        "text": "후방 영상과 주차 가이드라인이 표시되는 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "넓어진 화면을 통해 차량 뒤쪽의 상황을 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "정상적으로 사용하고 있는 후방카메라까지 불필요하게 교체할 필요는 없겠죠?"
+      },
+      {
+        "type": "text",
+        "text": "■ 해외직구 안드로이드 제품도 장착 가능한가요?"
+      },
+      {
+        "type": "text",
+        "text": "고객님께서 직접 구매해 오신 제품의 장착 작업도 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "다만 해외직구 제품은 차량별 마감재와 배선 구성, CANBUS 지원 여부, 기존 오디오 및 후방카메라와의 호환성이 제품마다 다를 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "같은 차종용으로 판매되는 제품이라도 구성품이나 지원 기능에 차이가 있을 수 있기 때문에 구매 전 확인하시는 것이 좋습니다."
+      },
+      {
+        "type": "text",
+        "text": "제품을 이미 구매하셨다면 차량명과 연식, 구매하신 제품의 사진이나 판매 페이지를 함께 보내주시면 장착 가능 여부를 확인하는 데 도움이 됩니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 윈스톰 안드로이드 올인원 장착 완료!"
+      },
+      {
+        "type": "text",
+        "text": "이번 작업은 고객님께서 구매해 오신 안드로이드 올인원의 장착 대행으로 진행했습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 후방카메라까지 그대로 연동했으며 작업시간은 약 1시간~1시간 30분 정도 소요되었습니다."
+      },
+      {
+        "type": "text",
+        "text": "일산, 고양, 파주, 운정, 금촌, 김포, 인천 검단 및 서울 강서구, 은평구 인근에서 해외직구 안드로이드 올인원 장착점을 찾고 계신다면 편하게 문의해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "고객님께서 구매하신 제품과 차량에 맞는 작업 방법을 안내해 드리겠습니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘도 믿고 차량을 맡겨주셔서 감사합니다. ^^"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "■ 12볼트스토리 예약 및 상담 안내"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 수리, 블랙박스 장착, 후방카메라, 안드로이드 올인원 등 자동차 전장 작업은 방문 예약제로 운영합니다."
+      },
+      {
+        "type": "text",
+        "text": "📍 네이버 방문 예약하기"
+      },
+      {
+        "type": "text",
+        "text": "원하는 날짜와 시간을 선택해 예약하세요."
+      },
+      {
+        "type": "text",
+        "text": "💬 카카오톡 1:1 상담하기"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식, 고장 증상을 보내주시면 빠른 상담이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "일요일 휴무"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224513563231?fromRss=true&trackingCode=rss",
+    "tags": [
+      "윈스톰",
+      "올인원·카플레이",
+      "윈스톰,윈스톰익스트림,윈스톰안드로이드,윈스톰안드로이드올인원,윈스톰내비게이션,윈스톰후방카메라,안드로이드올인원,안드로이드내비게이션,해외직구안드로이드,직구안드로이드장착,안드로이드장착대행,고객지참제품장착,일산안드로이드,파주안드로이드,운정안드로이드,김포안드로이드,고양안드로이드,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224513330171",
     "date": "2026-12-12",
@@ -8733,347 +9520,6 @@ window.WORKS_DATA = [
       "파주 LF쏘나타 뉴라이즈",
       "사이드미러",
       "LF쏘나타뉴라이즈,쏘나타뉴라이즈,쏘나타사이드미러,쏘나타사이드미러수리,쏘나타뉴라이즈사이드미러,사이드미러파손,사이드미러파손수리,사이드미러유리파손,사이드미러거울교체,사이드미러커버파손,사이드미러부분수리,사이드미러수리비용,사이드미러전체교체,일산사이드미러수리,파주사이드미러수리,덕이동사이드미러수리,일산자동차수리,일산자동차용품,12볼트스토리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465735786",
-    "date": "2026-11-05",
-    "category": "옵틱글래스",
-    "car": "파주 BMW X6",
-    "title": "일산 파주 BMW X6 옵틱글래스 광각미러 장착, 사이드미러 사각지대 시야 개선 ㅣ 보이는 만큼 안전합니다 .",
-    "summary": "🔧 작업 내용 ✔ 차량 : BMW X6 xDrive40i ✔ 제품 : 옵틱글래스(Optic-Glass) 광각미러 ✔ 작업 : 순정 사이드미러 유리 탈거 및 광각미러 장착 ✔ 작업시간 : 30분 안녕하세요. 일산 자동차 전장 전문점 12볼트스토리입니다.",
-    "description": "🔧 작업 내용 ✔ 차량 : BMW X6 xDrive40i ✔ 제품 : 옵틱글래스(Optic-Glass) 광각미러 ✔ 작업 : 순정 사이드미러 유리 탈거 및 광각미러 장착 ✔ 작업시간 : 30분 안녕하세요. 일산 자동차 전장 전문점 12볼트스토리입니다. 이번 작업 차량은 BMW X6입니다. 차체가 크고 높은 SUV는 운전석에서 확인할 수 있는 주변 시야가 중요한데요. 특히 차선 변경이나 좁은 도로에서의 주행, 주차 과정에서는 사이드미러를 통해 주변 차량과 장애물을 정확하게 확인하는 것이 중요합니다. 이번 BMW X6에는 기존 사이드미러보다 넓은 범위의 후측방을 확인할 수 있도록 옵틱글래스 광각미러를 장착했습니다.",
-    "points": [
-      "차종과 순정 미러 사양 확인",
-      "기존 미러 탈거 후 차종 전용 제품 장착",
-      "장착 후 좌우 시야와 관련 기능 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjIy/MDAxNzkzODQ1MTE4ODcy.REthSe5bGUu-jCvoDi5EtLeguNbmETWmXtXqELAR-K4g.ShlezRsixVUaEv6VGW_42JJXB7P6AKbwCBrZP0rFjtcg.JPEG/KakaoTalk_20261105_103614608_01.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjIg/MDAxNzkzODQ1MTc3NzM1.Z0H_9yj-sgbbQykHfSPnyyrYLqo1l7ZRBWzwIOMckHYg.wo8CWWJ8SW-o2CVEkKh1TOqaGXj5aCpKC_ibvpojtikg.JPEG/KakaoTalk_20261105_103614608_04.jpg?type=w400",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMTc3/MDAxNzkzODQ1MTY3Mjk1.L-rvQa7n3Z4FNEwYm3wKP2kNF0eIcVrl_797v32riaUg.QsFbLfTMhS2Wcs7oDzniVAF6Fc6nKnNLWc-b7gOaSnMg.JPEG/KakaoTalk_20261105_103614608_03.jpg?type=w400",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMTMy/MDAxNzkzODQ1MTg2NTM4.2dFQNLn2MPhUKqHE0qJq0OeXXxTcdLikgrOdEAZSIAUg.PoSN58s6PGiRG2tFi0HVVcom2DhZVCU2LJJUt5v64EIg.JPEG/KakaoTalk_20261105_103614608_05.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMTk4/MDAxNzkzODQ1MjA4Mjgz.OgNbZU8VG9JDFay7CV8CHryleSzppU7UIY0UXtlU1CIg.T2kjIO57AsLYf4ALXo4-0Nbh1irNAvcxkCh-pmMbs-Ag.JPEG/KakaoTalk_20261105_103614608_06.jpg?type=w400",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjYx/MDAxNzkzODQ1MjA4Mjg2._TCz6Jn2KWdY3KeFzmRErslrF2H3cZxbZX6Gc4wCHzcg.wmW6FmkHvfW7y5s-KI74PeFxBaD0aoHz7_fTnx-tRJAg.JPEG/KakaoTalk_20261105_103614608_07.jpg?type=w400"
-    ],
-    "captions": [
-      "파주 BMW X6 · 일산 파주 BMW X6 옵틱글래스 광각미러 장착, 사이드미러 사각지대 시야 개선 ㅣ 보이는 만큼 안전합니다 . 작업사진 1",
-      "파주 BMW X6 · 일산 파주 BMW X6 옵틱글래스 광각미러 장착, 사이드미러 사각지대 시야 개선 ㅣ 보이는 만큼 안전합니다 . 작업사진 2",
-      "파주 BMW X6 · 일산 파주 BMW X6 옵틱글래스 광각미러 장착, 사이드미러 사각지대 시야 개선 ㅣ 보이는 만큼 안전합니다 . 작업사진 3",
-      "파주 BMW X6 · 일산 파주 BMW X6 옵틱글래스 광각미러 장착, 사이드미러 사각지대 시야 개선 ㅣ 보이는 만큼 안전합니다 . 작업사진 4",
-      "파주 BMW X6 · 일산 파주 BMW X6 옵틱글래스 광각미러 장착, 사이드미러 사각지대 시야 개선 ㅣ 보이는 만큼 안전합니다 . 작업사진 5",
-      "파주 BMW X6 · 일산 파주 BMW X6 옵틱글래스 광각미러 장착, 사이드미러 사각지대 시야 개선 ㅣ 보이는 만큼 안전합니다 . 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465735786?fromRss=true&trackingCode=rss",
-    "tags": [
-      "파주 BMW X6",
-      "옵틱글래스",
-      "BMWX6,BMWX6광각미러,BMW광각미러,X6사이드미러,옵틱글래스,옵틱글래스광각미러,BMW사이드미러교체,수입차광각미러,자동차광각미러,사이드미러광각미러,사이드미러사각지대,사이드미러시야개선,일산광각미러,파주광각미러,일산수입차용품,일산자동차용품,일산자동차전장,덕이동자동차용품,12볼트스토리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465725272",
-    "date": "2026-11-05",
-    "category": "사이드미러",
-    "car": "파주 아반떼 AD",
-    "title": "일산 파주 아반떼 AD 사이드미러 접고 펼때 소음 발생, 폴딩모터 부분수리 / 교체보다 저렴하게 수리하세요 !",
-    "summary": "🔧 작업 내용 ✔ 차량 : 현대 아반떼 AD ✔ 제품 : 사이드미러 폴딩모터 ✔ 작업 : 사이드미러 폴딩 소음 점검 및 폴딩모터 부분수리 ✔ 작업시간 : 30~40분 안녕하세요. 일산 자동차 전장 전문점 12볼트스토리입니다.",
-    "description": "🔧 작업 내용 ✔ 차량 : 현대 아반떼 AD ✔ 제품 : 사이드미러 폴딩모터 ✔ 작업 : 사이드미러 폴딩 소음 점검 및 폴딩모터 부분수리 ✔ 작업시간 : 30~40분 안녕하세요. 일산 자동차 전장 전문점 12볼트스토리입니다. 이번에 입고된 차량은 현대 아반떼 AD입니다. 사이드미러를 접거나 펼칠 때 평소와 다른 소음이 발생하는 증상으로 방문해 주셨습니다. 사이드미러 폴딩 소음은 모터나 내부 기어 등 구동계통의 이상으로 발생할 수 있습니다. 이런 경우 사이드미러 전체를 교체하기 전에 내부 부품의 상태를 확인하고 부분수리가 가능한지 점검하는 것이 좋습니다. ■ 아반떼 AD 사이드미러 폴딩 시 소음 발생 사이드미러는 주차하거나 차량 문을 잠글 때 반복적으로 접히고 펼쳐지는 부품입니다.",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMTU0/MDAxNzkzODQ0NjA4OTYx.RXARuknjStkTJXRCh3zT2PHDeYHNHiE4HA7l2D9ihpEg.cW-ujipUbNyInoi6zmnqsIusjqvCFczY13SlvbscCHwg.JPEG/KakaoTalk_20261105_103637098.jpg?type=w400",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfNzAg/MDAxNzkzODQ0NjE1NzU2.Dytb5_V0aFU7sr7UFv_QgZVa1qqtNjPAiRJzjUkpMG0g.FCth0NzwXdRT2UooLaO75wfCH17mARNLR45tqSzVBiIg.JPEG/KakaoTalk_20261105_103637098_01.jpg?type=w400",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjAg/MDAxNzkzODQ0Njg0ODQx.R--XVk2p9cna1hi6zE3z5PTh3LAxtfho22_aQ-6tbXQg.Xp6WIhoOYkfjwqV1Nw9JURAv0Amy4tXcXaNuxHOMOWgg.JPEG/KakaoTalk_20261105_103637098_02.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjQx/MDAxNzkzODQ0NzEwNDEw.fEPp7TWdqdbC2PxsNOWEvzztLXHUJVoCU2kukVDOvQIg.2e3Zyq9nLLIO7-xKgL4ZjnbdVaK7s7DLj_p7kbJ-c8Ug.JPEG/KakaoTalk_20261105_103637098_06.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjUy/MDAxNzkzODQ0NzgzNjMw.Kg4UyS0rat2Ms_FSMvtF9TXbm-b88sz_pVX8Hw6qS1og.0zB3tZGpnYNSPky-9Bqi1bhd-1Nyrp0S7rrgKOB963Yg.JPEG/KakaoTalk_20261105_103637098_04.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjA2/MDAxNzkzODQ0NzY5NDAw.o2C2RGR5zpTFySKsOs9j2FmTO4b1inAWsQwZjwIWwnkg.PICZMXKwNP2fKFYJKnSdi4TZuI9FX2NCHCRK0YmyDbsg.JPEG/KakaoTalk_20261105_103637098_05.jpg?type=w800"
-    ],
-    "captions": [
-      "파주 아반떼 AD · 일산 파주 아반떼 AD 사이드미러 접고 펼때 소음 발생, 폴딩모터 부분수리 / 교체보다 저렴하게 수리하세요 ! 작업사진 1",
-      "파주 아반떼 AD · 일산 파주 아반떼 AD 사이드미러 접고 펼때 소음 발생, 폴딩모터 부분수리 / 교체보다 저렴하게 수리하세요 ! 작업사진 2",
-      "파주 아반떼 AD · 일산 파주 아반떼 AD 사이드미러 접고 펼때 소음 발생, 폴딩모터 부분수리 / 교체보다 저렴하게 수리하세요 ! 작업사진 3",
-      "파주 아반떼 AD · 일산 파주 아반떼 AD 사이드미러 접고 펼때 소음 발생, 폴딩모터 부분수리 / 교체보다 저렴하게 수리하세요 ! 작업사진 4",
-      "파주 아반떼 AD · 일산 파주 아반떼 AD 사이드미러 접고 펼때 소음 발생, 폴딩모터 부분수리 / 교체보다 저렴하게 수리하세요 ! 작업사진 5",
-      "파주 아반떼 AD · 일산 파주 아반떼 AD 사이드미러 접고 펼때 소음 발생, 폴딩모터 부분수리 / 교체보다 저렴하게 수리하세요 ! 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465725272?fromRss=true&trackingCode=rss",
-    "tags": [
-      "파주 아반떼 AD",
-      "사이드미러",
-      "일산사이드미러수리,파주사이드미러수리,아반떼AD사이드미러,아반떼AD폴딩모터,아반떼사이드미러소음,사이드미러폴딩소음,사이드미러폴딩불량,사이드미러폴딩모터,폴딩모터부분수리,사이드미러부분수리,사이드미러수리비용,사이드미러접힐때소음,일산자동차수리,덕이동자동차수리,12볼트스토리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465560987",
-    "date": "2026-11-05",
-    "category": "기타작업",
-    "car": "아반떼AD 스포츠 / 1열 및 2열",
-    "title": "[일산 파주 운정 김포 고양] 아반떼AD 스포츠 / 1열 및 2열 LED풋등시공",
-    "summary": "2018.11.5. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 아반테AD 스포츠 작업내용 : LED풋등 작업시간 30분1열 및 2열 풋등시공을 위해 입고된 아반떼AD스포츠 차량입니다 검정색 차량도 나름 분위기가 있네요 ^^ 우선 고객님께서…",
-    "description": "2018.11.5. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 아반테AD 스포츠 작업내용 : LED풋등 작업시간 30분1열 및 2열 풋등시공을 위해 입고된 아반떼AD스포츠 차량입니다 검정색 차량도 나름 분위기가 있네요 ^^ 우선 고객님께서 시간이 넉넉하지 못하다 하셔서 바로 작업을 시작합니다 작업요청시 1열은 은은하게 2열은 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODExMDVfMTMz/MDAxNTQxMzgwNzgxMzQ3.Xve1DF7LfzQbMJsDHw8v7iBAKh2yXM0nIKkrwLnzWtQg.vf14A7s4751YBHLtZou-iCTaLHxDVG3_I8bV7fs4n2wg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "아반떼AD 스포츠 / 1열 및 2열 · [일산 파주 운정 김포 고양] 아반떼AD 스포츠 / 1열 및 2열 LED풋등시공 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465560987?fromRss=true&trackingCode=rss",
-    "tags": [
-      "아반떼AD 스포츠 / 1열 및 2열",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465560776",
-    "date": "2026-11-05",
-    "category": "기타작업",
-    "car": "스포티지R / 네비게이션 고장",
-    "title": "[일산 파주 운정 김포 고양]스포티지R / 네비게이션 고장 교체 / 파인드라이브 몬스터8 / 8인치 네비게이션 매립",
-    "summary": "2019.11.5. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 스포티지 R 작업내용 : 네비게이션 교체 작업시간 : 1시간 30분 네비게이션이 켜지지 않아 점검 받아보셨는데 ..",
-    "description": "2019.11.5. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 스포티지 R 작업내용 : 네비게이션 교체 작업시간 : 1시간 30분 네비게이션이 켜지지 않아 점검 받아보셨는데 .. 수리비용이 많이 나와서 교체를 결심하시고 12볼트스토리에 방문해주셨습니다 고객님께서 선택해주신 모델은 파인드라이브 몬스터8 제품이구요 기존에 네비게이션... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTExMDVfMTY5/MDAxNTcyOTE4NjQ5ODA4.0z30Aysaqj1EH1oYNyBawk7dDrZuj-upMD3-ExLnZAcg.xSXsBWlKrvxGEuSdYstz1Yqi19IZxjnFN806cybBv7cg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "스포티지R / 네비게이션 고장 · [일산 파주 운정 김포 고양]스포티지R / 네비게이션 고장 교체 / 파인드라이브 몬스터8 / 8인치 네비게이션 매립 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465560776?fromRss=true&trackingCode=rss",
-    "tags": [
-      "스포티지R / 네비게이션 고장",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465560619",
-    "date": "2026-11-05",
-    "category": "후방카메라",
-    "car": "싼타페DM",
-    "title": "싼타페DM / 후방카메라 고장으로 인한 교체 / 2채널 블랙박스 교체 장착 [일산 파주 운정 김포 고양]",
-    "summary": "2020.11.5. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 싼타페DM 작업내용 : 블랙박스 / 후방카메락 교체 작업시간 : 1시간 후방카메라 고장으로 인해 문의주시고 방문해주신 싼타페 차량입니다 와우~~ 차량이 너무 이쁘게 꾸며져 있네요 우…",
-    "description": "2020.11.5. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 싼타페DM 작업내용 : 블랙박스 / 후방카메락 교체 작업시간 : 1시간 후방카메라 고장으로 인해 문의주시고 방문해주신 싼타페 차량입니다 와우~~ 차량이 너무 이쁘게 꾸며져 있네요 우선 입고된 차량의 상태부터 확인하겠습니다 입고시에 장착되어 있던 후방카메라 이구요 음.... 12V STORY | 자동차 전장 전문",
-    "points": [],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMDExMDVfMjEz/MDAxNjA0NTQxNzAxODY4.tD5w79kE3z9-vYlwnwNSHFr6pntvc9aQ8n8ZWboLKOUg.B1JW_q-Ayy3WduyosyE8mUMu5PJ8Gr6Vxouh4rU6CkUg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "싼타페DM · 싼타페DM / 후방카메라 고장으로 인한 교체 / 2채널 블랙박스 교체 장착 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465560619?fromRss=true&trackingCode=rss",
-    "tags": [
-      "후방카메라",
-      "싼타페DM"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465560338",
-    "date": "2026-11-05",
-    "category": "기타작업",
-    "car": "올뉴K7 / 키방식 차량 / 스타트버튼",
-    "title": "올뉴K7 / 키방식 차량 / 스타트버튼시공 / 이지카S1 시동버튼 / 원격시동경보기 / 키돌리지 말고 간편하게 눌러서 시동거세요 ~ [일산 파주 운정 김포 고양]",
-    "summary": "2021.11.5. 5년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 올뉴K7 작업내용 : 이지카 S1 스타트버튼장착 작업시간 : 1시간 ~ 1시간 30분 스타트 버튼 장착을 위해 입고된 올뉴K7 차량입니다 기아 대형 세단으로 정말 많이 굴러다니는 차…",
-    "description": "2021.11.5. 5년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 올뉴K7 작업내용 : 이지카 S1 스타트버튼장착 작업시간 : 1시간 ~ 1시간 30분 스타트 버튼 장착을 위해 입고된 올뉴K7 차량입니다 기아 대형 세단으로 정말 많이 굴러다니는 차량인데요 .. 저도 개인적으로 참 좋아하는 차량이랍니다 오늘 입고된 차량은 LPI 택시 부활 차... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMTExMDVfMTc1/MDAxNjM2MDg4MjU0OTUy.uz1Wsq6ySqeB64DYISatavaxMuo2GVAwEbGOG5uziCog.UMWi6pESyk0GLPzdtDKnvJsSvqvzMGd_4vuSsVA8G5Yg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "올뉴K7 / 키방식 차량 / 스타트버튼 · 올뉴K7 / 키방식 차량 / 스타트버튼시공 / 이지카S1 시동버튼 / 원격시동경보기 / 키돌리지 말고 간편하게 눌러서 시동거세요 ~ [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465560338?fromRss=true&trackingCode=rss",
-    "tags": [
-      "올뉴K7 / 키방식 차량 / 스타트버튼",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465560179",
-    "date": "2026-11-05",
-    "category": "사이드미러",
-    "car": "NF쏘나타 / 전동접이",
-    "title": "NF쏘나타 / 전동접이사이드미러수리 / 폴딩기어 파손으로 인한 / 접힘불량 / 사이드미러 폴딩 모터 및 기어 교체 / 저렴하게 수리해서 사용하세요 ~[일산 파주",
-    "summary": "2021.11.5. 5년 전 오늘 운정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : NF쏘나타 작업내용 : 사이드미러 폴딩모터 및 기어 작업시간 : 30분 사이드미러 고장으로 인해 입고된 NF 쏘나타 차량입니다 오늘차량은 보조석 사이드미러가 문제가…",
-    "description": "2021.11.5. 5년 전 오늘 운정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : NF쏘나타 작업내용 : 사이드미러 폴딩모터 및 기어 작업시간 : 30분 사이드미러 고장으로 인해 입고된 NF 쏘나타 차량입니다 오늘차량은 보조석 사이드미러가 문제가 있어 보이죠 ??? 사진에 운전석만 접혀있는게 보여요 ~~ 이제 증상을 영상으로 보여드릴게요 !! 이러한 소... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMTExMDVfMTMx/MDAxNjM2MDg4NTA1MTIw.oUdhv33zUuc8UuLrWqeXgEV8l13eGNcpXh0BU8x057Yg.zalshyRQQUUdpjGPA5XrNJNBcOEu43JbKJOEZXiaVGQg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "NF쏘나타 / 전동접이 · NF쏘나타 / 전동접이사이드미러수리 / 폴딩기어 파손으로 인한 / 접힘불량 / 사이드미러 폴딩 모터 및 기어 교체 / 저렴하게 수리해서 사용하세요 ~[일산 파주 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465560179?fromRss=true&trackingCode=rss",
-    "tags": [
-      "NF쏘나타 / 전동접이",
-      "사이드미러"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465560023",
-    "date": "2026-11-05",
-    "category": "사이드미러",
-    "car": "니로",
-    "title": "니로 사이드미러 폴딩불량 / 안접히는 사이드미러 전체교체가 아닌 부분수리로 저렴하게 수리 가능합니다 / 사이드미러 수리전문 [일산 파주 운정 김포 고양]",
-    "summary": "2024.11.5. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 니로 작업내용 : 사이드미러 수리 작업시간 : 30분 운전석 사이드미러 폴딩이 되지 않아 방문해 주신 니로 차량입니다 니로 차량의 경우 사이드미러 모터 문제가 많이 발생하는 차량입니…",
-    "description": "2024.11.5. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 니로 작업내용 : 사이드미러 수리 작업시간 : 30분 운전석 사이드미러 폴딩이 되지 않아 방문해 주신 니로 차량입니다 니로 차량의 경우 사이드미러 모터 문제가 많이 발생하는 차량입니다 ... 구조상 그런것 같아요 .. 우선 증상부터 살펴볼게요 ! 증상은 이러합니다 아무런 움... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDExMDVfMTg1/MDAxNzMwNzY2NjcxMDgx.30WwIuFfd8Utkjp718tg1_fblFJrwCuuKaVAWLEKMiYg.3W1DnIqHfh10740iw8ca8lh83wRrru2EWXC73yVMxp4g.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "니로 · 니로 사이드미러 폴딩불량 / 안접히는 사이드미러 전체교체가 아닌 부분수리로 저렴하게 수리 가능합니다 / 사이드미러 수리전문 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465560023?fromRss=true&trackingCode=rss",
-    "tags": [
-      "니로",
-      "사이드미러"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465559841",
-    "date": "2026-11-05",
-    "category": "올인원·카플레이",
-    "car": "아우디A3",
-    "title": "아우디A3 / 안드로이드 오토 / 오작동 및 사용에 불편으로 인해 탈거요청 해주셔서 탈거만 해드렸어요 ! / 수입차 안드로이드 올인원 장착 전문 [일산 파주 운정",
-    "summary": "2024.11.5. 2년 전 오늘 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 아우디 A3 작업내용 : 안드로이드 올인원 탈거 작업시간 : 1시간 안드로이드 올인원이 장착된 아우디A3 차량이 사용에 불편함이 있으셔서 탈거를 위해 예약후 방문해 주셨…",
-    "description": "2024.11.5. 2년 전 오늘 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 아우디 A3 작업내용 : 안드로이드 올인원 탈거 작업시간 : 1시간 안드로이드 올인원이 장착된 아우디A3 차량이 사용에 불편함이 있으셔서 탈거를 위해 예약후 방문해 주셨습니다 장착은 다른곳에서 진행하셨던 차량이구요 버벅임과 여러가지 문제로 인해 탈거하신다고 합니다 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종별 순정 오디오·모니터 구성 확인",
-      "마감재와 인터페이스를 맞춰 기능 연동",
-      "카플레이·안드로이드오토 및 순정 기능 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDExMDVfMjgx/MDAxNzMwNzY4MTEyNDIx.nMZSFrz7axzs3461DnYIevtuT10ToZ2EpJfosrjg5skg.prk0Rv4RZpi5OTtW5ywOaCjlAu43LugZZF7n0RDXQs4g.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "아우디A3 · 아우디A3 / 안드로이드 오토 / 오작동 및 사용에 불편으로 인해 탈거요청 해주셔서 탈거만 해드렸어요 ! / 수입차 안드로이드 올인원 장착 전문 [일산 파주 운정 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465559841?fromRss=true&trackingCode=rss",
-    "tags": [
-      "아우디A3",
-      "올인원·카플레이"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224464755141",
-    "date": "2026-11-04",
-    "category": "사이드미러",
-    "car": "파주 그랜저TG",
-    "title": "일산 파주 그랜저TG 사이드미러 안 접힘, 폴딩기어 파손 부분수리 ㅣ 전체교체 말고 저렴하게 수리하세요 !",
-    "summary": "오늘 소개할 작업은 현대 그랜저TG 차량의 사이드미러 폴딩불량 수리입니다. 사이드미러가 정상적으로 접히지 않는 증상으로 입고되었으며, 내부 폴딩기어를 점검하고 파손된 부품을 교체한 사례입니다.",
-    "description": "오늘 소개할 작업은 현대 그랜저TG 차량의 사이드미러 폴딩불량 수리입니다. 사이드미러가 정상적으로 접히지 않는 증상으로 입고되었으며, 내부 폴딩기어를 점검하고 파손된 부품을 교체한 사례입니다. 🔧 작업 내용 ✔ 차량 : 현대 그랜저TG ✔ 제품 : 사이드미러 폴딩기어 ✔ 작업 : 사이드미러 폴딩불량 점검 및 폴딩기어 부분교체 ✔ 작업시간 : 30분 그랜저TG 사이드미러 폴딩불량 차량의 사이드미러 폴딩 기능은 주차하거나 좁은 공간을 이동할 때 자주 사용하는 편의 기능입니다. 하지만 오랜 기간 반복해서 접고 펴는 과정에서 내부 구동기어가 마모되거나 파손되면 폴딩 기능에 문제가 발생할 수 있습니다. 이번 그랜저TG 역시 사이드미러가 정상적으로 접히지 않는 상태였습니다.",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfOTcg/MDAxNzkzNzcyNDQ1NTEz.hkp4k-lDFl2qs4rfs414ZiV9FLc5uRJ7wfGqjC92_60g.tWChiRbkFgxgWxh1neqZr4QZuFXY-SL75IOjfRAs418g.JPEG/KakaoTalk_20261104_091707231.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMTA0/MDAxNzkzNzcyNzE2OTY3.T0R7mLVMMSJbc-dH1-Xfd2Czq0RNZ8fmM1DBUtnC-cwg.Qlj5Fp73g3lPrX_HiWnxype5evWLAOb6h1RJ53MFalwg.JPEG/KakaoTalk_20261104_091707231_01.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMjg1/MDAxNzkzNzcyNzI1OTEy.TLwuwo0wRy92FIPs2ZJNNft-AUUBK6GLnlCTc3UL0hcg.r425FDcjXWDnqLUra6-qMU80D22RRlvjgNsoWkSd59Yg.JPEG/KakaoTalk_20261104_091707231_02.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMzAg/MDAxNzkzNzcyNzM3Mjgz.7ldJY93g6fSD73PQV3PF38JVVivY5lMkZUBPyn9GV20g.eKDMos83E23VVt2em9Pv79bth1h3zC4rMwY13kZLUOYg.JPEG/KakaoTalk_20261104_091707231_04.jpg?type=w400",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMjYg/MDAxNzkzNzcyNzM3MzE5.PXyrJhLJZJbQVOuVwkD8Dt-dPWga_EmrKeBzTZdoo7Mg.Mn24uyU6PRWa9Irqn4HZsc_rAZ6nt1njVfnJmzuN7cgg.JPEG/KakaoTalk_20261104_091707231_03.jpg?type=w400",
-      "https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fldb-phinf.pstatic.net%2F20261102_191%2F1793579472774nUax3_JPEG%2Fa_high_contrast_professional_automotive_service_p.jpg%3Ftype%3Df804_408_60_sharpen%22&type=ff500_300"
-    ],
-    "captions": [
-      "파주 그랜저TG · 일산 파주 그랜저TG 사이드미러 안 접힘, 폴딩기어 파손 부분수리 ㅣ 전체교체 말고 저렴하게 수리하세요 ! 작업사진 1",
-      "파주 그랜저TG · 일산 파주 그랜저TG 사이드미러 안 접힘, 폴딩기어 파손 부분수리 ㅣ 전체교체 말고 저렴하게 수리하세요 ! 작업사진 2",
-      "파주 그랜저TG · 일산 파주 그랜저TG 사이드미러 안 접힘, 폴딩기어 파손 부분수리 ㅣ 전체교체 말고 저렴하게 수리하세요 ! 작업사진 3",
-      "파주 그랜저TG · 일산 파주 그랜저TG 사이드미러 안 접힘, 폴딩기어 파손 부분수리 ㅣ 전체교체 말고 저렴하게 수리하세요 ! 작업사진 4",
-      "파주 그랜저TG · 일산 파주 그랜저TG 사이드미러 안 접힘, 폴딩기어 파손 부분수리 ㅣ 전체교체 말고 저렴하게 수리하세요 ! 작업사진 5",
-      "파주 그랜저TG · 일산 파주 그랜저TG 사이드미러 안 접힘, 폴딩기어 파손 부분수리 ㅣ 전체교체 말고 저렴하게 수리하세요 ! 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224464755141?fromRss=true&trackingCode=rss",
-    "tags": [
-      "파주 그랜저TG",
-      "사이드미러",
-      "일산사이드미러수리,파주사이드미러수리,그랜저TG사이드미러,그랜저TG폴딩불량,그랜저TG사이드미러수리,사이드미러안접힘,사이드미러폴딩기어,폴딩기어교체,사이드미러부분수리,고양시자동차수리,덕이동자동차전장,12볼트스토리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224464477455",
-    "date": "2026-11-04",
-    "category": "후방카메라",
-    "car": "볼보 S80",
-    "title": "[일산 파주 운정 김포 고양] 볼보 S80 / 후방카메라 고장 수리/ 블루스크린 / 화각넓고 화질좋은 CCD후방카메라 교체 /",
-    "summary": "2019.11.4. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 볼보 S80 작업내용 : 후방카메라 교체 작업시간 : 1시간 후방카메라 고장으로 인해 후방카메라 전문 12볼트스토리로 문의주시고 방문 해주셨습니다 우선 차량에 증상을 확인해볼까요 ?…",
-    "description": "2019.11.4. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 볼보 S80 작업내용 : 후방카메라 교체 작업시간 : 1시간 후방카메라 고장으로 인해 후방카메라 전문 12볼트스토리로 문의주시고 방문 해주셨습니다 우선 차량에 증상을 확인해볼까요 ?? 증상을 알아야 해결도 가능하니 말입니다 순정 네비게이션이 장착된 차량이구요 로고 ....... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "기존 영상불량 원인과 모니터 입력 확인",
-      "순정 위치를 활용해 카메라 교체 및 배선 정리",
-      "후진 연동과 실제 화면 화질 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTExMDRfMjY5/MDAxNTcyODMxMjg0MTI2.vDGyKj7xdlVnkAnbkQ0Rm8NMFHWwOH7-q3CRM496yvMg.ABZ5fnJaAOoOotjPqk3a7_WNHH2XbAPJrqVzIBNF40Ug.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "볼보 S80 · [일산 파주 운정 김포 고양] 볼보 S80 / 후방카메라 고장 수리/ 블루스크린 / 화각넓고 화질좋은 CCD후방카메라 교체 / 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224464477455?fromRss=true&trackingCode=rss",
-    "tags": [
-      "볼보 S80",
-      "후방카메라"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224464477232",
-    "date": "2026-11-04",
-    "category": "기타작업",
-    "car": "[일산 파주 운정 김포 고양]싼타페",
-    "title": "[일산 파주 운정 김포 고양]싼타페 DM / 더프라임 2017년식 / 순정네비게이션 차량 / 사제 전방카메라 장착 / 완벽호환",
-    "summary": "2019.11.4. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 싼타페 더프라임 작업내용 : 전방카메라 장착 작업시간 : 1시간 ~1시간 30분 여자친구분과 함께 운행하시는 차량인데 여자친구분이 전방 거리감 부족으로 잦은 사고가 있으셔서 전방카메…",
-    "description": "2019.11.4. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 싼타페 더프라임 작업내용 : 전방카메라 장착 작업시간 : 1시간 ~1시간 30분 여자친구분과 함께 운행하시는 차량인데 여자친구분이 전방 거리감 부족으로 잦은 사고가 있으셔서 전방카메라 장착을 위해 입고해주셨습니다 오늘 입고된 차량은 순정 네비게이션이 장착된 차량으로 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTExMDRfMjAw/MDAxNTcyODQ3MDExOTIw.6MgfPhCsL9x-QFKbYiT94xjDC1sn9St7wMUlMrPsaAkg.dJbnlgNn2eu9_EfhCYNeAk2_ouWjuK-LDR7lGBcdYyUg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양]싼타페 · [일산 파주 운정 김포 고양]싼타페 DM / 더프라임 2017년식 / 순정네비게이션 차량 / 사제 전방카메라 장착 / 완벽호환 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224464477232?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양]싼타페",
-      "기타작업"
     ],
     "source": "naver"
   }
