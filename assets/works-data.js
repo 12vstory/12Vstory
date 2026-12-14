@@ -1,6 +1,410 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-13 16:59", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-14 23:12", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224515978499",
+    "date": "2026-12-14",
+    "category": "기타작업",
+    "car": "작업차량",
+    "title": "일산 파주 운정 고양시 / 말리부 트립일체형 8인치 JY-N4000 아틀란3D 네비게이션 매립",
+    "summary": "이번 포스팅은 말리부 네비게이션 매립 포스팅입니다 이미 네비게이션 매립이 되어서 오셨는데 .... 좀 특별합니다 .... 처음봤어요 ㅋㅋㅋㅋ 일단 한번 보실까요?? 전면 사진이 없네요 ㅠㅠ 제가 너무 당황을 해서 ... 죄송합니다 당황한 이유는요 . 이렇게 매립이 되어... 12V STORY | 자동차 전장 전문",
+    "description": "이번 포스팅은 말리부 네비게이션 매립 포스팅입니다 이미 네비게이션 매립이 되어서 오셨는데 .... 좀 특별합니다 .... 처음봤어요 ㅋㅋㅋㅋ 일단 한번 보실까요?? 전면 사진이 없네요 ㅠㅠ 제가 너무 당황을 해서 ... 죄송합니다 당황한 이유는요 . 이렇게 매립이 되어... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxNzEyMTRfNTAg/MDAxNTEzMjUzOTEzMTk2.jEArZ5pfikQXsmJhy31YVe8GP6faVlIbJ9gPLTOTulIg.4RFOF2GlA6tVtZJvWDjI0X2jiiYGNpZ-gh6phuAhWRAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxNzEyMTRfNTAg/MDAxNTEzMjUzOTEzMTk2.jEArZ5pfikQXsmJhy31YVe8GP6faVlIbJ9gPLTOTulIg.4RFOF2GlA6tVtZJvWDjI0X2jiiYGNpZ-gh6phuAhWRAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "이번 포스팅은 말리부 네비게이션 매립 포스팅입니다 이미 네비게이션 매립이 되어서 오셨는데 .... 좀 특별합니다 .... 처음봤어요 ㅋㅋㅋㅋ 일단 한번 보실까요?? 어라??? 전면 사진이 없네요 ㅠㅠ 제가 너무 당황을 해서 ... 죄송합니다 당황한 이유는요 . . . . . . 이렇게 매립이 되어..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224515978499?fromRss=true&trackingCode=rss",
+    "tags": [
+      "작업차량",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224515978383",
+    "date": "2026-12-14",
+    "category": "기타작업",
+    "car": "투싼",
+    "title": "[일산 파주 운정 김포 고양] 올뉴투싼 TL / 대쉬보드 엠비언트 무드등 / 닥쏘오토 무선충전기 / LED컵홀더 / 1열 풋등 시공",
+    "summary": "^^ 작업차량 : 올뉴투싼 TL 작업내용 : 엠비언트무드등 / LED무선충전플레이트 LED컵홀더 플레이트 / LED풋등 작업시간 : 2시간 30분 LED관련 작업과 휴대폰 무선충전기 작업시공을 위해 입고해주신 투싼차량입니다 우선 첫 작업으로는 엠비언트무드등과 LED풋등 시공을 ... 12V STORY | 자동차 전장 전문",
+    "description": "^^ 작업차량 : 올뉴투싼 TL 작업내용 : 엠비언트무드등 / LED무선충전플레이트 LED컵홀더 플레이트 / LED풋등 작업시간 : 2시간 30분 LED관련 작업과 휴대폰 무선충전기 작업시공을 위해 입고해주신 투싼차량입니다 우선 첫 작업으로는 엠비언트무드등과 LED풋등 시공을 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxODEyMTRfNTIg/MDAxNTQ0NzgxNTcyNTA4.u-lGBOAutW8TmLR12KrT_1AuNC6hFaV2KDYQ6eKHAnwg.h8V7NpxDPyv0RDVK6ElbVfpJKn_RF5-trz9EusoVtbgg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxODEyMTRfNTIg/MDAxNTQ0NzgxNTcyNTA4.u-lGBOAutW8TmLR12KrT_1AuNC6hFaV2KDYQ6eKHAnwg.h8V7NpxDPyv0RDVK6ElbVfpJKn_RF5-trz9EusoVtbgg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "^^ 작업차량 : 올뉴투싼 TL 작업내용 : 엠비언트무드등 / LED무선충전플레이트 LED컵홀더 플레이트 / LED풋등 작업시간 : 2시간 30분 LED관련 작업과 휴대폰 무선충전기 작업시공을 위해 입고해주신 투싼차량입니다 우선 첫 작업으로는 엠비언트무드등과 LED풋등 시공을 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224515978383?fromRss=true&trackingCode=rss",
+    "tags": [
+      "투싼",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224515978252",
+    "date": "2026-12-14",
+    "category": "순정옵션",
+    "car": "아반떼AD",
+    "title": "2017 아반떼AD / 벨류플러스 / 순정크루즈 컨트롤 시공 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 아반떼AD 작업내용 : 순정 크루즈컨트롤 작업시간 : 30분 크루즈 컨트롤 기능이 빠진 아반떼AD벨류플러스 차량이 입고되었습니다 정말 많이 하던 작업인데 오랜만에 작업이 들어왔어요 ㅎㅎ 작업전 차량의 핸들 부분 모습입니다 우측 리모콘 부분이 허전하죠 ?? 이제 바꿔볼... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 아반떼AD 작업내용 : 순정 크루즈컨트롤 작업시간 : 30분 크루즈 컨트롤 기능이 빠진 아반떼AD벨류플러스 차량이 입고되었습니다 정말 많이 하던 작업인데 오랜만에 작업이 들어왔어요 ㅎㅎ 작업전 차량의 핸들 부분 모습입니다 우측 리모콘 부분이 허전하죠 ?? 이제 바꿔볼... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMTRfMTcx/MDAxNjA3OTA3OTIzODU4.Ad8nlOQbVtk6oxxD_APkoXO6DediaN0wPmgncey3oFog.CZKa3_T-yBPN1K1A3kpMTxfFBSYaVZL6CJUBwZMMKAYg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMTRfMTcx/MDAxNjA3OTA3OTIzODU4.Ad8nlOQbVtk6oxxD_APkoXO6DediaN0wPmgncey3oFog.CZKa3_T-yBPN1K1A3kpMTxfFBSYaVZL6CJUBwZMMKAYg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 아반떼AD 작업내용 : 순정 크루즈컨트롤 작업시간 : 30분 크루즈 컨트롤 기능이 빠진 아반떼AD벨류플러스 차량이 입고되었습니다 정말 많이 하던 작업인데 오랜만에 작업이 들어왔어요 ㅎㅎ 작업전 차량의 핸들 부분 모습입니다 우측 리모콘 부분이 허전하죠 ?? 이제 바꿔볼..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224515978252?fromRss=true&trackingCode=rss",
+    "tags": [
+      "아반떼AD",
+      "순정옵션"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224515978151",
+    "date": "2026-12-14",
+    "category": "사이드미러",
+    "car": "올뉴K7",
+    "title": "올뉴K7 / 사이드미러 주차중 파손 / 사이드미러 전체교체가 아닌 부분수리로 저렴하고 완벽하게 수리하세요 !! 사이드미러 테두리 + 리피터 교체 [일산 파주 운",
+    "summary": "작업차량 : 올뉴K7 작업내용 : 사이드미러 부분수리 작업시간 : 30~40분 사이드미러 파손으로 예약해주시고 방문해주신 올뉴k7 차량입니다 입고시 차량의 사이드미러 모습입니다 다행히 기능상에 문제는 없구요 테두리 부분과 사이드 리피터 부분만 손상이 되었어요 거울도 말짱하구요 ~~ ...",
+    "description": "올뉴K7 / 사이드미러 주차중 파손 / 사이드미러 전체교체가 아닌 부분수리로 저렴하고 완벽하게 수리하세요 !! 사이드미러 테두리 + 리피터 교체 [일산 파주 운정 김포 고양] 작업차량 : 올뉴K7 작업내용 : 사이드미러 부분수리 작업시간 : 30~40분 사이드미러 파손으로 예약해주시고 방문해주신 올뉴k7 차량입니다 입고시 차량의 사이드미러 모습입니다 다행히 기능상에 문제는 없구요 테두리 부분과 사이드 리피터 부분만 손상이 되었어요 거울도 말짱하구요 ~~ ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTRfMzQg/MDAxNjM5NDUwNTgxOTUx.moAAC7b8sSNucb2o9mQpwJE-kUWUoZ6YfkXjHzytJksg.OreuZK4p1yDEc5DddgD3FsZ9oTM38fOVt91CED7GCD4g.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTRfMzQg/MDAxNjM5NDUwNTgxOTUx.moAAC7b8sSNucb2o9mQpwJE-kUWUoZ6YfkXjHzytJksg.OreuZK4p1yDEc5DddgD3FsZ9oTM38fOVt91CED7GCD4g.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "올뉴K7 / 사이드미러 주차중 파손 / 사이드미러 전체교체가 아닌 부분수리로 저렴하고 완벽하게 수리하세요 !! 사이드미러 테두리 + 리피터 교체 [일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 올뉴K7 작업내용 : 사이드미러 부분수리 작업시간 : 30~40분 사이드미러 파손으로 예약해주시고 방문해주신 올뉴k7 차량입니다 입고시 차량의 사이드미러 모습입니다 다행히 기능상에 문제는 없구요 테두리 부분과 사이드 리피터 부분만 손상이 되었어요 거울도 말짱하구요 ~~ ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224515978151?fromRss=true&trackingCode=rss",
+    "tags": [
+      "올뉴K7",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224515978019",
+    "date": "2026-12-14",
+    "category": "사이드미러",
+    "car": "팰리세이드",
+    "title": "팰리세이드 사이드미러 파손 부분수리 / 유리감싸고 있는 베젤 부분만 교체 / 전체교체하시면 비싸요 ~~ 부분수리 해서 사용하세요 ! [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 팰리세이드 작업내용 : 사이드미러 부분수리 작업시간 : 30분 주차중 사이드미러 파손으로 인해 부분수리 하시려고 의정부에서 방문해 주신 고객님 입니다 비도 오는데 먼길 오시느라 고생하셨습니다 ^^ 입고된 차량의 파손 부위는 이러합니다 다행히도 리피터는 무사하구요 베... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 팰리세이드 작업내용 : 사이드미러 부분수리 작업시간 : 30분 주차중 사이드미러 파손으로 인해 부분수리 하시려고 의정부에서 방문해 주신 고객님 입니다 비도 오는데 먼길 오시느라 고생하셨습니다 ^^ 입고된 차량의 파손 부위는 이러합니다 다행히도 리피터는 무사하구요 베... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMTRfMTUx/MDAxNzAyNTI3OTkxODYx.H3kdnR6zr_6q7vx_Qq5vLv20j5QzZ3fw_bPODgwpwNcg.NIEIplwR1skgm8e2YO9cULvAQ_hK2AsyPl9KYXoGjh0g.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMTRfMTUx/MDAxNzAyNTI3OTkxODYx.H3kdnR6zr_6q7vx_Qq5vLv20j5QzZ3fw_bPODgwpwNcg.NIEIplwR1skgm8e2YO9cULvAQ_hK2AsyPl9KYXoGjh0g.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 팰리세이드 작업내용 : 사이드미러 부분수리 작업시간 : 30분 주차중 사이드미러 파손으로 인해 부분수리 하시려고 의정부에서 방문해 주신 고객님 입니다 비도 오는데 먼길 오시느라 고생하셨습니다 ^^ 입고된 차량의 파손 부위는 이러합니다 다행히도 리피터는 무사하구요 베..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224515978019?fromRss=true&trackingCode=rss",
+    "tags": [
+      "팰리세이드",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224515557657",
+    "date": "2026-12-14",
+    "category": "블랙박스",
+    "car": "EV5 룸미러",
+    "title": "EV5 룸미러 블랙박스 장착, 인터넷에서 산 제품도 설치만 가능할까요? 일산 12볼트스토리",
+    "summary": "고객님께서 룸미러 블랙박스를 직접 구매해 오셔서 제품 판매 없이 장착만 진행했습니다. 차량 밖으로 카메라가 노출되지 않는 방식이라 외관을 그대로 유지할 수 있습니다. 이번 EV5 룸미러 블랙박스 장착은 약 40분 만에 마무리했습니다. 차종과 연식, 고장 증상을 보내주시면 빠른 상담이 가능합니다.",
+    "description": "블랙박스는 인터넷에서 직접 구매했는데 막상 장착할 곳을 찾기 어려우셨나요? 이번에 소개해 드릴 차량은 기아 EV5입니다. 고객님께서 룸미러 블랙박스를 직접 구매해 오셔서 제품 판매 없이 장착만 진행했습니다. 뒷유리 안쪽에 후방카메라를 설치하는 실내형 제품이며, 이번 작업에는 약 40분이 소요되었습니다. 직접 구매한 룸미러 블랙박스도 장착할 수 있을까요? 네, 제품과 차량에 맞는 장착 방식인지 확인한 뒤 시공이 가능합니다. 다만 룸미러에 본체를 고정한다고 해서 끝나는 작업은 아닙니다. 앞쪽에서 뒤쪽까지 카메라 배선을 연결해야 하고 전원 연결도 필요하죠. 특히 지참 제품은 전원 케이블과 후방카메라, 연결 배선, 고정 부품 등 필요한 구성품이 모두 있는지 확인해 주시면 좋습니다. 제품마다 구성과 고정 방식이 다르기 때문입니다. 겉으로 보이지 않는 배선 작업도 중요합니다. EV5의 A필러 안쪽을 보면 커튼 에어백과 순정 배선이 자리하고 있습니다. 블랙박스 배선은 에어백의 전개를 방해하지 않는 경로로 작업해야 하고, 내장재를 다시 조립할 때도 배선이 끼이거나 눌리지 않도록 주의해야 합니다. 운전석 하단의 실내 퓨즈박스 쪽에서도 전원 작업을 진행합니다. 전기차라고 해서 블랙박스 주차 녹화 시 배터리 걱정이 전혀 없는 것은 아닙니다. 주차 녹화를 사용하실 분이라면 제품의 전원 방식과 12V 보조배터리 관리도 함께 고려해 주세요. 실내형 후방카메라는 어디에 설치할까요? 이번 EV5는 뒷유리 안쪽에 카메라를 설치했습니다. 차량 밖으로 카메라가 노출되지 않는 방식이라 외관을 그대로 유지할 수 있습니다. 실내형은 뒷유리를 통해 영상을 촬영하는 만큼 틴팅 농도나 유리 상태에 따라 화면의 밝기가 달라질 수 있습니다. 카메라 각도와 장착 위치도 함께 고려해야 하는 부분입니다. 장착을 마친 룸미러 블랙박스입니다. 룸미러 화면에 후방 영상이 넓게 표시되는 모습입니다. 뒷좌석에 사람이 타거나 짐을 실어서 일반 룸미러로 뒤쪽이 잘 보이지 않을 때 활용할 수 있다는 것이 장점이죠. 물론 주행 중에는 실제 주변 상황과 사이드미러도 함께 확인해야 합니다. 후방 화면만 나오는 것은 아닙니다. 전방 화면과 전후방 분할 화면까지 바꿔가며 확인했습니다. 사진으로 보시면 어떤 식으로 화면이 표시되는지 이해하기 쉬우실 겁니다. 이번 EV5 룸미러 블랙박스 장착은 약 40분 만에 마무리했습니다.",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjY3/MDAxNzk3MjIyNTkxMjM1.gk2lvpfwmWGRFbhQJat4pOXqXapOXqQl8ArS98MSvoQg.TxgnNF-d5fYi1tIY8yxnDfMoWUn8P0ZmkSIMUx78Ey8g.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfODYg/MDAxNzk3MjIyNTk3NTEx._09HOh7iJLERMA3hYvVOscLBJaRYrxmrMkAoBeBbvfog.At94_4Fmg3-4hE-de_pkGO_sM-BC81Gxjre9JNEn7ggg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjgx/MDAxNzk3MjIyNTk3NTMz.1MpszUezGXWCvpjZyp2qfLP5zD6Ju1DDj1J0eyeHoLMg.N3pQBKKxnA2RKo8o2WX-b20jFyqiQ3lyfEEyYdakNS8g.JPEG/02_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfNzkg/MDAxNzk3MjIyNjAyNDYz.js_RPkqxz4Aea1FpI6_lO-qYPHq8q80ChWC5wRe9fiAg.XxFMsXasrYCXmQl0vpOO92sPGMTNA_MB0fxbDrwiMAcg.JPEG/03_A%ED%95%84%EB%9F%AC_%EB%B0%B0%EC%84%A0%EC%9E%91%EC%97%85.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjkx/MDAxNzk3MjIyNjA4NjMz.0SQxyWxuvBowqZGyr67ssFwp6a4cmZmWXYZkxEpuyiwg.wq4EapnJWyxouIg9xu1gh4z3DJ5Ny9_AoZrMxmcyotcg.JPEG/04_%EC%8B%A4%EB%82%B4%ED%93%A8%EC%A6%88%EB%B0%95%EC%8A%A4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjA1/MDAxNzk3MjIyNjEzMTg5.Pj5dN4ec2cNWUK7dcabNNGxtMxZS5Z4jEzzl6D5xTMwg.0vu-hOFyoOY6Z0M9Hh-1lxLu-EgJ06i9TrzTRsXx4wIg.JPEG/05_%EC%8B%A4%EB%82%B4%ED%98%95_%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjU4/MDAxNzk3MjIyNjMxMjk5.isH2mzordx_nGNJ0HDMmzfMYLKpYCO9ylC0tCSBRO6Eg.xd3cUVVBQc0Iamr_R_1spIgB0oX9slZ0u90v1iiwaFQg.JPEG/06_%ED%9B%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjQw/MDAxNzk3MjIyNjM1MDI2.QDlkfCLhuFu17yA_tf-NtpafWJt0i1mEoL7v-hR9t9Eg.7D2V_VyzNXwwY2VtLomrc3zISq8PJRVTvMkPvJCPJccg.JPEG/07_%EC%A0%84%ED%9B%84%EB%B0%A9_%EB%B6%84%ED%95%A0%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjE5/MDAxNzk3MjI0MjIyNDQ1.3K-z7MhU3qUHJh6ISBydyKn36TKVg0xR2u3NkJRyFzcg.UcgDvRcuDtnu54JrWwVmXfx3pzlV0SCeaxalyAJia-Eg.JPEG/08_%EC%A0%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfNzIg/MDAxNzk3MjIyNTU0NTg2.him36OSx-_9a0QiOXouTJgYg88Byr7QvvhNHu2XZ1Wsg.cl8XXfGMXBYsVI5A8OsN_4W1UZuT33Uhwg6N1jyFMuUg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjY3/MDAxNzk3MjIyNTkxMjM1.gk2lvpfwmWGRFbhQJat4pOXqXapOXqQl8ArS98MSvoQg.TxgnNF-d5fYi1tIY8yxnDfMoWUn8P0ZmkSIMUx78Ey8g.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "블랙박스는 인터넷에서 직접 구매했는데 막상 장착할 곳을 찾기 어려우셨나요?"
+      },
+      {
+        "type": "text",
+        "text": "이번에 소개해 드릴 차량은 기아 EV5입니다. 고객님께서 룸미러 블랙박스를 직접 구매해 오셔서 제품 판매 없이 장착만 진행했습니다."
+      },
+      {
+        "type": "text",
+        "text": "뒷유리 안쪽에 후방카메라를 설치하는 실내형 제품이며, 이번 작업에는 약 40분이 소요되었습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfODYg/MDAxNzk3MjIyNTk3NTEx._09HOh7iJLERMA3hYvVOscLBJaRYrxmrMkAoBeBbvfog.At94_4Fmg3-4hE-de_pkGO_sM-BC81Gxjre9JNEn7ggg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjgx/MDAxNzk3MjIyNTk3NTMz.1MpszUezGXWCvpjZyp2qfLP5zD6Ju1DDj1J0eyeHoLMg.N3pQBKKxnA2RKo8o2WX-b20jFyqiQ3lyfEEyYdakNS8g.JPEG/02_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "직접 구매한 룸미러 블랙박스도 장착할 수 있을까요?"
+      },
+      {
+        "type": "text",
+        "text": "네, 제품과 차량에 맞는 장착 방식인지 확인한 뒤 시공이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "다만 룸미러에 본체를 고정한다고 해서 끝나는 작업은 아닙니다. 앞쪽에서 뒤쪽까지 카메라 배선을 연결해야 하고 전원 연결도 필요하죠."
+      },
+      {
+        "type": "text",
+        "text": "특히 지참 제품은 전원 케이블과 후방카메라, 연결 배선, 고정 부품 등 필요한 구성품이 모두 있는지 확인해 주시면 좋습니다. 제품마다 구성과 고정 방식이 다르기 때문입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfNzkg/MDAxNzk3MjIyNjAyNDYz.js_RPkqxz4Aea1FpI6_lO-qYPHq8q80ChWC5wRe9fiAg.XxFMsXasrYCXmQl0vpOO92sPGMTNA_MB0fxbDrwiMAcg.JPEG/03_A%ED%95%84%EB%9F%AC_%EB%B0%B0%EC%84%A0%EC%9E%91%EC%97%85.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "겉으로 보이지 않는 배선 작업도 중요합니다."
+      },
+      {
+        "type": "text",
+        "text": "EV5의 A필러 안쪽을 보면 커튼 에어백과 순정 배선이 자리하고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "블랙박스 배선은 에어백의 전개를 방해하지 않는 경로로 작업해야 하고, 내장재를 다시 조립할 때도 배선이 끼이거나 눌리지 않도록 주의해야 합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjkx/MDAxNzk3MjIyNjA4NjMz.0SQxyWxuvBowqZGyr67ssFwp6a4cmZmWXYZkxEpuyiwg.wq4EapnJWyxouIg9xu1gh4z3DJ5Ny9_AoZrMxmcyotcg.JPEG/04_%EC%8B%A4%EB%82%B4%ED%93%A8%EC%A6%88%EB%B0%95%EC%8A%A4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "운전석 하단의 실내 퓨즈박스 쪽에서도 전원 작업을 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "전기차라고 해서 블랙박스 주차 녹화 시 배터리 걱정이 전혀 없는 것은 아닙니다."
+      },
+      {
+        "type": "text",
+        "text": "주차 녹화를 사용하실 분이라면 제품의 전원 방식과 12V 보조배터리 관리도 함께 고려해 주세요."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjA1/MDAxNzk3MjIyNjEzMTg5.Pj5dN4ec2cNWUK7dcabNNGxtMxZS5Z4jEzzl6D5xTMwg.0vu-hOFyoOY6Z0M9Hh-1lxLu-EgJ06i9TrzTRsXx4wIg.JPEG/05_%EC%8B%A4%EB%82%B4%ED%98%95_%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "실내형 후방카메라는 어디에 설치할까요?"
+      },
+      {
+        "type": "text",
+        "text": "이번 EV5는 뒷유리 안쪽에 카메라를 설치했습니다. 차량 밖으로 카메라가 노출되지 않는 방식이라 외관을 그대로 유지할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "실내형은 뒷유리를 통해 영상을 촬영하는 만큼 틴팅 농도나 유리 상태에 따라 화면의 밝기가 달라질 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "카메라 각도와 장착 위치도 함께 고려해야 하는 부분입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjU4/MDAxNzk3MjIyNjMxMjk5.isH2mzordx_nGNJ0HDMmzfMYLKpYCO9ylC0tCSBRO6Eg.xd3cUVVBQc0Iamr_R_1spIgB0oX9slZ0u90v1iiwaFQg.JPEG/06_%ED%9B%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "장착을 마친 룸미러 블랙박스입니다."
+      },
+      {
+        "type": "text",
+        "text": "룸미러 화면에 후방 영상이 넓게 표시되는 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "뒷좌석에 사람이 타거나 짐을 실어서 일반 룸미러로 뒤쪽이 잘 보이지 않을 때 활용할 수 있다는 것이 장점이죠."
+      },
+      {
+        "type": "text",
+        "text": "물론 주행 중에는 실제 주변 상황과 사이드미러도 함께 확인해야 합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjQw/MDAxNzk3MjIyNjM1MDI2.QDlkfCLhuFu17yA_tf-NtpafWJt0i1mEoL7v-hR9t9Eg.7D2V_VyzNXwwY2VtLomrc3zISq8PJRVTvMkPvJCPJccg.JPEG/07_%EC%A0%84%ED%9B%84%EB%B0%A9_%EB%B6%84%ED%95%A0%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjE5/MDAxNzk3MjI0MjIyNDQ1.3K-z7MhU3qUHJh6ISBydyKn36TKVg0xR2u3NkJRyFzcg.UcgDvRcuDtnu54JrWwVmXfx3pzlV0SCeaxalyAJia-Eg.JPEG/08_%EC%A0%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "후방 화면만 나오는 것은 아닙니다. 전방 화면과 전후방 분할 화면까지 바꿔가며 확인했습니다."
+      },
+      {
+        "type": "text",
+        "text": "사진으로 보시면 어떤 식으로 화면이 표시되는지 이해하기 쉬우실 겁니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 EV5 룸미러 블랙박스 장착은 약 40분 만에 마무리했습니다."
+      },
+      {
+        "type": "text",
+        "text": "이미 구매한 블랙박스가 있다고 해서 제품을 다시 구매하실 필요는 없습니다. 차량과 제품 정보를 알려주시면 장착 가능 여부부터 확인해 드리겠습니다."
+      },
+      {
+        "type": "text",
+        "text": "일산, 고양은 물론 파주 운정, 김포, 인천 검단 등에서 룸미러 블랙박스 장착만 가능한 곳을 찾으셨다면 참고해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리였습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 12볼트스토리 예약 및 상담 안내"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 수리, 블랙박스 장착, 후방카메라, 안드로이드 올인원 등 자동차 전장 작업은 방문 예약제로 운영합니다."
+      },
+      {
+        "type": "text",
+        "text": "📍 네이버 방문 예약하기"
+      },
+      {
+        "type": "text",
+        "text": "원하는 날짜와 시간을 선택해 예약하세요."
+      },
+      {
+        "type": "text",
+        "text": "💬 카카오톡 1:1 상담하기"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식, 고장 증상을 보내주시면 빠른 상담이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "일요일 휴무"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfNzIg/MDAxNzk3MjIyNTU0NTg2.him36OSx-_9a0QiOXouTJgYg88Byr7QvvhNHu2XZ1Wsg.cl8XXfGMXBYsVI5A8OsN_4W1UZuT33Uhwg6N1jyFMuUg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224515557657?fromRss=true&trackingCode=rss",
+    "tags": [
+      "EV5 룸미러",
+      "블랙박스",
+      "EV5,기아EV5,EV5블랙박스,EV5룸미러블랙박스,룸미러블랙박스,룸미러블랙박스장착,실내형후방카메라,블랙박스장착만,고객지참블랙박스,전기차블랙박스,일산블랙박스,고양블랙박스,파주블랙박스,운정블랙박스,김포블랙박스,검단블랙박스,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224514290771",
     "date": "2026-12-13",
@@ -9353,173 +9757,6 @@ window.WORKS_DATA = [
       ", 파주 그랜저IG",
       "사이드미러",
       "그랜저IG,그랜저IG사이드미러,그랜저IG사이드미러수리,그랜저IG폴딩불량,사이드미러폴딩불량,사이드미러안접힘,사이드미러수리,사이드미러부분수리,폴딩기어교체,사이드미러기어교체,일산사이드미러수리,파주사이드미러수리,고양시사이드미러수리,덕이동자동차수리,일산자동차용품,12볼트스토리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224466755299",
-    "date": "2026-11-06",
-    "category": "기타작업",
-    "car": "[일산 파주 운정 김포 고양] 티볼리",
-    "title": "[일산 파주 운정 김포 고양] 티볼리 1열 풋등 / 여성분 취향저격 / 보라색 풋등 / RGB풋등 / 무선리모콘 컨트롤 가능",
-    "summary": "2018.11.6. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 티볼리 작업내용 : RGB풋등 작업시간 : 30분 RGB 풋등 작업을 위해 입고된 티볼리 차량입니다 이쁜 여성 운전자분 께서 예약후 방문해 주셨습니다 .",
-    "description": "2018.11.6. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 티볼리 작업내용 : RGB풋등 작업시간 : 30분 RGB 풋등 작업을 위해 입고된 티볼리 차량입니다 이쁜 여성 운전자분 께서 예약후 방문해 주셨습니다 . 작업전 차량의 모습이구요 핸드폰 충전기 까지도 보라색 이네요 좋아하시는 색상의 취향이 확실하게 보여지네요 ㅎㅎ ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODExMDZfMTU2/MDAxNTQxNDgzNzAxNDk2.tEO0urLlrJT2hkjewsU331vBg09gj5QMEIHwNr7oIFIg.tu8GQqJxMh-rtWwx0GBUDp3rhrLm_yMU_Kkc6spRRaYg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양] 티볼리 · [일산 파주 운정 김포 고양] 티볼리 1열 풋등 / 여성분 취향저격 / 보라색 풋등 / RGB풋등 / 무선리모콘 컨트롤 가능 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224466755299?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양] 티볼리",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224466755233",
-    "date": "2026-11-06",
-    "category": "기타작업",
-    "car": "그랜드 스타렉스",
-    "title": "그랜드스타렉스 / 캠핑카 / 직접 구매해오신 4채널 전방감지센서 /[일산 파주 운정 김포 고양]",
-    "summary": "2020.11.6. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 그랜드스타렉스 작업내용 : 4채널 전방감지 센서 작업시간 : 1시간 ~ 1시간 30분 직접 구매해 두신 전방감지 센서 장착을 위해 캠핑카 개조 작업이 된 그랜드 스타렉스 차량이 입고…",
-    "description": "2020.11.6. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 그랜드스타렉스 작업내용 : 4채널 전방감지 센서 작업시간 : 1시간 ~ 1시간 30분 직접 구매해 두신 전방감지 센서 장착을 위해 캠핑카 개조 작업이 된 그랜드 스타렉스 차량이 입고되었습니다 오늘 작업은 위에서 말씀드렸듯이 전방감지 센서 장착이구요 고객님께서 직접 구매해... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMDExMDZfODgg/MDAxNjA0NjI4NjQwMjM5.8y0KZYi6geKetbsGTBz70B47ZU64rZUosQbe5EKtz_0g.Zr5igJ8Mm1aCz_t-wPFg13DUAg3a74d7L_TFmy54FMIg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "그랜드 스타렉스 · 그랜드스타렉스 / 캠핑카 / 직접 구매해오신 4채널 전방감지센서 /[일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224466755233?fromRss=true&trackingCode=rss",
-    "tags": [
-      "그랜드 스타렉스",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224466755174",
-    "date": "2026-11-06",
-    "category": "옵틱글래스",
-    "car": "벤츠 GLE 350e / 사각지대 해소",
-    "title": "벤츠 GLE 350e / 사각지대 해소 / 옵틱글래스 / 광각미러 / 안전한 운행이 가능해 집니다 ! / 보일는 만큼 안전합니다 / [일산 파주 운정 김포 고양]",
-    "summary": "2023.11.6. 3년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 벤츠 GLE 350E 작업내용 : 옵틱글래스 광각미러 작업시간 : 30분 사각지대 해소를 위해 옵틱글래스를 장착하러 오신 벤츠GLE350e 차량입니다 옵틱글래스의 경우 차종별로 제품…",
-    "description": "2023.11.6. 3년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 벤츠 GLE 350E 작업내용 : 옵틱글래스 광각미러 작업시간 : 30분 사각지대 해소를 위해 옵틱글래스를 장착하러 오신 벤츠GLE350e 차량입니다 옵틱글래스의 경우 차종별로 제품이 다르기에 필히 예약 해주셔야 하는 제품이에요 ~~!! 입고시 차량의 사이드미러 모습입니다 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 순정 미러 사양 확인",
-      "기존 미러 탈거 후 차종 전용 제품 장착",
-      "장착 후 좌우 시야와 관련 기능 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMzExMDZfNTIg/MDAxNjk5MjMzMDIxMzky.0R-f5D5U5DjkMhzDCParLwu95ET2MqndaDed2htzmc0g.hqqsxSGsNHGNMUnlE_RIEBz_QHFF4OGclupKPFYF36Ug.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
-    ],
-    "captions": [
-      "벤츠 GLE 350e / 사각지대 해소 · 벤츠 GLE 350e / 사각지대 해소 / 옵틱글래스 / 광각미러 / 안전한 운행이 가능해 집니다 ! / 보일는 만큼 안전합니다 / [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224466755174?fromRss=true&trackingCode=rss",
-    "tags": [
-      "벤츠 GLE 350e / 사각지대 해소",
-      "옵틱글래스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224466755118",
-    "date": "2026-11-06",
-    "category": "옵틱글래스",
-    "car": "링컨 네비게이터",
-    "title": "링컨 네비게이터 / 옵틱글래스 광각미러 교체 / 사이드미러 유리 파손으로인해 겸사겸사 교체 / 파손 충격 부분 수리까지 해드렸어요 ^^ [일산 파주 운정 김포 고",
-    "summary": "2024.11.6. 2년 전 오늘 양] 안녕하세요 12볼트스토리 입니다 작업차량 : 링컨 네비게이터 작업내용 : 옵틱글래스 광각미러 작업시간 : 40분 옵틱글래스 와이드미러 장착을 위해 덩치큰 링컨 네비게이터 차량이 입고되었습니다 차량이 아주 고급스럽게 랩핑까…",
-    "description": "2024.11.6. 2년 전 오늘 양] 안녕하세요 12볼트스토리 입니다 작업차량 : 링컨 네비게이터 작업내용 : 옵틱글래스 광각미러 작업시간 : 40분 옵틱글래스 와이드미러 장착을 위해 덩치큰 링컨 네비게이터 차량이 입고되었습니다 차량이 아주 고급스럽게 랩핑까지 되어서 왔는데요 너무 이쁘네요 ㅎㅎ 지난 주말 주행중에 보조석 사이드미러 유리가 파손... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 순정 미러 사양 확인",
-      "기존 미러 탈거 후 차종 전용 제품 장착",
-      "장착 후 좌우 시야와 관련 기능 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDExMDZfMjM2/MDAxNzMwODYxMjE3NDkw.1OPG6TKr71HTMiYsaaIOov_lwziBvPuWhst0SMVDZ4Yg._2ju0yV-A9uqIaoS9gLRXZ4QZ-J9tit4apDbnToRGn8g.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "링컨 네비게이터 · 링컨 네비게이터 / 옵틱글래스 광각미러 교체 / 사이드미러 유리 파손으로인해 겸사겸사 교체 / 파손 충격 부분 수리까지 해드렸어요 ^^ [일산 파주 운정 김포 고 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224466755118?fromRss=true&trackingCode=rss",
-    "tags": [
-      "링컨 네비게이터",
-      "옵틱글래스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224466755039",
-    "date": "2026-11-06",
-    "category": "기타작업",
-    "car": "카니발KA4 페이스리프트 / 순정 FULL",
-    "title": "카니발KA4 페이스리프트 / 순정 FULL LED 테일램프 교체 / 순정제품으로 순정퀄리티 작업 / 차량의 옵션이 올라간것 같아요 !! [일산 파주 운정 김포 고",
-    "summary": "2024.11.6. 2년 전 오늘 양] 안녕하세요 12볼트스토리 입니다 작업차량 : 카니발 페이스리프트 작업내용 : 풀LED 테일램프교체 작업시간 :1시간 출고된지 얼마되지 않은 카니발 KA4 페이스리프트 하이브리드 차량이 입고되었습니다 너무이쁘죠 ??",
-    "description": "2024.11.6. 2년 전 오늘 양] 안녕하세요 12볼트스토리 입니다 작업차량 : 카니발 페이스리프트 작업내용 : 풀LED 테일램프교체 작업시간 :1시간 출고된지 얼마되지 않은 카니발 KA4 페이스리프트 하이브리드 차량이 입고되었습니다 너무이쁘죠 ?? 특히 ㄱ자로 바뀐 테일램프가 저는 가장 마음에 듭니다 음.... 마음에 드는데 벌브타입은 좀 없어보... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDExMDZfNjcg/MDAxNzMwODYxNzcyMjE5.lyLz0LYiKDjoYC8zlBRSNDm__XRYXC-cpdC9JcVirusg.asSv1-Hs0gmekCno5L6HgzPH3T44QkhxEP2D4WNLZusg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "카니발KA4 페이스리프트 / 순정 FULL · 카니발KA4 페이스리프트 / 순정 FULL LED 테일램프 교체 / 순정제품으로 순정퀄리티 작업 / 차량의 옵션이 올라간것 같아요 !! [일산 파주 운정 김포 고 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224466755039?fromRss=true&trackingCode=rss",
-    "tags": [
-      "카니발KA4 페이스리프트 / 순정 FULL",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224465903169",
-    "date": "2026-11-05",
-    "category": "사이드미러",
-    "car": "파주 LF쏘나타 뉴라이즈",
-    "title": "일산 파주 LF쏘나타 뉴라이즈 사이드미러 파손, 깨진 거울과 커버 부분수리",
-    "summary": "🔧 작업 내용 ✔ 차량 : 현대 LF쏘나타 뉴라이즈 ✔ 제품 : 사이드미러 파손 부품 ✔ 작업 : 사이드미러 유리 및 외부 커버 파손 부분수리 ✔ 작업시간 : 30분 안녕하세요. 일산 자동차 전장 전문점 12볼트스토리입니다.",
-    "description": "🔧 작업 내용 ✔ 차량 : 현대 LF쏘나타 뉴라이즈 ✔ 제품 : 사이드미러 파손 부품 ✔ 작업 : 사이드미러 유리 및 외부 커버 파손 부분수리 ✔ 작업시간 : 30분 안녕하세요. 일산 자동차 전장 전문점 12볼트스토리입니다. 이번에 입고된 차량은 현대 LF쏘나타 뉴라이즈입니다. 사이드미러가 파손되어 수리를 위해 방문해 주셨습니다. 사이드미러는 주행 중 후방과 측면을 확인하는 중요한 부품입니다. 특히 거울이 깨지거나 외부 커버가 파손된 경우에는 시야 확보가 어려워지고 내부 부품까지 노출될 수 있어 빠른 점검이 필요합니다. 이번 차량은 사이드미러 전체 교체 대신 파손 부위를 중심으로 부분수리를 진행했습니다. ■ 쏘나타 뉴라이즈 사이드미러 파손 상태 입고 당시 사이드미러 상태부터 확인했습니다.",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfNjIg/MDAxNzkzODUzNTg3Njc3.KybDS_iEQdgzpN8uQxUFhZUn3Lb4naoPMB2enDDDeWIg.QiZdtRQj6lamYfiDFsopiBIz382Lb6qfluMuMZrytzYg.JPEG/KakaoTalk_20261105_103716143.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMTcg/MDAxNzkzODUzNjM1MTQ1.5JqB8_StZrXHvVJK8tqocHBRDL3NNeHTR4ZQjLvAe2og.NoQtplSNRW3AabUl39ovXayR6ChCEbGOPcL94sJ_sZEg.JPEG/KakaoTalk_20261105_103716143_02.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMTk2/MDAxNzkzODUzNjQ1ODY0.h88SJDnoD_V2eiVVhBRYIGAkCxAlBe9gANVnE9d6LTgg.YM3OHQHg0ImmYSOjWShMpmKLddPf7doRR8q3YFm0zRQg.JPEG/KakaoTalk_20261105_103716143_01.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjcz/MDAxNzkzODUzNjYzNjA1.oAfMB6UKawgwW9P58PonV7z3a8yQgl5goW7OXOZliUMg.poQ6MUl2YGkiX4Ufb755jvCf4D_9AM1Do4vX4aveXmsg.JPEG/KakaoTalk_20261105_103716143_04.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMTc3/MDAxNzkzODUzNjY3MTQ4.LySRFa8l0Ow2fmuuZnOQRoravn_GFVKpi0_MCsGCFhog.EB5QSBSECkK1-Bmki0o1mXTjfsOX6pKGdNykGFaKbJMg.JPEG/KakaoTalk_20261105_103716143_05.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjcx/MDAxNzkzODUzNjcxMDk3.spp5Qnchsr_K814dBihESfTE-BhLFyI5zwhhP17ZB9Mg.VD0aH2bWw3eCQufyDn5-cO-8xWNjHkqNIK4YM0Ai1fwg.JPEG/KakaoTalk_20261105_103716143_03.jpg?type=w800"
-    ],
-    "captions": [
-      "파주 LF쏘나타 뉴라이즈 · 일산 파주 LF쏘나타 뉴라이즈 사이드미러 파손, 깨진 거울과 커버 부분수리 작업사진 1",
-      "파주 LF쏘나타 뉴라이즈 · 일산 파주 LF쏘나타 뉴라이즈 사이드미러 파손, 깨진 거울과 커버 부분수리 작업사진 2",
-      "파주 LF쏘나타 뉴라이즈 · 일산 파주 LF쏘나타 뉴라이즈 사이드미러 파손, 깨진 거울과 커버 부분수리 작업사진 3",
-      "파주 LF쏘나타 뉴라이즈 · 일산 파주 LF쏘나타 뉴라이즈 사이드미러 파손, 깨진 거울과 커버 부분수리 작업사진 4",
-      "파주 LF쏘나타 뉴라이즈 · 일산 파주 LF쏘나타 뉴라이즈 사이드미러 파손, 깨진 거울과 커버 부분수리 작업사진 5",
-      "파주 LF쏘나타 뉴라이즈 · 일산 파주 LF쏘나타 뉴라이즈 사이드미러 파손, 깨진 거울과 커버 부분수리 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224465903169?fromRss=true&trackingCode=rss",
-    "tags": [
-      "파주 LF쏘나타 뉴라이즈",
-      "사이드미러",
-      "LF쏘나타뉴라이즈,쏘나타뉴라이즈,쏘나타사이드미러,쏘나타사이드미러수리,쏘나타뉴라이즈사이드미러,사이드미러파손,사이드미러파손수리,사이드미러유리파손,사이드미러거울교체,사이드미러커버파손,사이드미러부분수리,사이드미러수리비용,사이드미러전체교체,일산사이드미러수리,파주사이드미러수리,덕이동사이드미러수리,일산자동차수리,일산자동차용품,12볼트스토리"
     ],
     "source": "naver"
   }
