@@ -1,12 +1,23 @@
 <!doctype html>
 <html lang="ko"><head>
- <!-- Google Analytics GA4 -->
+<link rel="icon" type="image/png" sizes="96x96" href="/12Vstory/favicon.png">
+<link rel="shortcut icon" href="/12Vstory/favicon.ico">
+
+<!-- Google Analytics GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DB5LZDFS4L"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DB5LZDFS4L');
+
+  // GA4 전화 버튼 클릭 추적
+  document.addEventListener('click', function (event) {
+    const target = event.target instanceof Element ? event.target : null;
+    const link = target && target.closest('a[href^="tel:"]');
+    if (!link) return;
+    gtag('event', 'phone_click');
+  }, true);
 </script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>작업상세 | 12V STORY</title>
