@@ -1,6 +1,24 @@
 <!doctype html><html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="순정 후방카메라 고장부터 화질 저하, 화면 깜빡임까지 원인을 확인한 뒤 순정 위치를 활용한 고화질 사제카메라 교체도 가능합니다."><title>후방카메라 | 12V STORY</title>
+<link rel="icon" type="image/png" sizes="96x96" href="/12Vstory/favicon.png">
+<link rel="shortcut icon" href="/12Vstory/favicon.ico">
+<!-- Google Analytics GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DB5LZDFS4L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DB5LZDFS4L');
+
+  // GA4 phone click tracking
+  document.addEventListener('click', function (event) {
+    const target = event.target instanceof Element ? event.target : null;
+    const link = target && target.closest('a[href^="tel:"]');
+    if (!link) return;
+    gtag('event', 'phone_click');
+  }, true);
+</script>
 <style>
 :root{
   --bg:#05070a;--bg2:#090d12;--panel:#0e131a;--panel2:#111821;
