@@ -1,6 +1,24 @@
 <!doctype html><html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="차종별 순정 오디오와 모니터 구성을 확인한 뒤 전용 마감재와 배선을 사용해 안드로이드 올인원과 카플레이를 깔끔하게 연동합니다."><title>안드로이드 올인원 · 카플레이 | 12V STORY</title>
+<link rel="icon" type="image/png" sizes="96x96" href="/12Vstory/favicon.png">
+<link rel="shortcut icon" href="/12Vstory/favicon.ico">
+<!-- Google Analytics GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DB5LZDFS4L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DB5LZDFS4L');
+
+  // GA4 phone click tracking
+  document.addEventListener('click', function (event) {
+    const target = event.target instanceof Element ? event.target : null;
+    const link = target && target.closest('a[href^="tel:"]');
+    if (!link) return;
+    gtag('event', 'phone_click');
+  }, true);
+</script>
 <style>
 :root{
   --bg:#05070a;--bg2:#090d12;--panel:#0e131a;--panel2:#111821;
