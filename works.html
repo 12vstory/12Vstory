@@ -9,6 +9,13 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DB5LZDFS4L');
+  // GA4: 전화 문의 링크 클릭 측정 (기존 전화 연결 동작 유지)
+  document.addEventListener('click', function (event) {
+    const target = event.target instanceof Element ? event.target : null;
+    const link = target && target.closest('a[href^="tel:"]');
+    if (!link) return;
+    gtag('event', 'phone_click');
+  }, true);
 </script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>자동차 전장 작업사례 검색 | 일산 12볼트스토리</title>
