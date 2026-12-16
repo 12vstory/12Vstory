@@ -1,6 +1,821 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-15 16:18", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-16 14:15", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224518794663",
+    "date": "2026-12-16",
+    "category": "후방카메라",
+    "car": "YF쏘나타",
+    "title": "[일산 파주 운정 김포 고양]YF쏘나타 / 순정네비게이션 / 순정후방카메라 고장으로 / 화질좋고 화각좋은 / 사제 CCD후방카메라 교체",
+    "summary": "작업차량 : YF쏘나타 작업내용 : 순정후방카메라 교체 작업시간 : 40분 ~ 1시간 후방카메라 고장으로 교체를 알아보시던중 순정후방카메라의 부담스러운 가격때문에 고민하시다가 사제 후방카메라로 교체가 가능한 12볼트스토리로 예약 해주시고 방문해 주셨습니다 오늘 작업은 순정후방... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : YF쏘나타 작업내용 : 순정후방카메라 교체 작업시간 : 40분 ~ 1시간 후방카메라 고장으로 교체를 알아보시던중 순정후방카메라의 부담스러운 가격때문에 고민하시다가 사제 후방카메라로 교체가 가능한 12볼트스토리로 예약 해주시고 방문해 주셨습니다 오늘 작업은 순정후방... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMTZfMjkx/MDAxNTc2NDg0MDkzMjQ2.yXC9_be_XoxkK9f9V3Bd_CJDiGld13osPK3alza6r8Mg.RLUD6Rgv9CcCmVGn404aneycO23ge1fc904EOA7Ja0Qg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMTZfMjkx/MDAxNTc2NDg0MDkzMjQ2.yXC9_be_XoxkK9f9V3Bd_CJDiGld13osPK3alza6r8Mg.RLUD6Rgv9CcCmVGn404aneycO23ge1fc904EOA7Ja0Qg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : YF쏘나타 작업내용 : 순정후방카메라 교체 작업시간 : 40분 ~ 1시간 후방카메라 고장으로 교체를 알아보시던중 순정후방카메라의 부담스러운 가격때문에 고민하시다가 사제 후방카메라로 교체가 가능한 12볼트스토리로 예약 해주시고 방문해 주셨습니다 오늘 작업은 순정후방..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518794663?fromRss=true&trackingCode=rss",
+    "tags": [
+      "YF쏘나타",
+      "후방카메라"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224518794461",
+    "date": "2026-12-16",
+    "category": "블랙박스",
+    "car": "레이",
+    "title": "레이(RAY) 중고 구매해오신 아이나비 X1 플러스 / AR패키지 네비게이션 매립교체 장착 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 레이 작업내용 : 매립 네비게이션 교체 작업시간 : 2시간 네비게이션 교체를 위해 중고아이나비 X1 제품을 구매하시고 장착만 요청해주셨습니다 ~ 기존에 트립일체형으로 매립되어 있던 현대DLS 사의 HD8000 제품입니다 음... 나쁘다기 보다는 불편하시다고 교체를 요청하... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 레이 작업내용 : 매립 네비게이션 교체 작업시간 : 2시간 네비게이션 교체를 위해 중고아이나비 X1 제품을 구매하시고 장착만 요청해주셨습니다 ~ 기존에 트립일체형으로 매립되어 있던 현대DLS 사의 HD8000 제품입니다 음... 나쁘다기 보다는 불편하시다고 교체를 요청하... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMTZfMTkw/MDAxNjA4MDk1MjIxNDA5.RZloimhrPqqYCZdB3-vfWPubDADWJpygHd34VddPdysg.sJpCgoN_jnY5l8laWbsBx_gOa4uummB_WGWCL7bZW1Ug.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMTZfMTkw/MDAxNjA4MDk1MjIxNDA5.RZloimhrPqqYCZdB3-vfWPubDADWJpygHd34VddPdysg.sJpCgoN_jnY5l8laWbsBx_gOa4uummB_WGWCL7bZW1Ug.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 레이 작업내용 : 매립 네비게이션 교체 작업시간 : 2시간 네비게이션 교체를 위해 중고아이나비 X1 제품을 구매하시고 장착만 요청해주셨습니다 ~ 기존에 트립일체형으로 매립되어 있던 현대DLS 사의 HD8000 제품입니다 음... 나쁘다기 보다는 불편하시다고 교체를 요청하..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518794461?fromRss=true&trackingCode=rss",
+    "tags": [
+      "레이",
+      "블랙박스"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224518794306",
+    "date": "2026-12-16",
+    "category": "기타작업",
+    "car": "작업차량",
+    "title": "2015년식 K3 / 원격시동경보기 / 순정리모콘 원격시동 / 이지카E300 / 가성비좋은 원격시동기 / 경보기 장착으로 월동준비 끝![일산 파주 운정 김포 고양",
+    "summary": "2015년식 K3 / 원격시동경보기 / 순정리모콘 원격시동 / 이지카E300 / 가성비좋은 원격시동기 / 경보기 장착으로 월동준비 끝![일산 파주 운정 김포 고양] 작업차량 : K3 작업내용 : 원격시동경보기 작업시간 : 1시간30분 날씨가 추워지면서 원격시동경보기 장착 문의가 점점 늘어나고 있습니다 오늘 입고된 차량역시 순정리모콘을 사용해서 원격시동을 거실수 있는 순정형 원격시동경보기 이지카 E300 제품 장착을 위해 입고해주셨습니다",
+    "description": "2015년식 K3 / 원격시동경보기 / 순정리모콘 원격시동 / 이지카E300 / 가성비좋은 원격시동기 / 경보기 장착으로 월동준비 끝![일산 파주 운정 김포 고양] 작업차량 : K3 작업내용 : 원격시동경보기 작업시간 : 1시간30분 날씨가 추워지면서 원격시동경보기 장착 문의가 점점 늘어나고 있습니다 오늘 입고된 차량역시 순정리모콘을 사용해서 원격시동을 거실수 있는 순정형 원격시동경보기 이지카 E300 제품 장착을 위해 입고해주셨습니다 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTZfNiAg/MDAxNjM5NjM1NDc2OTgy.LGoKM4aq6fRgXM3mUwv1-g-Tpbrwvbi580eb3956NQog.HYE39Mldes-EBFkumLxmXLBC3xeVDDF5n23LqtIzrT8g.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTZfNiAg/MDAxNjM5NjM1NDc2OTgy.LGoKM4aq6fRgXM3mUwv1-g-Tpbrwvbi580eb3956NQog.HYE39Mldes-EBFkumLxmXLBC3xeVDDF5n23LqtIzrT8g.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "2015년식 K3 / 원격시동경보기 / 순정리모콘 원격시동 / 이지카E300 / 가성비좋은 원격시동기 / 경보기 장착으로 월동준비 끝![일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : K3 작업내용 : 원격시동경보기 작업시간 : 1시간30분 날씨가 추워지면서 원격시동경보기 장착 문의가 점점 늘어나고 있습니다 오늘 입고된 차량역시 순정리모콘을 사용해서 원격시동을 거실수 있는 순정형 원격시동경보기 이지카 E300 제품 장착을 위해 입고해주셨습니다 오늘..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518794306?fromRss=true&trackingCode=rss",
+    "tags": [
+      "작업차량",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224518794119",
+    "date": "2026-12-16",
+    "category": "사이드미러",
+    "car": "포르테",
+    "title": "포르테 전동접이사이드미러 수리 / 사이드미러폴딩불량 / 모터만 돌아가고 움직이지 않는 사이드미러 수리 / 사이드미러모터 수리 / 사이드미러 교체 [일산 파주 운정",
+    "summary": "포르테 전동접이사이드미러 수리 / 사이드미러폴딩불량 / 모터만 돌아가고 움직이지 않는 사이드미러 수리 / 사이드미러모터 수리 / 사이드미러 교체 [일산 파주 운정 김포 고양] 작업차량 : 포르테 작업내용 : 사이드미러 폴딩불량수리 작업시간 : 30~40분 사이드미러 폴딩불량으로 입고된 포르테 차량입니다 우선 차량의 증상을 살펴볼게요 동영상속에서 보시면 보조석에 문제가 있는게 확인이 가능하죠 ?>?",
+    "description": "포르테 전동접이사이드미러 수리 / 사이드미러폴딩불량 / 모터만 돌아가고 움직이지 않는 사이드미러 수리 / 사이드미러모터 수리 / 사이드미러 교체 [일산 파주 운정 김포 고양] 작업차량 : 포르테 작업내용 : 사이드미러 폴딩불량수리 작업시간 : 30~40분 사이드미러 폴딩불량으로 입고된 포르테 차량입니다 우선 차량의 증상을 살펴볼게요 동영상속에서 보시면 보조석에 문제가 있는게 확인이 가능하죠 ?>? 모터 돌아가는 소리만 나고 다른 움직임은 없습니다 .. 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTZfOTkg/MDAxNjM5NjM2MTgzNzMy.4V_TYwpZMzaiym2eWT2sWig_Tu1FOOeNzgj_GvmCiAcg.JBnuVq3AauAFJjChuDOH4FxnLZV2Z98OJhjHWWD_PKIg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMTZfOTkg/MDAxNjM5NjM2MTgzNzMy.4V_TYwpZMzaiym2eWT2sWig_Tu1FOOeNzgj_GvmCiAcg.JBnuVq3AauAFJjChuDOH4FxnLZV2Z98OJhjHWWD_PKIg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "포르테 전동접이사이드미러 수리 / 사이드미러폴딩불량 / 모터만 돌아가고 움직이지 않는 사이드미러 수리 / 사이드미러모터 수리 / 사이드미러 교체 [일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 포르테 작업내용 : 사이드미러 폴딩불량수리 작업시간 : 30~40분 사이드미러 폴딩불량으로 입고된 포르테 차량입니다 우선 차량의 증상을 살펴볼게요 동영상속에서 보시면 보조석에 문제가 있는게 확인이 가능하죠 ?>? 모터 돌아가는 소리만 나고 다른 움직임은 없습니다 .. ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518794119?fromRss=true&trackingCode=rss",
+    "tags": [
+      "포르테",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224518793955",
+    "date": "2026-12-16",
+    "category": "전장수리",
+    "car": "쏘렌토",
+    "title": "올뉴쏘렌토UM / 순정AVN 장착 차량 / 주행중DMB락프리 / 차량손상없이 장착가능합니다 ^^ / 순정 스위치 연동 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 올뉴쏘렌토UM 작업내용 : 주행중DMB락프리 작업시간 : 30분 장거리 이동시 동승자의 지루함을 달래기 위해 순정네비게이션의 DMB 락프리 작업을 위해 입고해주신 올뉴쏘렌토 차량입니다 당연히 순정네비게이션이 장착된 차량이구요 차량에 엠비언트 작업이 되어 있으시... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 올뉴쏘렌토UM 작업내용 : 주행중DMB락프리 작업시간 : 30분 장거리 이동시 동승자의 지루함을 달래기 위해 순정네비게이션의 DMB 락프리 작업을 위해 입고해주신 올뉴쏘렌토 차량입니다 당연히 순정네비게이션이 장착된 차량이구요 차량에 엠비언트 작업이 되어 있으시... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMTZfMjI0/MDAxNzM0MzE1MDI1Mzgw.TO7-J4fDnsdc74Z6733TGvLc0g_ZHQY_tl6K3VXB7_sg.mPYbtzFSMIHDRUg_xNQAA_q3XkuZS-GPuMt5C5F_U9Qg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMTZfMjI0/MDAxNzM0MzE1MDI1Mzgw.TO7-J4fDnsdc74Z6733TGvLc0g_ZHQY_tl6K3VXB7_sg.mPYbtzFSMIHDRUg_xNQAA_q3XkuZS-GPuMt5C5F_U9Qg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 올뉴쏘렌토UM 작업내용 : 주행중DMB락프리 작업시간 : 30분 장거리 이동시 동승자의 지루함을 달래기 위해 순정네비게이션의 DMB 락프리 작업을 위해 입고해주신 올뉴쏘렌토 차량입니다 당연히 순정네비게이션이 장착된 차량이구요 차량에 엠비언트 작업이 되어 있으시..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518793955?fromRss=true&trackingCode=rss",
+    "tags": [
+      "쏘렌토",
+      "전장수리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224518793807",
+    "date": "2026-12-16",
+    "category": "기타작업",
+    "car": "쏘나타",
+    "title": "쏘나타 DN8 / 순정 열선 핸들 시공 / 중고로 핸들만 구매해 오셔서 나머지 부품 준비해서 시공만 해드렸습니다 / 순정 열선핸들 지금하셔야 합니다 [일산 파주",
+    "summary": "쏘나타 DN8 / 순정 열선 핸들 시공 / 중고로 핸들만 구매해 오셔서 나머지 부품 준비해서 시공만 해드렸습니다 / 순정 열선핸들 지금하셔야 합니다 [일산 파주 운정 김포 고양] 작업차량 : 쏘나타DN8 작업내용 : 순정 열선핸들 작업시간 : 1시간 ~ 1시간 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 쏘나타DN8 차량이 순정 핸들열선 작업을 위해 입고되었습니다",
+    "description": "쏘나타 DN8 / 순정 열선 핸들 시공 / 중고로 핸들만 구매해 오셔서 나머지 부품 준비해서 시공만 해드렸습니다 / 순정 열선핸들 지금하셔야 합니다 [일산 파주 운정 김포 고양] 작업차량 : 쏘나타DN8 작업내용 : 순정 열선핸들 작업시간 : 1시간 ~ 1시간 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 쏘나타DN8 차량이 순정 핸들열선 작업을 위해 입고되었습니다 핸들열선에 필요한 부품들인데요 고객님께서 핸들은 중고로 구매해 오셨구요 나머지는 12볼트... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTZfMzUg/MDAxNzY1ODQ5NDI3OTA5.Uwaz2z3K9ypmoWXSevwY5ST0gKtoY_TTkVlB4DxLdGQg.RoyNSio-0E1_XwYn6DlofIn147JGdBGqNFNI8c4roscg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTZfMzUg/MDAxNzY1ODQ5NDI3OTA5.Uwaz2z3K9ypmoWXSevwY5ST0gKtoY_TTkVlB4DxLdGQg.RoyNSio-0E1_XwYn6DlofIn147JGdBGqNFNI8c4roscg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "쏘나타 DN8 / 순정 열선 핸들 시공 / 중고로 핸들만 구매해 오셔서 나머지 부품 준비해서 시공만 해드렸습니다 / 순정 열선핸들 지금하셔야 합니다 [일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 쏘나타DN8 작업내용 : 순정 열선핸들 작업시간 : 1시간 ~ 1시간 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 쏘나타DN8 차량이 순정 핸들열선 작업을 위해 입고되었습니다 핸들열선에 필요한 부품들인데요 고객님께서 핸들은 중고로 구매해 오셨구요 나머지는 12볼트..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518793807?fromRss=true&trackingCode=rss",
+    "tags": [
+      "쏘나타",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224518793656",
+    "date": "2026-12-16",
+    "category": "전장수리",
+    "car": "싼타페TM",
+    "title": "싼타페 TM / 와이퍼레버를 이용한 비상등 / 땡큐릴레이 / 후깜(후진시비상등) / 멀리까지 손뻣지 마시고 빠르고 편하게 비상등과 땡큐등 사용하세요 [일산 파주",
+    "summary": "싼타페 TM / 와이퍼레버를 이용한 비상등 / 땡큐릴레이 / 후깜(후진시비상등) / 멀리까지 손뻣지 마시고 빠르고 편하게 비상등과 땡큐등 사용하세요 [일산 파주 운정 김포 고양] 작업차량 : 싼타페TM 작업내용 : 후깜 / 땡큐 / 비상등 작업시간 : 1시간 이내 12볼트스토리 채널홈을 폰으로 접속해보세요. 오늘 작업은 손바닥 만한 모듈 하나 설치하는건데요 모듈의 기능은 와이퍼 레버를 이용해서 비상등...",
+    "description": "싼타페 TM / 와이퍼레버를 이용한 비상등 / 땡큐릴레이 / 후깜(후진시비상등) / 멀리까지 손뻣지 마시고 빠르고 편하게 비상등과 땡큐등 사용하세요 [일산 파주 운정 김포 고양] 작업차량 : 싼타페TM 작업내용 : 후깜 / 땡큐 / 비상등 작업시간 : 1시간 이내 12볼트스토리 채널홈을 폰으로 접속해보세요. 싼타페TM 차량이 비상등 관련 작업으로 방문해 주셨습니다 오늘 작업은 손바닥 만한 모듈 하나 설치하는건데요 모듈의 기능은 와이퍼 레버를 이용해서 비상등... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTZfNjUg/MDAxNzY1ODUyNDAzNTgy.dWZeEnlIfTbhTs8kuqqpcDjM3dz2i7qOT6yWUJ-rLI8g.wZJJVFHqBV_cet_34UpKOsyj6ZLRu9aEdb1S1n1AwZwg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTZfNjUg/MDAxNzY1ODUyNDAzNTgy.dWZeEnlIfTbhTs8kuqqpcDjM3dz2i7qOT6yWUJ-rLI8g.wZJJVFHqBV_cet_34UpKOsyj6ZLRu9aEdb1S1n1AwZwg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "싼타페 TM / 와이퍼레버를 이용한 비상등 / 땡큐릴레이 / 후깜(후진시비상등) / 멀리까지 손뻣지 마시고 빠르고 편하게 비상등과 땡큐등 사용하세요 [일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 싼타페TM 작업내용 : 후깜 / 땡큐 / 비상등 작업시간 : 1시간 이내 12볼트스토리 채널홈을 폰으로 접속해보세요. 싼타페TM 차량이 비상등 관련 작업으로 방문해 주셨습니다 오늘 작업은 손바닥 만한 모듈 하나 설치하는건데요 모듈의 기능은 와이퍼 레버를 이용해서 비상등..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518793656?fromRss=true&trackingCode=rss",
+    "tags": [
+      "싼타페TM",
+      "전장수리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224518793474",
+    "date": "2026-12-16",
+    "category": "사이드미러",
+    "car": "그랜저TG",
+    "title": "일산 사이드미러 수리전문 / 그랜저TG 사이드미러 폴딩모터 부분수리 / 백밀러 부분수리로 저렴하게 수리하세요 ! [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 그랜저TG 작업내용 : 백밀러 수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 그랜저TG 차량이 사이드미러가 접힘 펴짐 동작이 되지 않고 모터 돌아가는 소리만 나서 부분수리를 위해 찾아주셨습니다 그랜저TG 차량의 경우 사이드미러는 비싸지 않은데 ... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 그랜저TG 작업내용 : 백밀러 수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 그랜저TG 차량이 사이드미러가 접힘 펴짐 동작이 되지 않고 모터 돌아가는 소리만 나서 부분수리를 위해 찾아주셨습니다 그랜저TG 차량의 경우 사이드미러는 비싸지 않은데 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTZfMTE3/MDAxNzY1ODU0MzMwOTE0.f8gQrzzc2MUD92p0qDxR_NniJNbEvxpot4DGZnYQoIsg.so-51slBfbsw2D6KMjCBzBO9Osnoy_SrDjqqFBbn820g.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTZfMTE3/MDAxNzY1ODU0MzMwOTE0.f8gQrzzc2MUD92p0qDxR_NniJNbEvxpot4DGZnYQoIsg.so-51slBfbsw2D6KMjCBzBO9Osnoy_SrDjqqFBbn820g.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 그랜저TG 작업내용 : 백밀러 수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 그랜저TG 차량이 사이드미러가 접힘 펴짐 동작이 되지 않고 모터 돌아가는 소리만 나서 부분수리를 위해 찾아주셨습니다 그랜저TG 차량의 경우 사이드미러는 비싸지 않은데 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518793474?fromRss=true&trackingCode=rss",
+    "tags": [
+      "그랜저TG",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224518793301",
+    "date": "2026-12-16",
+    "category": "블랙박스",
+    "car": "ST1 외장형 룸미러",
+    "title": "일산 ST1 외장형 룸미러 블랙박스 / 파인뷰 LX7 Power / 외장형 후방카메라로 후방카메라 역할까지 동시에 사용가능합니다 ! [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : ST1 작업내용 : 룸미러 블랙박스 작업시간 : 2시간 12볼트스토리 채널홈을 폰으로 접속해보세요. ST1 차량이 블랙박스 교체를 위해 예약해 주시고 방문해 주셨습니다 차량 참 깨끗하죠 ?? 차량에는 기존 딜러가 출고시 장착해준 블랙박스가 장착되어 있는데요 .. 나쁘지 않... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : ST1 작업내용 : 룸미러 블랙박스 작업시간 : 2시간 12볼트스토리 채널홈을 폰으로 접속해보세요. ST1 차량이 블랙박스 교체를 위해 예약해 주시고 방문해 주셨습니다 차량 참 깨끗하죠 ?? 차량에는 기존 딜러가 출고시 장착해준 블랙박스가 장착되어 있는데요 .. 나쁘지 않... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTZfMTU3/MDAxNzY1ODYyNjA0ODgx.e4Z71GzkuWtbbwk14Qa0cSOdhsg4Np98-1mzaOnZVEQg.XYUeSjbyEW97W6POiiIjD9qKsFgl7mzF-C0ivbg7U8wg.PNG/%C5%B8%C0%CC%C6%B2_%281%29.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTZfMTU3/MDAxNzY1ODYyNjA0ODgx.e4Z71GzkuWtbbwk14Qa0cSOdhsg4Np98-1mzaOnZVEQg.XYUeSjbyEW97W6POiiIjD9qKsFgl7mzF-C0ivbg7U8wg.PNG/%C5%B8%C0%CC%C6%B2_%281%29.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : ST1 작업내용 : 룸미러 블랙박스 작업시간 : 2시간 12볼트스토리 채널홈을 폰으로 접속해보세요. ST1 차량이 블랙박스 교체를 위해 예약해 주시고 방문해 주셨습니다 차량 참 깨끗하죠 ?? 차량에는 기존 딜러가 출고시 장착해준 블랙박스가 장착되어 있는데요 .. 나쁘지 않..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518793301?fromRss=true&trackingCode=rss",
+    "tags": [
+      "ST1 외장형 룸미러",
+      "블랙박스"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224518724292",
+    "date": "2026-12-16",
+    "category": "블랙박스",
+    "car": "파인뷰 신제품 EX1",
+    "title": "파인뷰 신제품 EX1 블랙박스 출시, 가성비 좋은 2채널 블랙박스 더 뉴 K7 장착 후기",
+    "summary": "스마트폰을 연결하거나 메모리카드를 별도로 분리하지 않아도 블랙박스 본체에서 녹화 화면과 각종 설정을 확인할 수 있다는 것이 LCD형 블랙박스의 장점입니다. ■ 더 뉴 K7 파인뷰 EX1 장착 완료 사진에서는 저전압 차단 전압 12.2V, 차단시간 24시간으로 설정되어 있는 모습을 확인할 수 있습니다. 차종과 연식, 고장 증상을 보내주시면 빠른 상담이 가능합니다.",
+    "description": "^^ 오늘은 파인뷰에서 새롭게 선보인 블랙박스 EX1을 소개해 드리려고 합니다. 블랙박스를 교체하려고 알아보면 제품의 종류도 많고 가격대도 정말 다양하죠? 무조건 높은 해상도와 다양한 부가 기능을 갖춘 제품보다는 꼭 필요한 기능을 갖추면서 부담 없이 사용할 수 있는 가성비 좋은 블랙박스를 찾으시는 분들도 많습니다. 오늘 소개해 드리는 파인뷰 EX1은 그런 분들께 추천해 드리고 싶은 실속형 블랙박스입니다. 신제품인 만큼 실제 본체 디자인부터 녹화 화면, 기존 제품들과 달라진 설정 메뉴까지 함께 살펴보겠습니다. ■ 오늘의 작업 내용 차량 : 기아 더 뉴 K7 기존 블랙박스 : 터치고 장착 제품 : 파인뷰 신제품 EX1 전방 화질 : FHD 후방 화질 : FHD 전방 HDR 지원 제품 등록 시 3년 무상 품질 보증 작업시간 : 약 40분~1시간 ■ 파인뷰 신제품 EX1 블랙박스 파인뷰의 새로운 블랙박스 EX1입니다. 최근에는 QHD나 4K 해상도를 지원하는 고사양 블랙박스도 많이 출시되고 있습니다. 하지만 모든 운전자에게 이러한 고사양 제품이 필요한 것은 아닙니다. 평소 주행 중 발생하는 상황을 기록하고 주차 중 충격이나 주변 움직임을 확인하는 것이 주목적이라면 전후방 FHD 블랙박스도 충분히 고려해 볼 만합니다. 파인뷰 EX1은 전후방 FHD 녹화와 전방 HDR을 지원하는 제품으로, 기본적인 블랙박스 기능을 중심으로 실속 있게 사용하고 싶으신 분들에게 추천드립니다. ■ 파인뷰 EX1 실제 본체 디자인 신제품인 만큼 본체 디자인도 자세히 살펴봤습니다. 기존 파인뷰 블랙박스들과 비교했을 때 전면 디자인에서 새로운 느낌을 받을 수 있습니다. 직사각형 형태의 본체에 원형 카메라 렌즈를 적용했으며, 전체적으로 깔끔하고 심플한 디자인입니다. 불필요하게 화려한 장식 없이 블랙 컬러로 마감되어 있어 차량 실내에도 무난하게 어울립니다. 본체 후면에는 터치 방식의 LCD 화면이 적용되어 있습니다. ■ 더 뉴 K7 파인뷰 EX1 장착 완료 HDR은 밝은 부분과 어두운 부분의 밝기 차이가 큰 환경에서 영상의 표현을 개선하는 데 도움을 주는 기능입니다. 사진에서는 저전압 차단 전압 12.2V, 차단시간 24시간으로 설정되어 있는 모습을 확인할 수 있습니다. ■ 더 뉴 K7 블랙박스 교체 완료!",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMjQ5/MDAxNzk3Mzg4NDQxNzEy.sWCzSgeh-69imv3PwX7fp_HbDOKl0CTqDNAWDT59hgUg.CUzqMTK9Rwkbqub-HZKUd5Zvqi7l8cbBhSDJNK2e0ckg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMjQw/MDAxNzk3Mzg4NDUwMDMw.KsePEXjUZe12lK8VJFZVHfDyo3M6tH_nvbwjMBHcZPIg.yT4aFo9riWr4GTFOFGp3xbU3P8BUEGgxhsR4hKo-GUMg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfOTcg/MDAxNzk3Mzg4NDU4MDc0.IF0CI2-xWpreKE-mWfFNZnQEGR1_fsgIca7zunin0j8g.9gCnAMyL6VBKULJNnks0LrRGHWm54qit6rUaOpBrtD4g.JPEG/02_EX1_%EC%A0%9C%ED%92%88%EB%B0%95%EC%8A%A4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfOTUg/MDAxNzk3Mzg4NDYzNzE4.DhkIooWy1Wg8PhMvdtGKSdn7qb8ch8mZLWCcXwp4r7Mg.V2YTtvMaKN8-lmYUbG_FuNnObWM_xQQU5U4c8slvtssg.JPEG/03_EX1_%EC%A0%84%EB%A9%B4%EB%94%94%EC%9E%90%EC%9D%B8.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMjAg/MDAxNzk3Mzg4NDY5MTY0.Q0zlpCYYc97FsqqwlBHlZW1_y07DqMYSAQ8rZIknO4og.soR9xDL2nkABE9X3cIcVACnx3LdzVsMQm55wqvjkN0Mg.JPEG/04_EX1_%ED%9B%84%EB%A9%B4_LCD.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfNzQg/MDAxNzk3Mzg4NDc0MDEz.sHO95hBvuah3oX0YOegKec8v0ldgo1mdoT3Ezr2YxDwg.86p9xWG3kvzpiVUOZDmCZlQ612HN_5X2tiC3g76E480g.JPEG/05_A%ED%95%84%EB%9F%AC_%EB%B0%B0%EC%84%A0%EC%9E%91%EC%97%85.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMjY0/MDAxNzk3Mzg4NDgxNjc1.QUkGgVsnL5HpU1KjMitNLeybTy8WKBLhtei3YdE6QTQg.ptinOqd_B8mvkOGet49Pkw7ayAXvZ0RsDnfDYJN0qKMg.JPEG/06_%EC%A0%84%EB%B0%A9%EB%B8%94%EB%9E%99%EB%B0%95%EC%8A%A4_%EC%9E%A5%EC%B0%A9.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTMg/MDAxNzk3Mzg4NDg1ODMz.9qg0Fz5UA80kHSBGX8oUAXlqpo8EZ-FPPYgDFjTGNY8g.iDBiL3EJ9TsSYaXZ5Un0lPNFx-0I31tbLqud5xVyPjYg.JPEG/07_%EC%A0%84%EB%B0%A9%EB%85%B9%ED%99%94%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTM2/MDAxNzk3MzkyMzIxNDI0.BXUOd47EY2IJZnV6NX10eSeq2zghH9gtw6uzDHI2gfcg.yutizcOUVYPQphXbZRK4b76eiz5Q0ggf1TCadXqChxIg.JPEG/08_%ED%9B%84%EB%B0%A9%EB%85%B9%ED%99%94%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTI4/MDAxNzk3MzkyMzI2NjUz.7goyCGr9rdTvcXumvyAfUXpR_r35Wr8DFB1RCbqbptIg.Qqf0uDuvs9sZScFbe9zgq3sg4bE9LC4CEHspl3V7Akgg.JPEG/09_EX1_%EC%84%A4%EC%A0%95%EB%A9%94%EB%89%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTI3/MDAxNzk3MzkyMzMyMTQy.EKeweDToICugkOrhMnNhLYeKnWu1brvTHDkLwNb-S4sg._6nsCt4f34USDvt6nLHaeaL5hLWmPb9OoJ6XX_yi3q0g.JPEG/10_%EC%A0%80%EC%A0%84%EC%95%95_%EC%B0%A8%EB%8B%A8%EC%84%A4%EC%A0%95.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTgw/MDAxNzk3MzkyNDU3MDky.tj2k4_gxQMQCMZGC-oJ8ghU9304274H1HVrpFnBUZlUg.Yy8OTzjba698gK6chkj_1GL1XKeSiFghvFSq81e2a8og.JPEG/11_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfNTMg/MDAxNzk3Mzg4NDIwMzAx.ODvJzgZVozLRxQB_ooFOFi2StEdYcQIFDhlXIuOt6Yog.MZzSaMYfSLin1mT8EhqZN05Oj43VVlil-uFAK4mw2CEg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMjQ5/MDAxNzk3Mzg4NDQxNzEy.sWCzSgeh-69imv3PwX7fp_HbDOKl0CTqDNAWDT59hgUg.CUzqMTK9Rwkbqub-HZKUd5Zvqi7l8cbBhSDJNK2e0ckg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "~!"
+      },
+      {
+        "type": "text",
+        "text": "^^"
+      },
+      {
+        "type": "text",
+        "text": "오늘은 파인뷰에서 새롭게 선보인 블랙박스 EX1을 소개해 드리려고 합니다."
+      },
+      {
+        "type": "text",
+        "text": "블랙박스를 교체하려고 알아보면 제품의 종류도 많고 가격대도 정말 다양하죠?"
+      },
+      {
+        "type": "text",
+        "text": "무조건 높은 해상도와 다양한 부가 기능을 갖춘 제품보다는 꼭 필요한 기능을 갖추면서 부담 없이 사용할 수 있는 가성비 좋은 블랙박스를 찾으시는 분들도 많습니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘 소개해 드리는 파인뷰 EX1은 그런 분들께 추천해 드리고 싶은 실속형 블랙박스입니다."
+      },
+      {
+        "type": "text",
+        "text": "신제품인 만큼 실제 본체 디자인부터 녹화 화면, 기존 제품들과 달라진 설정 메뉴까지 함께 살펴보겠습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMjQw/MDAxNzk3Mzg4NDUwMDMw.KsePEXjUZe12lK8VJFZVHfDyo3M6tH_nvbwjMBHcZPIg.yT4aFo9riWr4GTFOFGp3xbU3P8BUEGgxhsR4hKo-GUMg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%95%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "■ 오늘의 작업 내용"
+      },
+      {
+        "type": "text",
+        "text": "차량 : 기아 더 뉴 K7"
+      },
+      {
+        "type": "text",
+        "text": "기존 블랙박스 : 터치고"
+      },
+      {
+        "type": "text",
+        "text": "장착 제품 : 파인뷰 신제품 EX1"
+      },
+      {
+        "type": "text",
+        "text": "전방 화질 : FHD"
+      },
+      {
+        "type": "text",
+        "text": "후방 화질 : FHD"
+      },
+      {
+        "type": "text",
+        "text": "전방 HDR 지원"
+      },
+      {
+        "type": "text",
+        "text": "제품 등록 시 3년 무상 품질 보증"
+      },
+      {
+        "type": "text",
+        "text": "작업시간 : 약 40분~1시간"
+      },
+      {
+        "type": "text",
+        "text": "■ 파인뷰 신제품 EX1 블랙박스"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfOTcg/MDAxNzk3Mzg4NDU4MDc0.IF0CI2-xWpreKE-mWfFNZnQEGR1_fsgIca7zunin0j8g.9gCnAMyL6VBKULJNnks0LrRGHWm54qit6rUaOpBrtD4g.JPEG/02_EX1_%EC%A0%9C%ED%92%88%EB%B0%95%EC%8A%A4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "파인뷰의 새로운 블랙박스 EX1입니다."
+      },
+      {
+        "type": "text",
+        "text": "최근에는 QHD나 4K 해상도를 지원하는 고사양 블랙박스도 많이 출시되고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "하지만 모든 운전자에게 이러한 고사양 제품이 필요한 것은 아닙니다."
+      },
+      {
+        "type": "text",
+        "text": "평소 주행 중 발생하는 상황을 기록하고 주차 중 충격이나 주변 움직임을 확인하는 것이 주목적이라면 전후방 FHD 블랙박스도 충분히 고려해 볼 만합니다."
+      },
+      {
+        "type": "text",
+        "text": "파인뷰 EX1은 전후방 FHD 녹화와 전방 HDR을 지원하는 제품으로, 기본적인 블랙박스 기능을 중심으로 실속 있게 사용하고 싶으신 분들에게 추천드립니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 파인뷰 EX1 실제 본체 디자인"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfOTUg/MDAxNzk3Mzg4NDYzNzE4.DhkIooWy1Wg8PhMvdtGKSdn7qb8ch8mZLWCcXwp4r7Mg.V2YTtvMaKN8-lmYUbG_FuNnObWM_xQQU5U4c8slvtssg.JPEG/03_EX1_%EC%A0%84%EB%A9%B4%EB%94%94%EC%9E%90%EC%9D%B8.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "신제품인 만큼 본체 디자인도 자세히 살펴봤습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 파인뷰 블랙박스들과 비교했을 때 전면 디자인에서 새로운 느낌을 받을 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "직사각형 형태의 본체에 원형 카메라 렌즈를 적용했으며, 전체적으로 깔끔하고 심플한 디자인입니다."
+      },
+      {
+        "type": "text",
+        "text": "불필요하게 화려한 장식 없이 블랙 컬러로 마감되어 있어 차량 실내에도 무난하게 어울립니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMjAg/MDAxNzk3Mzg4NDY5MTY0.Q0zlpCYYc97FsqqwlBHlZW1_y07DqMYSAQ8rZIknO4og.soR9xDL2nkABE9X3cIcVACnx3LdzVsMQm55wqvjkN0Mg.JPEG/04_EX1_%ED%9B%84%EB%A9%B4_LCD.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "본체 후면에는 터치 방식의 LCD 화면이 적용되어 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "스마트폰을 연결하거나 메모리카드를 별도로 분리하지 않아도 블랙박스 본체에서 녹화 화면과 각종 설정을 확인할 수 있다는 것이 LCD형 블랙박스의 장점입니다."
+      },
+      {
+        "type": "text",
+        "text": "블랙박스를 직접 조작하는 방식이 익숙하신 분들이나 복잡한 스마트폰 연동 기능이 필요하지 않은 분들에게도 편리한 구성이겠죠?"
+      },
+      {
+        "type": "text",
+        "text": "■ 기존 터치고 블랙박스 제거"
+      },
+      {
+        "type": "text",
+        "text": "이번 더 뉴 K7에는 기존에 터치고 블랙박스가 장착되어 있었습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 제품을 제거한 후 파인뷰 EX1으로 교체하는 작업을 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "블랙박스를 교체할 때는 기존 제품만 떼어내고 새로운 본체를 장착하면 된다고 생각하시는 분들도 계십니다."
+      },
+      {
+        "type": "text",
+        "text": "하지만 제품마다 전원 연결 방식이나 후방카메라의 호환 여부가 다르기 때문에 기존 배선과 연결 상태도 함께 확인해야 합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfNzQg/MDAxNzk3Mzg4NDc0MDEz.sHO95hBvuah3oX0YOegKec8v0ldgo1mdoT3Ezr2YxDwg.86p9xWG3kvzpiVUOZDmCZlQ612HN_5X2tiC3g76E480g.JPEG/05_A%ED%95%84%EB%9F%AC_%EB%B0%B0%EC%84%A0%EC%9E%91%EC%97%85.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "블랙박스 배선 작업을 위해 A필러 내장재를 탈거한 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "A필러 내부에는 차량의 순정 배선과 커튼 에어백이 위치하고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "블랙박스 배선을 무작정 내장재 사이로 밀어 넣기보다는 에어백 전개에 방해되지 않는 위치로 배선을 정리하는 것이 중요합니다."
+      },
+      {
+        "type": "text",
+        "text": "제품의 성능도 중요하지만 실제 장착 과정에서 보이지 않는 부분까지 신경 써야 하는 이유입니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 더 뉴 K7 파인뷰 EX1 장착 완료"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMjY0/MDAxNzk3Mzg4NDgxNjc1.QUkGgVsnL5HpU1KjMitNLeybTy8WKBLhtei3YdE6QTQg.ptinOqd_B8mvkOGet49Pkw7ayAXvZ0RsDnfDYJN0qKMg.JPEG/06_%EC%A0%84%EB%B0%A9%EB%B8%94%EB%9E%99%EB%B0%95%EC%8A%A4_%EC%9E%A5%EC%B0%A9.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "룸미러 우측 하단에 파인뷰 EX1 블랙박스를 장착했습니다."
+      },
+      {
+        "type": "text",
+        "text": "운전자의 시야를 최대한 방해하지 않으면서 필요할 때 블랙박스 화면을 확인하기 좋은 위치입니다."
+      },
+      {
+        "type": "text",
+        "text": "장착 후에는 전원 공급 상태와 전후방 카메라 화면을 확인합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 파인뷰 EX1 전방 녹화 화면"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTMg/MDAxNzk3Mzg4NDg1ODMz.9qg0Fz5UA80kHSBGX8oUAXlqpo8EZ-FPPYgDFjTGNY8g.iDBiL3EJ9TsSYaXZ5Un0lPNFx-0I31tbLqud5xVyPjYg.JPEG/07_%EC%A0%84%EB%B0%A9%EB%85%B9%ED%99%94%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "파인뷰 EX1의 실제 전방 카메라 화면입니다."
+      },
+      {
+        "type": "text",
+        "text": "전방 FHD 해상도를 지원하며 HDR 기능도 적용되어 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "HDR은 밝은 부분과 어두운 부분의 밝기 차이가 큰 환경에서 영상의 표현을 개선하는 데 도움을 주는 기능입니다."
+      },
+      {
+        "type": "text",
+        "text": "지하주차장에서 외부로 나올 때나 역광이 발생하는 주행 환경 등에서 활용할 수 있는 기능이죠."
+      },
+      {
+        "type": "text",
+        "text": "물론 실제 번호판 식별 여부는 차량의 속도와 거리, 조명 및 촬영 환경에 따라 달라질 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 파인뷰 EX1 후방 녹화 화면"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTM2/MDAxNzk3MzkyMzIxNDI0.BXUOd47EY2IJZnV6NX10eSeq2zghH9gtw6uzDHI2gfcg.yutizcOUVYPQphXbZRK4b76eiz5Q0ggf1TCadXqChxIg.JPEG/08_%ED%9B%84%EB%B0%A9%EB%85%B9%ED%99%94%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "후방카메라 역시 FHD 해상도를 지원합니다."
+      },
+      {
+        "type": "text",
+        "text": "가성비를 중심으로 블랙박스를 선택하더라도 전방뿐만 아니라 후방카메라의 해상도까지 함께 확인하시는 것이 좋습니다."
+      },
+      {
+        "type": "text",
+        "text": "후방에서 발생하는 사고나 주차 중 차량 뒤쪽의 상황도 기록해야 하기 때문입니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 기존 파인뷰와 달라진 EX1 설정 메뉴"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTI4/MDAxNzk3MzkyMzI2NjUz.7goyCGr9rdTvcXumvyAfUXpR_r35Wr8DFB1RCbqbptIg.Qqf0uDuvs9sZScFbe9zgq3sg4bE9LC4CEHspl3V7Akgg.JPEG/09_EX1_%EC%84%A4%EC%A0%95%EB%A9%94%EB%89%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번 신제품에서 또 하나 눈에 띄는 부분이 바로 설정 메뉴입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 파인뷰 제품들을 사용해 보셨던 분들이라면 화면 구성이 달라졌다는 것을 느끼실 수 있을 것 같습니다."
+      },
+      {
+        "type": "text",
+        "text": "설정 항목과 현재 설정값이 목록 형태로 정리되어 있어 한눈에 확인하기 편리합니다."
+      },
+      {
+        "type": "text",
+        "text": "후방영상 표시 방향, 음성녹음, 스피커 볼륨, LCD 밝기, 시큐리티 LED, 주차녹화 방식 등을 본체에서 직접 설정할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "블랙박스 기능에 익숙하지 않은 분들도 비교적 쉽게 접근할 수 있는 메뉴 구성입니다."
+      },
+      {
+        "type": "text",
+        "text": "개인적으로 블랙박스는 다양한 기능을 갖추는 것뿐만 아니라 실제 운전자가 사용하기 편리한 것도 중요하다고 생각합니다. ^^"
+      },
+      {
+        "type": "text",
+        "text": "■ 주차녹화 및 저전압 차단 설정"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTI3/MDAxNzk3MzkyMzMyMTQy.EKeweDToICugkOrhMnNhLYeKnWu1brvTHDkLwNb-S4sg._6nsCt4f34USDvt6nLHaeaL5hLWmPb9OoJ6XX_yi3q0g.JPEG/10_%EC%A0%80%EC%A0%84%EC%95%95_%EC%B0%A8%EB%8B%A8%EC%84%A4%EC%A0%95.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "충격 민감도와 모션 민감도, 저전압 차단 전압, 차단시간 등 주차녹화와 관련된 설정도 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "사진에서는 저전압 차단 전압 12.2V, 차단시간 24시간으로 설정되어 있는 모습을 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "저전압 차단 기능은 주차 중 블랙박스로 인해 차량 배터리가 과도하게 방전되는 것을 줄이는 데 도움을 주는 기능입니다."
+      },
+      {
+        "type": "text",
+        "text": "다만 저전압 차단 기능이 있다고 해서 차량 배터리 방전을 완전히 예방할 수 있는 것은 아닙니다."
+      },
+      {
+        "type": "text",
+        "text": "특히 요즘처럼 기온이 낮은 겨울철에는 차량 배터리 상태와 운행시간, 주차 환경을 고려해 설정하는 것이 좋습니다."
+      },
+      {
+        "type": "text",
+        "text": "차량마다 배터리 상태가 다르기 때문에 모든 차량에 동일한 설정값을 적용하는 것보다는 실제 사용 환경에 맞춰 설정하는 것을 추천드립니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 제품 등록 시 3년 무상 품질 보증"
+      },
+      {
+        "type": "text",
+        "text": "블랙박스를 선택할 때 화질이나 기능만큼 중요한 부분이 바로 사후관리입니다."
+      },
+      {
+        "type": "text",
+        "text": "파인뷰 EX1은 제조사 안내 기준 제품 등록 시 3년 무상 품질 보증을 지원합니다."
+      },
+      {
+        "type": "text",
+        "text": "블랙박스는 여름철 높은 실내 온도와 겨울철 낮은 기온에서도 지속적으로 사용하는 제품인 만큼 이러한 품질 보증 조건도 제품 선택 시 고려할 만한 부분입니다."
+      },
+      {
+        "type": "text",
+        "text": "제품 등록 방법과 세부 보증 범위는 파인뷰의 공식 안내를 참고하시면 됩니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 이런 분들께 파인뷰 EX1을 추천드립니다."
+      },
+      {
+        "type": "text",
+        "text": "✔ 기존 블랙박스가 오래되어 교체를 고민하시는 분"
+      },
+      {
+        "type": "text",
+        "text": "✔ 고가의 4K 블랙박스까지는 필요하지 않은 분"
+      },
+      {
+        "type": "text",
+        "text": "✔ 전후방 FHD 녹화를 원하시는 분"
+      },
+      {
+        "type": "text",
+        "text": "✔ 터치 LCD 방식이 편리하신 분"
+      },
+      {
+        "type": "text",
+        "text": "✔ 복잡한 기능보다 기본 기능을 중요하게 생각하시는 분"
+      },
+      {
+        "type": "text",
+        "text": "✔ 가성비와 사후관리를 함께 고려하시는 분"
+      },
+      {
+        "type": "text",
+        "text": "모든 차량에 고가의 블랙박스를 추천드리기보다는 차량과 운전자의 사용 목적에 맞는 제품을 선택하는 것이 좋습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 파인뷰 EX1 신제품 실제 장착 영상"
+      },
+      {
+        "type": "text",
+        "text": "■ 더 뉴 K7 블랙박스 교체 완료!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfMTgw/MDAxNzk3MzkyNDU3MDky.tj2k4_gxQMQCMZGC-oJ8ghU9304274H1HVrpFnBUZlUg.Yy8OTzjba698gK6chkj_1GL1XKeSiFghvFSq81e2a8og.JPEG/11_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "오늘은 더 뉴 K7 차량에 파인뷰의 신제품 EX1 블랙박스를 장착했습니다."
+      },
+      {
+        "type": "text",
+        "text": "화려한 부가 기능보다는 전후방 녹화라는 블랙박스 본연의 기능과 편리한 사용 환경을 중요하게 생각하시는 분들께 추천해 드리고 싶은 제품입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 블랙박스의 노후화로 교체를 고민하고 계시거나 부담 없이 사용할 수 있는 가성비 좋은 블랙박스를 찾고 계신다면 파인뷰 EX1도 비교해 보세요."
+      },
+      {
+        "type": "text",
+        "text": "일산, 고양, 파주, 운정, 김포, 인천 검단, 서울 강서구 및 은평구 인근에서 블랙박스 교체 및 신규 장착을 알아보고 계신다면 편하게 문의해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "오늘도 믿고 차량을 맡겨주셔서 감사합니다. ^^"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "■ 12볼트스토리 예약 및 상담 안내"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 수리, 블랙박스 장착, 후방카메라, 안드로이드 올인원 등 자동차 전장 작업은 방문 예약제로 운영합니다."
+      },
+      {
+        "type": "text",
+        "text": "📍 네이버 방문 예약하기"
+      },
+      {
+        "type": "text",
+        "text": "원하는 날짜와 시간을 선택해 예약하세요."
+      },
+      {
+        "type": "text",
+        "text": "💬 카카오톡 1:1 상담하기"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식, 고장 증상을 보내주시면 빠른 상담이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "일요일 휴무"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTZfNTMg/MDAxNzk3Mzg4NDIwMzAx.ODvJzgZVozLRxQB_ooFOFi2StEdYcQIFDhlXIuOt6Yog.MZzSaMYfSLin1mT8EhqZN05Oj43VVlil-uFAK4mw2CEg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224518724292?fromRss=true&trackingCode=rss",
+    "tags": [
+      "파인뷰 신제품 EX1",
+      "블랙박스",
+      "파인뷰EX1,EX1블랙박스,파인뷰신제품,파인뷰블랙박스,파인뷰EX1후기,파인뷰EX1장착,가성비블랙박스,블랙박스추천,FHD블랙박스,2채널블랙박스,더뉴K7,K7블랙박스,터치고블랙박스,블랙박스교체,일산블랙박스,고양블랙박스,파주블랙박스,운정블랙박스,김포블랙박스,검단블랙박스,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224517025452",
     "date": "2026-12-15",
@@ -10732,269 +11547,6 @@ window.WORKS_DATA = [
     "blog": "https://blog.naver.com/uh2816/224470006598?fromRss=true&trackingCode=rss",
     "tags": [
       "그랜드 스타렉스",
-      "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224470006447",
-    "date": "2026-11-09",
-    "category": "순정옵션",
-    "car": "스파크 / 카존3D 어라운드뷰 / 신",
-    "title": "스파크 / 카존3D 어라운드뷰 / 신모델 H2 / 외부모니터 연동 장착 / 좁은길 주행도 좁은공간 주차도 걱정없는 /4채널 블랙박스 기능 [일산 파주 [일산 파주",
-    "summary": "2021.11.9. 5년 전 오늘 운정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 넥스트스파크 작업내용 : 카존3D어라운드뷰 H2 작업시간 : 5시간 좀더 안전하고 편하게 운행하실수 있도록 어라운드뷰 장착을 위해 예약해주시고 입고된 넥스트 스파크…",
-    "description": "2021.11.9. 5년 전 오늘 운정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 넥스트스파크 작업내용 : 카존3D어라운드뷰 H2 작업시간 : 5시간 좀더 안전하고 편하게 운행하실수 있도록 어라운드뷰 장착을 위해 예약해주시고 입고된 넥스트 스파크 차량입니다 사실 이번 차량은 기존에 타사 제품이 장착되어 있었으나 A/s 관련 문제가 있어 카존 3D 어... 12V STORY | 자동차 전장 전문",
-    "points": [],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMTExMDlfMTIx/MDAxNjM2NDIxMDE1MzMz.IOmfDOvgR3x8ea9_GgGguqns9KpGymdF2Yfk9kLZJqMg.0zf6BVCt_mW8gb71-wKJLyrFCwJr9Bg_N1aAPNC2r7wg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "스파크 / 카존3D 어라운드뷰 / 신 · 스파크 / 카존3D 어라운드뷰 / 신모델 H2 / 외부모니터 연동 장착 / 좁은길 주행도 좁은공간 주차도 걱정없는 /4채널 블랙박스 기능 [일산 파주 [일산 파주 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224470006447?fromRss=true&trackingCode=rss",
-    "tags": [
-      "순정옵션",
-      "스파크 / 카존3D 어라운드뷰 / 신"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224470006239",
-    "date": "2026-11-09",
-    "category": "블랙박스",
-    "car": "디스커버리5 / 아이나비 Z9500 4채널",
-    "title": "디스커버리5 / 아이나비 Z9500 4채널 블랙박스 + 주차녹화를 위한 보조배터리 / 셀스타ES90 / 배터리 방전걱정 하지 않으셔도 됩니다 [일산 파주 운정 김",
-    "summary": "2024.11.9. 2년 전 오늘 포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 디스커버리5 작업내용 : 4채널 블랙박스 + 보조배터리 작업시간 : 2시간 최근 주차중 테러를 당하셨으나 잡지 못하셨다며 4채널 블랙박스 장착을 요청해주신 디스커버리5 차…",
-    "description": "2024.11.9. 2년 전 오늘 포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 디스커버리5 작업내용 : 4채널 블랙박스 + 보조배터리 작업시간 : 2시간 최근 주차중 테러를 당하셨으나 잡지 못하셨다며 4채널 블랙박스 장착을 요청해주신 디스커버리5 차량이 입고되었습니다 기존 장착된 알수없는 2채널 블랙박스 이구요 모조리 탈거할거에요 ㅎㅎ 오늘 차량... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDExMDhfMjQ2/MDAxNzMxMDM5NDkxOTM3.IjuhXCfKcKDVi6YmDyqUGK9r7oHv0_1PzAYTEqraNFog.naTwhrDAl1udGsMp92LADvdOxr5v3MpaitCx6kUy-jAg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "디스커버리5 / 아이나비 Z9500 4채널 · 디스커버리5 / 아이나비 Z9500 4채널 블랙박스 + 주차녹화를 위한 보조배터리 / 셀스타ES90 / 배터리 방전걱정 하지 않으셔도 됩니다 [일산 파주 운정 김 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224470006239?fromRss=true&trackingCode=rss",
-    "tags": [
-      "디스커버리5 / 아이나비 Z9500 4채널",
-      "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224470005898",
-    "date": "2026-11-09",
-    "category": "블랙박스",
-    "car": "랜드로버 디팬더90 / 순정",
-    "title": "랜드로버 디팬더90 / 순정블랙박스 탈거후 / 파인뷰 LX7 Power / 룸미러형 2채널 블랙박스 / 간편한 조작 시원한 화면으로 업그레이드 하세요 [일산 파주",
-    "summary": "2024.11.9. 2년 전 오늘 운정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 디팬더90 작업내용 : 블랙박스 교체 작업시간 : 1시간30분 순정블랙박스가 장착된 디팬더 차량이 블랙박스 교체를 위해 입고되었습니다 물론 순정이 장착되어 있기는…",
-    "description": "2024.11.9. 2년 전 오늘 운정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 디팬더90 작업내용 : 블랙박스 교체 작업시간 : 1시간30분 순정블랙박스가 장착된 디팬더 차량이 블랙박스 교체를 위해 입고되었습니다 물론 순정이 장착되어 있기는 하나 .. 기능적인 부분이나 디자인적인 부분이 만족스럽지 못해 많은 분들이 교체를 진행하십니다 ! 차량에 장... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDExMDlfNTMg/MDAxNzMxMTE0OTI2MjIy.sA4NNXyZQkl8aAR3Iu33JMkOVqZwL41JCHVcZIjAJwEg.MDnYcznsydnoK7a5HYeUWSTJsr7g_4gNogQTllrC_b4g.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "랜드로버 디팬더90 / 순정 · 랜드로버 디팬더90 / 순정블랙박스 탈거후 / 파인뷰 LX7 Power / 룸미러형 2채널 블랙박스 / 간편한 조작 시원한 화면으로 업그레이드 하세요 [일산 파주 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224470005898?fromRss=true&trackingCode=rss",
-    "tags": [
-      "랜드로버 디팬더90 / 순정",
-      "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224468717509",
-    "date": "2026-11-08",
-    "category": "기타작업",
-    "car": "싼타페DM - 6500K 순백색",
-    "title": "[일산 파주 운정 김포 고양] 싼타페DM - 6500K 순백색 LED전조등 / 6500K 순백색 LED안개등 / LED컵홀더플레이트 시공",
-    "summary": "2018.11.8. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 싼타페DM 작업내용 : LED 전조등 , LED안개등 작업시간 : 1시간 싼타페 DM 차량이 전조등 과 안개등 교체를 위해 방문해 주셨습니다 기존 순정 할로겐 전구가 장착되어…",
-    "description": "2018.11.8. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 싼타페DM 작업내용 : LED 전조등 , LED안개등 작업시간 : 1시간 싼타페 DM 차량이 전조등 과 안개등 교체를 위해 방문해 주셨습니다 기존 순정 할로겐 전구가 장착되어 있는 차량이구요 색상과 밝기에 만족을 못하셔서 6500K 순백색의 밝은 LED전구로 교체하기... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODExMDhfMTc5/MDAxNTQxNjQwOTkxMDg4.55PGDxEWTd0D4xWKsdJ6wjAw7vP3CYMHG0IM83mfzZwg.FsCOUcSrzz1MsFuDSgPV9QrTmGeWVVtYHdCiwTa2DPwg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "싼타페DM - 6500K 순백색 · [일산 파주 운정 김포 고양] 싼타페DM - 6500K 순백색 LED전조등 / 6500K 순백색 LED안개등 / LED컵홀더플레이트 시공 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224468717509?fromRss=true&trackingCode=rss",
-    "tags": [
-      "싼타페DM - 6500K 순백색",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224468717424",
-    "date": "2026-11-08",
-    "category": "기타작업",
-    "car": "올뉴 스포티지 QL / 누런 순정 할로겐",
-    "title": "[일산 파주 운정 김포 고양]올뉴 스포티지 QL / 누런 순정 할로겐 전조등 / 6500k 완벽한 화이트 LED 전조등으로 교체",
-    "summary": "2019.11.8. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 올뉴스포티지 QL 작업내용 : 화이트 LED 전조등 작업시간 : 30분 4구 LED안개등이 장착된 스포티지 QL 차량이 입고되었구요 안개등은 LED 인데 ...",
-    "description": "2019.11.8. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 올뉴스포티지 QL 작업내용 : 화이트 LED 전조등 작업시간 : 30분 4구 LED안개등이 장착된 스포티지 QL 차량이 입고되었구요 안개등은 LED 인데 ... 전조등은 할로겐 이다 보니 색상의 차이가 너무 보기 싫으시다고 LED 전조등으로 교체하시기 위해 입고해주셨습... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTExMDhfMjIw/MDAxNTczMTc2MzQ2OTM4.Hx-_BfSU7qw_Dr9z01S0eqHmW3ooLE0oeRibUapYCLkg.xiA3O849dFjVGvguhU7Pqx_RHxPIgTZK5eeVQlYMrngg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "올뉴 스포티지 QL / 누런 순정 할로겐 · [일산 파주 운정 김포 고양]올뉴 스포티지 QL / 누런 순정 할로겐 전조등 / 6500k 완벽한 화이트 LED 전조등으로 교체 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224468717424?fromRss=true&trackingCode=rss",
-    "tags": [
-      "올뉴 스포티지 QL / 누런 순정 할로겐",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224468717357",
-    "date": "2026-11-08",
-    "category": "순정옵션",
-    "car": "포터EV / 카존 3D 어라운드뷰 /",
-    "title": "포터EV / 카존 3D 어라운드뷰 / H2 고화질HDMI 모니터 패키지 / 11.6인치 /탑차도 좁은 골목길 걱정없이 어라운드뷰 사용해보세요 ^^[일산 파주",
-    "summary": "2021.11.8. 5년 전 오늘 운정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 포터EV 작업내용 : 카존3D어라운드뷰 작업시간 : 6시간 어라운드뷰 작업을 위해 입고된 포터EV 차량입니다 그런데 탑의 형태가 좀 특이하죠 ??",
-    "description": "2021.11.8. 5년 전 오늘 운정 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 포터EV 작업내용 : 카존3D어라운드뷰 작업시간 : 6시간 어라운드뷰 작업을 위해 입고된 포터EV 차량입니다 그런데 탑의 형태가 좀 특이하죠 ?? 전동 탑입니다 ㅎㅎ 손으로 올리고 내리지 않고 리모콘으로 조작이 가능한 타입이네요 입고시 차량의 전방과 후방의 모습입니다... 12V STORY | 자동차 전장 전문",
-    "points": [],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMTExMDhfMTMw/MDAxNjM2MzM2MTM0NzIz.aab0NO9af8kuyJCma3ZOb7zmZiAMjNX7oO51ryEAuIwg.ZZmQXiG5v0E5YDJ8DbV2wTxgssrk_pyb5-4pxJMvMiMg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "포터EV / 카존 3D 어라운드뷰 / · 포터EV / 카존 3D 어라운드뷰 / H2 고화질HDMI 모니터 패키지 / 11.6인치 /탑차도 좁은 골목길 걱정없이 어라운드뷰 사용해보세요 ^^[일산 파주 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224468717357?fromRss=true&trackingCode=rss",
-    "tags": [
-      "순정옵션",
-      "포터EV / 카존 3D 어라운드뷰 /"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224468717275",
-    "date": "2026-11-08",
-    "category": "블랙박스",
-    "car": "싼타페 DM",
-    "title": "싼타페 DM / 블랙박스교체 / 가성비 좋은 아이나비 Z8000 2채널 블랙박스 교체 / 화질좋고 가성비 좋은 아이나비 블랙박스 추천드려요!! [일산 파주 운정",
-    "summary": "2022.11.8. 4년 전 오늘 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 싼타페DM 작업내용 : 블랙박스 교체 작업시간 : 1시간 이내 싼타페 DM 차량이 블랙박스 교체를 위해 12볼트스토리에 입고되었습니다 기존에 장착되어 있던 블랙박스가 동…",
-    "description": "2022.11.8. 4년 전 오늘 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 싼타페DM 작업내용 : 블랙박스 교체 작업시간 : 1시간 이내 싼타페 DM 차량이 블랙박스 교체를 위해 12볼트스토리에 입고되었습니다 기존에 장착되어 있던 블랙박스가 동작도 안되고 덜렁덜렁 달려있어서 교체하러 오셨어요 ~~ 오늘 차량에 새롭게 장착될 제품은 아이나비 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMjExMDhfMTk5/MDAxNjY3ODcwNjc4NzEy.SZI-JlrGQAtI_gIn-xf_-_aFZ6SbzPjCMnU8zD4p7_Ag.f9SHY4lAvBDN-Bcf1JR_llEO-ey2vthNsYM7D0pa7nsg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "싼타페 DM · 싼타페 DM / 블랙박스교체 / 가성비 좋은 아이나비 Z8000 2채널 블랙박스 교체 / 화질좋고 가성비 좋은 아이나비 블랙박스 추천드려요!! [일산 파주 운정 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224468717275?fromRss=true&trackingCode=rss",
-    "tags": [
-      "싼타페 DM",
-      "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224468717182",
-    "date": "2026-11-08",
-    "category": "사이드미러",
-    "car": "제네시스 BH",
-    "title": "제네시스BH / 사이드미러 소리만 나고 접히지 않는 증상 / 부분수리로 저렴하게 원상복구 가능합니다 / 전체교체 하시면 많이 비싸요 ㅠ[일산 파주 운정 김포 고양",
-    "summary": "2024.11.8. 2년 전 오늘 ] 안녕하세요 12볼트스토리 입니다 작업차량 : 제네시스BH 작업내용 : 사이드미러 부분수리 작업시간 : 30분 사이드미러 폴딩불량 증상으로 입고된 제네시스BH 차량입니다 정말 많은 입고되는 차량이에요 ㅠ 입고시 증상은 이러합…",
-    "description": "2024.11.8. 2년 전 오늘 ] 안녕하세요 12볼트스토리 입니다 작업차량 : 제네시스BH 작업내용 : 사이드미러 부분수리 작업시간 : 30분 사이드미러 폴딩불량 증상으로 입고된 제네시스BH 차량입니다 정말 많은 입고되는 차량이에요 ㅠ 입고시 증상은 이러합니다 소리만 나고 반응하지 않는 사이드미러 .. 증상을 확인하고 수리를 위해 사이드미러를... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDExMDhfMjY4/MDAxNzMxMDM5MTU0ODI2.l65Dpw7BI7Bex9lT5mNLc2SBzueKu0qlpdEJk5ww6z8g.DoCIOnHc95GmT-Ren56QUvZm3hQqjxA2N73NtBNj3gsg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "제네시스 BH · 제네시스BH / 사이드미러 소리만 나고 접히지 않는 증상 / 부분수리로 저렴하게 원상복구 가능합니다 / 전체교체 하시면 많이 비싸요 ㅠ[일산 파주 운정 김포 고양 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224468717182?fromRss=true&trackingCode=rss",
-    "tags": [
-      "제네시스 BH",
-      "사이드미러"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224468068221",
-    "date": "2026-11-07",
-    "category": "사이드미러",
-    "car": "스타리아",
-    "title": "일산 파주 김포 ㅣ 스타리아 SBR 작업 / 안전벨트 경고등 경고음 제거 [일산 파주 운정 김포 고양]",
-    "summary": "오늘 작업 차량은 현대 스타리아 입니다. 작업 내용은 SBR 안전벨트 경고등 및 경고음 제거 작업입니다. SBR은 쉽게 말해 Seat Belt Reminder , 즉 안전벨트 착용 알림 기능입니다.",
-    "description": "오늘 작업 차량은 현대 스타리아 입니다. 작업 내용은 SBR 안전벨트 경고등 및 경고음 제거 작업입니다. SBR은 쉽게 말해 Seat Belt Reminder , 즉 안전벨트 착용 알림 기능입니다. 스타리아 차량은 후석 탑승 감지나 안전벨트 상태에 따라 계기판, 인포테인먼트 화면, 실내 표시등 쪽으로 안전벨트 경고등과 경고음이 작동할 수 있습니다. 차량 용도나 운행 환경에 따라 후석 안전벨트 알림이 계속 표시되거나, 경고음이 반복적으로 발생해 불편함을 느끼는 경우가 있습니다. 이번 차량도 해당 증상으로 입고되어 스타리아 SBR 경고등 & 경고음 제거 작업 을 진행했습니다 작업차량 : 스타리아 작업내용 : 안전벨트 경고음 및 경고등 제거 작업시간 : 40분~1시간 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjU5/MDAxNzk0MDEyNDg0ODc4.8sVfTtxKqKXFhzR76DRdGeWKuL5gCmAZ1gC9DkE6K_Ig.BQHOQLT9uMeNead7gflMaFov4qn8jPJ8mjPm4Bfqmn8g.JPEG/KakaoTalk_20260706_131401817_02.jpg?type=w800",
-      "https://postfiles.pstatic.net/MjAyNjA3MDZfMTg4/MDAxNzgzMzE1MDc0OTA2.GcY-CG35E2yDnEQXQDFIi5seuWllZ7mfO2p_JFdZmUcg.h8ruQLOo6iKZyQ3jieXITKnE36CJZaoRC2trMZS6B-Ig.JPEG/KakaoTalk_20260706_131401817_01.jpg?type=w966",
-      "https://postfiles.pstatic.net/MjAyNjA3MDZfMTA1/MDAxNzgzMzE1MDc3OTQ4.8_nLkMYkpgOYGxeCpb73cdxpdWeCE8dgVJwhTTt-lvMg.Hhmyf2UnZiVpTyV5q_vb-diEzYZFjvovzx_FYkkth_kg.JPEG/KakaoTalk_20260706_131401817.jpg?type=w966",
-      "https://postfiles.pstatic.net/MjAyNjA3MDZfMjA4/MDAxNzgzMzE1MjI0OTU4.pUDND32Oexn1UAYOHwdbWF_3RfmMbgvRNNAzEGGP8Uog.1tXgpxy4ZaSiYtQbBZzg-MFHS-o2vOgxqJSvdtByscAg.JPEG/KakaoTalk_20260706_131401817_10.jpg?type=w966",
-      "https://postfiles.pstatic.net/MjAyNjA3MDZfMjk5/MDAxNzgzMzE1MjM0OTA0.dyh-X9p0KSuSzeTt7HpWyqJkvXz66TCtAezMmQ6R9sEg.P8r10M1ywW_X1mbCkWDuwHSpTQUUErMALoJRRp4A_7og.JPEG/KakaoTalk_20260706_131401817_05.jpg?type=w966",
-      "https://postfiles.pstatic.net/MjAyNjA3MDZfMjcx/MDAxNzgzMzE1MjY2NTQw._pthTdWvIw_E59TBSgUQwqVRug50OZ5gVS8kPQ-cHTMg.ljofre8gYB-1535kHcNzLjTCXpuRgBy71gNV-jBgodUg.JPEG/KakaoTalk_20260706_131401817_08.jpg?type=w966"
-    ],
-    "captions": [
-      "스타리아 · 일산 파주 김포 ㅣ 스타리아 SBR 작업 / 안전벨트 경고등 경고음 제거 [일산 파주 운정 김포 고양] 작업사진 1",
-      "스타리아 · 일산 파주 김포 ㅣ 스타리아 SBR 작업 / 안전벨트 경고등 경고음 제거 [일산 파주 운정 김포 고양] 작업사진 2",
-      "스타리아 · 일산 파주 김포 ㅣ 스타리아 SBR 작업 / 안전벨트 경고등 경고음 제거 [일산 파주 운정 김포 고양] 작업사진 3",
-      "스타리아 · 일산 파주 김포 ㅣ 스타리아 SBR 작업 / 안전벨트 경고등 경고음 제거 [일산 파주 운정 김포 고양] 작업사진 4",
-      "스타리아 · 일산 파주 김포 ㅣ 스타리아 SBR 작업 / 안전벨트 경고등 경고음 제거 [일산 파주 운정 김포 고양] 작업사진 5",
-      "스타리아 · 일산 파주 김포 ㅣ 스타리아 SBR 작업 / 안전벨트 경고등 경고음 제거 [일산 파주 운정 김포 고양] 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224468068221?fromRss=true&trackingCode=rss",
-    "tags": [
-      "스타리아",
-      "사이드미러",
-      "스타리아SBR,스타리아안전벨트경고음,스타리아안전벨트경고등,스타리아경고음제거,스타리아시트벨트경고음,스타리아후석안전벨트,스타리아뒷좌석안전벨트,스타리아안전벨트알림,SBR경고음제거,SBR경고등제거,안전벨트경고음제거,안전벨트경고등제거,후석안전벨트경고음,뒷좌석안전벨트경고등,현대스타리아,스타리아코딩,스타리아전장작업,일산스타리아,일산전장샵,일산자동차전장,고양시전장샵,파주전장샵,김포전장샵,12볼트스토리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224467986558",
-    "date": "2026-11-07",
-    "category": "블랙박스",
-    "car": "일산 파주 운정 고양 김포 / 신차검",
-    "title": "일산 파주 운정 고양 김포 / 신차검수 / 신차패키지 - 아반테AD 벨류플러스 / 2채널 블랙박스 / 브렌톤 엠블럼 교체",
-    "summary": "2017.11.7. 9년 전 오늘 안녕하세요 12볼트스토리 입니다 이번 포스팅은 #아반테 #AD #신차패키지 작업입니다 우선 가장 중요한 #신차검수 작업중입니다 다행히도 아무런 하자가 없기에 차량인수를 했습니다 ^ ^ 이제 썬팅을 진행해볼까요??",
-    "description": "2017.11.7. 9년 전 오늘 안녕하세요 12볼트스토리 입니다 이번 포스팅은 #아반테 #AD #신차패키지 작업입니다 우선 가장 중요한 #신차검수 작업중입니다 다행히도 아무런 하자가 없기에 차량인수를 했습니다 ^ ^ 이제 썬팅을 진행해볼까요?? 쨘~~~ 전면썬팅 35% 측후면썬팅 5% 의 농도로 작업이 진행되었습니다 다음으로 블랙박스를 장착할거에요... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxNzExMDdfMTAw/MDAxNTEwMDE4MjU1NzU3.-caCEPcJe-sRX2wMBGDcO8bIzFhVv7buvDe9D6Gjrvkg.F0ILz43fE48UGD1xBBQ05391dki190qJOLR6Bx9Kr2gg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "일산 파주 운정 고양 김포 / 신차검 · 일산 파주 운정 고양 김포 / 신차검수 / 신차패키지 - 아반테AD 벨류플러스 / 2채널 블랙박스 / 브렌톤 엠블럼 교체 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224467986558?fromRss=true&trackingCode=rss",
-    "tags": [
-      "일산 파주 운정 고양 김포 / 신차검",
       "블랙박스"
     ],
     "source": "naver"
