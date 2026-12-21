@@ -1,6 +1,181 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-21 17:58", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-22 04:00", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224525854611",
+    "date": "2026-12-22",
+    "category": "순정옵션",
+    "car": "카니발",
+    "title": "카니발4세대 KA4 / 폰터스 HUD / H1000 헤드업디스플레이 +CAN 모듈 / 순정네비게이션 연동[일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 4세대 카니발 작업내용 : 순정네비연동 헤드업디스플레이 작업시간 : 1시간 이내 차량 출고되자마자 폰터스 헤드업 디스플레이 HUD H-1000 제품 장착을 위해 입고된 카니발 KA4 차량입니다 기존 카니발과 비교하면 차량의 모양이 상당히 웅장해진 모습입니다 ~ 오늘 장착...",
+    "description": "작업차량 : 4세대 카니발 작업내용 : 순정네비연동 헤드업디스플레이 작업시간 : 1시간 이내 차량 출고되자마자 폰터스 헤드업 디스플레이 HUD H-1000 제품 장착을 위해 입고된 카니발 KA4 차량입니다 기존 카니발과 비교하면 차량의 모양이 상당히 웅장해진 모습입니다 ~ 오늘 장착... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMjJfMTI0/MDAxNjA4NjI5NDU4ODI5.dhICrrrswqxBIGlUJFVzPV48_X0NKzGTSsRXCQ3Ww9kg.mKh-4pvpZbyMLo8SwB_qj6vH1A8eLEgroYJrXU9whtgg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMjJfMTI0/MDAxNjA4NjI5NDU4ODI5.dhICrrrswqxBIGlUJFVzPV48_X0NKzGTSsRXCQ3Ww9kg.mKh-4pvpZbyMLo8SwB_qj6vH1A8eLEgroYJrXU9whtgg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 4세대 카니발 작업내용 : 순정네비연동 헤드업디스플레이 작업시간 : 1시간 이내 차량 출고되자마자 폰터스 헤드업 디스플레이 HUD H-1000 제품 장착을 위해 입고된 카니발 KA4 차량입니다 기존 카니발과 비교하면 차량의 모양이 상당히 웅장해진 모습입니다 ~ 오늘 장착..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525854611?fromRss=true&trackingCode=rss",
+    "tags": [
+      "카니발",
+      "순정옵션"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525854500",
+    "date": "2026-12-22",
+    "category": "후방카메라",
+    "car": "볼보XC70",
+    "title": "볼보XC70 / 후방카메라 백화현상으로 뿌옇게 보여서 CCD후방카메라 교체작업 / 깨끗한 후방카메라 보고 안전하게 후진하세요 ![일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 볼보XC70 작업내용 : 후방카메라 교체 작업시간 : 1시간 후방카메라 백화로 뿌옇게 보여서 교체를 위해 입고된 볼보 XC70 차량입니다 차주님께서 중고로 차량을 인수후 후방카메라에 문제가 있어 빠르게 작업요청 해줏셨어요 12볼트스토리는 볼보 차량의 후방카메라 작업 경...",
+    "description": "작업차량 : 볼보XC70 작업내용 : 후방카메라 교체 작업시간 : 1시간 후방카메라 백화로 뿌옇게 보여서 교체를 위해 입고된 볼보 XC70 차량입니다 차주님께서 중고로 차량을 인수후 후방카메라에 문제가 있어 빠르게 작업요청 해줏셨어요 12볼트스토리는 볼보 차량의 후방카메라 작업 경... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMjJfMjkg/MDAxNjQwMTU5MTI0NTgw.8SAydORKz9JVUBRc-RNSpRsfzyVapBEUwq-4Bn7gjlEg.1NIZMtt53tKBtjYIso0cVVRIycOdxmddiQTYA4o9fCcg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMjJfMjkg/MDAxNjQwMTU5MTI0NTgw.8SAydORKz9JVUBRc-RNSpRsfzyVapBEUwq-4Bn7gjlEg.1NIZMtt53tKBtjYIso0cVVRIycOdxmddiQTYA4o9fCcg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 볼보XC70 작업내용 : 후방카메라 교체 작업시간 : 1시간 후방카메라 백화로 뿌옇게 보여서 교체를 위해 입고된 볼보 XC70 차량입니다 차주님께서 중고로 차량을 인수후 후방카메라에 문제가 있어 빠르게 작업요청 해줏셨어요 12볼트스토리는 볼보 차량의 후방카메라 작업 경..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525854500?fromRss=true&trackingCode=rss",
+    "tags": [
+      "볼보XC70",
+      "후방카메라"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525854427",
+    "date": "2026-12-22",
+    "category": "블랙박스",
+    "car": "k3",
+    "title": "k3 블랙박스 고장으로 인한 교체 / 아이나비 QXD1 / 커넥티드 프로 플러스 / 셀스타 SF70 / 최상급 풀셋트 / 저렴하게 설치 해드렸어요 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : K3 작업내용 : 블랙박스 교체 / 보조배터리 장착 작업시간 : 1시간 ~ 1시간 30분 기존 차량에 장착하셨던 블랙박스가 오래되기도 하고 터치와 시간이 자꾸 틀어져서 교체하기 위해 방문해 주신 K3 차량입니다 기존 차량에 장착되어 있던 제품을 깨끗하게 탈거하고 새롭게 장착...",
+    "description": "작업차량 : K3 작업내용 : 블랙박스 교체 / 보조배터리 장착 작업시간 : 1시간 ~ 1시간 30분 기존 차량에 장착하셨던 블랙박스가 오래되기도 하고 터치와 시간이 자꾸 틀어져서 교체하기 위해 방문해 주신 K3 차량입니다 기존 차량에 장착되어 있던 제품을 깨끗하게 탈거하고 새롭게 장착... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMjJfNCAg/MDAxNzAzMjE5NjA0Nzk0.bvkBgiTolGqrXYzjKdOWVsk4SVErUTXHrhIl5_JJRxwg.zl7pvj7zB9xqbWfznenSX-oiOiTEQAULuDCc4JC5zOEg.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMjJfNCAg/MDAxNzAzMjE5NjA0Nzk0.bvkBgiTolGqrXYzjKdOWVsk4SVErUTXHrhIl5_JJRxwg.zl7pvj7zB9xqbWfznenSX-oiOiTEQAULuDCc4JC5zOEg.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : K3 작업내용 : 블랙박스 교체 / 보조배터리 장착 작업시간 : 1시간 ~ 1시간 30분 기존 차량에 장착하셨던 블랙박스가 오래되기도 하고 터치와 시간이 자꾸 틀어져서 교체하기 위해 방문해 주신 K3 차량입니다 기존 차량에 장착되어 있던 제품을 깨끗하게 탈거하고 새롭게 장착..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525854427?fromRss=true&trackingCode=rss",
+    "tags": [
+      "k3",
+      "블랙박스"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525854353",
+    "date": "2026-12-22",
+    "category": "사이드미러",
+    "car": "제네시스 BH",
+    "title": "제네시스BH 사이드미러 폴딩불량 / 일산사이드미러 부분수리전문 / 사이드미러 폴딩모터 부분수리 / 사이드미러 출장수리 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 제네시스BH 작업내용 : 사이드미러 모터수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 사이드미러 폴딩불량으로 제네시스BH 차량이 입고되었습니다 사이드미러 고장도 정말 많고 교체 비용도 엄청나게 비싼 차량이죠 ㅠㅠ 입고시 증상은 이러합니다 사... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 제네시스BH 작업내용 : 사이드미러 모터수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 사이드미러 폴딩불량으로 제네시스BH 차량이 입고되었습니다 사이드미러 고장도 정말 많고 교체 비용도 엄청나게 비싼 차량이죠 ㅠㅠ 입고시 증상은 이러합니다 사... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjJfMjU1/MDAxNzY2Mzg2MTA5NjEw.usGZhOGPWQjqzFKcZ1Jn0gq0S39ibCMUOOpbPCIE6E4g.GDG8eD-_9JrWf0_IuFUKcckVsRAVM0NuXMSg08aBDeMg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjJfMjU1/MDAxNzY2Mzg2MTA5NjEw.usGZhOGPWQjqzFKcZ1Jn0gq0S39ibCMUOOpbPCIE6E4g.GDG8eD-_9JrWf0_IuFUKcckVsRAVM0NuXMSg08aBDeMg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 제네시스BH 작업내용 : 사이드미러 모터수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 사이드미러 폴딩불량으로 제네시스BH 차량이 입고되었습니다 사이드미러 고장도 정말 많고 교체 비용도 엄청나게 비싼 차량이죠 ㅠㅠ 입고시 증상은 이러합니다 사..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525854353?fromRss=true&trackingCode=rss",
+    "tags": [
+      "제네시스 BH",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525854250",
+    "date": "2026-12-22",
+    "category": "블랙박스",
+    "car": "싼타페TM",
+    "title": "싼타페TM / 블랙박스 교체 / 파인뷰 신제품 LXQ700 Power 2채널 블랙박스 장착 / 일산 블랙박스 교체 전문 12볼트스토리 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 싼타페TM 작업내용 : 블랙박스 교체 작업시간 : 40분~1시간 12볼트스토리 채널홈을 폰으로 접속해보세요. 싼타페TM 차량이 블랙박스 교체를 위해 방문해 주셨습니다 기존 차량에는 본체는 없고 배선만 있는 상태였구요 오늘 차량에 장착될 제품은 파인뷰에서 새로나온 LX... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 싼타페TM 작업내용 : 블랙박스 교체 작업시간 : 40분~1시간 12볼트스토리 채널홈을 폰으로 접속해보세요. 싼타페TM 차량이 블랙박스 교체를 위해 방문해 주셨습니다 기존 차량에는 본체는 없고 배선만 있는 상태였구요 오늘 차량에 장착될 제품은 파인뷰에서 새로나온 LX... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjJfMjYw/MDAxNzY2Mzg5MDI3NDkx.j4D-iGAYAG7KBNUxCdWaacO3lnrR30QQNaRhlZUxkIAg.K5qaKVxxOCW4oUtbT97nsf9Gez_n8dmxp54mVs2oATAg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjJfMjYw/MDAxNzY2Mzg5MDI3NDkx.j4D-iGAYAG7KBNUxCdWaacO3lnrR30QQNaRhlZUxkIAg.K5qaKVxxOCW4oUtbT97nsf9Gez_n8dmxp54mVs2oATAg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 싼타페TM 작업내용 : 블랙박스 교체 작업시간 : 40분~1시간 12볼트스토리 채널홈을 폰으로 접속해보세요. 싼타페TM 차량이 블랙박스 교체를 위해 방문해 주셨습니다 기존 차량에는 본체는 없고 배선만 있는 상태였구요 오늘 차량에 장착될 제품은 파인뷰에서 새로나온 LX..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525854250?fromRss=true&trackingCode=rss",
+    "tags": [
+      "싼타페TM",
+      "블랙박스"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224525003875",
     "date": "2026-12-21",
@@ -12618,139 +12793,6 @@ window.WORKS_DATA = [
     "tags": [
       "제네시스 G80",
       "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224476588415",
-    "date": "2026-11-14",
-    "category": "기타작업",
-    "car": "그랜저HG",
-    "title": "[일산 파주 운정 김포 고양]그랜저 HG / 허전한 실내 / RGB무드등 으로 은은한 실내 만들기 ~~ RGB 풋등 / 사운드모듈 포함",
-    "summary": "2019.11.14. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 그랜저 HG 작업내용 : RGB풋등 작업시간 : 40분 그랜저 HG 차량이 입고되었습니다 차주분은 30대 초반의 남성분이시구요 차량이 허전해서 분위기를 바꾸고자 방문해주셨습니다 작…",
-    "description": "2019.11.14. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 그랜저 HG 작업내용 : RGB풋등 작업시간 : 40분 그랜저 HG 차량이 입고되었습니다 차주분은 30대 초반의 남성분이시구요 차량이 허전해서 분위기를 바꾸고자 방문해주셨습니다 작업전 차량의 실내는 순정 그모습 그대로 이구요 음.... 허전하죠?? 이제 분위기를 바꿔볼게... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTExMTRfMjc5/MDAxNTczNzIwMTE1ODc4.7wWGMmVy0Wa-CT6hYNn7GIG6dzR0KaJFz7wr38t7XXUg.Fq36-kVz_U5D6PSOM-pa5CNWQQuor39HMCpIbMQolrAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "그랜저HG · [일산 파주 운정 김포 고양]그랜저 HG / 허전한 실내 / RGB무드등 으로 은은한 실내 만들기 ~~ RGB 풋등 / 사운드모듈 포함 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224476588415?fromRss=true&trackingCode=rss",
-    "tags": [
-      "그랜저HG",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224476588334",
-    "date": "2026-11-14",
-    "category": "사이드미러",
-    "car": "팰리세이드",
-    "title": "더뉴팰리세이드 / 사이드미러 파손 부분수리 / 전체 교체와는 전혀 다른 가격으로 완벽하게 수리 가능합니다 / 교체 말고 현명하게 수리하세요 ! [일산 파주 운정",
-    "summary": "2022.11.14. 4년 전 오늘 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 팰리세이드 작업내용 : 사이드미러 부분수리 작업시간 : 40분 ~ 1시간 주차중 사이드미러 파손으로 입고된 팰리세이드 차량입니다 고객님께서는 블루핸즈에 방문 하셨다가…",
-    "description": "2022.11.14. 4년 전 오늘 김포 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 팰리세이드 작업내용 : 사이드미러 부분수리 작업시간 : 40분 ~ 1시간 주차중 사이드미러 파손으로 입고된 팰리세이드 차량입니다 고객님께서는 블루핸즈에 방문 하셨다가 깜짝놀라셨다고 합니다 .. 이유는 ... 전체교체 견적을 받으셨기 때문이구요 그후 알아보시다가 12볼트스... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMjExMTRfMTY5/MDAxNjY4MzkzNjczOTg5.37oGIM33FKfa20fri-q5Uwu-F0Q3roIlWptROV4nKVgg.mVCtHt1B5EdTHZyGVEoK3FAA9Pu1-71h2SFa3z0O4Osg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "팰리세이드 · 더뉴팰리세이드 / 사이드미러 파손 부분수리 / 전체 교체와는 전혀 다른 가격으로 완벽하게 수리 가능합니다 / 교체 말고 현명하게 수리하세요 ! [일산 파주 운정 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224476588334?fromRss=true&trackingCode=rss",
-    "tags": [
-      "팰리세이드",
-      "사이드미러"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224476588213",
-    "date": "2026-11-14",
-    "category": "블랙박스",
-    "car": "현대 아슬란",
-    "title": "현대 아슬란 / 블랙박스 교체 / 파인뷰LXQ600 Power / 2채널 고화질 가성비좋은 블랙박스 A/s 3년 까지 연장 ! [일산 파주 운정 김포 고양]",
-    "summary": "2024.11.14. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 아슬란 작업내용 : 블랙박스 교체 작업시간 : 40분 ~ 1시간 블랙박스 교체를 위해 입고된 아슬란 차량입니다 제네시스와 정말 흡사한데 ..",
-    "description": "2024.11.14. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 아슬란 작업내용 : 블랙박스 교체 작업시간 : 40분 ~ 1시간 블랙박스 교체를 위해 입고된 아슬란 차량입니다 제네시스와 정말 흡사한데 .. 많이 볼수 없는 차종이죠 ㅜㅜ 차량에 장착되어 있던 제품은 만도 에서 나온모델이구요 .. 음... 장난감 같은 퀄리티.... 에요 배선까지 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDExMTRfMiAg/MDAxNzMxNTY1ODExODAz.7P2UMuSWKnUfUOof9oYg5rVi6DCu4319_KLrKpo20isg.-m39hY3kkuA5FX4kLmBmZHGWsz4KyBfa5gXRQnAhf_Mg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "현대 아슬란 · 현대 아슬란 / 블랙박스 교체 / 파인뷰LXQ600 Power / 2채널 고화질 가성비좋은 블랙박스 A/s 3년 까지 연장 ! [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224476588213?fromRss=true&trackingCode=rss",
-    "tags": [
-      "현대 아슬란",
-      "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224476588111",
-    "date": "2026-11-14",
-    "category": "순정옵션",
-    "car": "포터2 EV / 순정 크루즈컨트롤 /",
-    "title": "포터2 EV / 순정 크루즈컨트롤 / EV차량도 작업가능합니다 ! / 정속주행장치 / 장거리 운행이 많으시면 필수에요 ! [일산 파주 운정 김포 고양]",
-    "summary": "2025.11.14. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 포터2 EV 작업내용 : 크루즈컨트롤 작업시간 : 40분 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "description": "2025.11.14. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 포터2 EV 작업내용 : 크루즈컨트롤 작업시간 : 40분 12볼트스토리 채널홈을 폰으로 접속해보세요. 크루즈 컨트롤 장착을 위해 입고된 포터2 EV 차량입니다 차량 출고하신지 얼마 되지 않았으나 크루즈컨트롤 없어 불편을 느끼셨네요 ㅠ 입고된 차량에는 이렇게 기본적인 트... 12V STORY | 자동차 전장 전문",
-    "points": [],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNTExMTJfNzQg/MDAxNzYyOTEyODMzOTY5.xTLd4hbFj_55H4wy-ZUBo5ioLXFZI7-lZBngocY3t_Qg.g7GRTpMa1peOHxP7fRrKCFkK1iGWwHlBbQCHbB8DxxMg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "포터2 EV / 순정 크루즈컨트롤 / · 포터2 EV / 순정 크루즈컨트롤 / EV차량도 작업가능합니다 ! / 정속주행장치 / 장거리 운행이 많으시면 필수에요 ! [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224476588111?fromRss=true&trackingCode=rss",
-    "tags": [
-      "순정옵션",
-      "포터2 EV / 순정 크루즈컨트롤 /"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224475483946",
-    "date": "2026-11-13",
-    "category": "블랙박스",
-    "car": "파주 운정 벤틀리 플라잉스퍼 입고! 고장 난",
-    "title": "일산 파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 블랙박스, 아이나비 신형 블랙박스 CX3000으로 교체 / 가성비를 추구하신다면 추천 합니다 !",
-    "summary": "오늘은 평소 쉽게 만나기 어려운 특별한 차량이 입고되었습니다. 바로 영국을 대표하는 럭셔리 자동차 브랜드, 벤틀리의 플라잉스퍼입니다. 압도적인 존재감과 고급스러운 실내 마감이 인상적인 차량인데요.",
-    "description": "오늘은 평소 쉽게 만나기 어려운 특별한 차량이 입고되었습니다. 바로 영국을 대표하는 럭셔리 자동차 브랜드, 벤틀리의 플라잉스퍼입니다. 압도적인 존재감과 고급스러운 실내 마감이 인상적인 차량인데요. 이번에는 차량에 장착되어 있던 블랙박스에 문제가 발생해 기존 제품을 제거하고 새로운 블랙박스로 교체하는 작업을 진행했습니다. 고급 수입차인 만큼 단순히 블랙박스를 장착하는 것뿐 아니라 차량의 실내 마감과 장착 위치, 배선 처리까지 세심하게 고려해야 하는 작업입니다. 🔧 작업 내용 ✔ 차량 : 벤틀리 플라잉스퍼 ✔ 제품 : 아이나비 CX3000 ✔ 기존 제품 : 아이나비 QUANTUM 4K Pro ✔ 작업 : 고장 블랙박스 탈거 및 신규 블랙박스 교체 ■ 압도적인 존재감, 벤틀리 플라잉스퍼 입고 매장에 입고된 벤틀리 플라잉스퍼입니다.",
-    "points": [],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMjM0/MDAxNzk0NTM4MjYxODUx.R775xmVKqe1x5tiNfz5MlzuXjB5KuKvUaB7rmmr6-A8g.3BVUGAfdcWIeCoD4kWsJIxiVOXJ92kAcasZtym9iNGog.JPEG/KakaoTalk_20261113_104951059_01.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMjk5/MDAxNzk0NTM4MjcxMTA3.fxrnYJwqTNPlrGZIZB476PV93oe1oFc-mT6gWSG6sMUg.NvEHEzWJXILC1jmW9bla2Lm21NqpxA7j3qUDO5juyX0g.JPEG/KakaoTalk_20261113_104951059.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfNDUg/MDAxNzk0NTM4Mjc2NjEx.TLGISwOnbg63INgFRLCeKfbiagi0GhacqhDXidQgW0cg.WDl2JDuiWFB7ppCF-N2G3_VWHEXYngFRjnlnzgGX_ycg.JPEG/KakaoTalk_20261113_104951059_03.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMjEy/MDAxNzk0NTM4Mjk1NDE3.dJ3pIwg1tbCGuhWHPyO3OcT0PrhcyvPijaUbGqU-GsMg.Fz8zjmw5tAgRd_e9E5H0J4T35_3si-wXum2aru-HVEog.JPEG/KakaoTalk_20261113_104951059_02.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMTEz/MDAxNzk0NTM4NDIwNzA5.K9Ys9xH_KDBL1UNNvgfjYaX8wuGlIxqNaT4B1z9u_tcg.eSE-20CT06uDOmK9OWFRq4YJSjjwabbBOGnBuQUMf3Mg.JPEG/KakaoTalk_20261113_104951059_07.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfNCAg/MDAxNzk0NTM4NDM3NTAw.kNRvydY0GuQCGCoHGHyjBZFMql1BeHPOJ1KO98auuncg.nQyFj4ZHwfMXtQjQdF9tXvP2X3elhhGL7JO5k8-p934g.JPEG/KakaoTalk_20261113_104951059_12.jpg?type=w800"
-    ],
-    "captions": [
-      "파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 · 일산 파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 블랙박스, 아이나비 신형 블랙박스 CX3000으로 교체 / 가성비를 추구하신다면 추천 합니다 ! 작업사진 1",
-      "파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 · 일산 파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 블랙박스, 아이나비 신형 블랙박스 CX3000으로 교체 / 가성비를 추구하신다면 추천 합니다 ! 작업사진 2",
-      "파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 · 일산 파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 블랙박스, 아이나비 신형 블랙박스 CX3000으로 교체 / 가성비를 추구하신다면 추천 합니다 ! 작업사진 3",
-      "파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 · 일산 파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 블랙박스, 아이나비 신형 블랙박스 CX3000으로 교체 / 가성비를 추구하신다면 추천 합니다 ! 작업사진 4",
-      "파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 · 일산 파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 블랙박스, 아이나비 신형 블랙박스 CX3000으로 교체 / 가성비를 추구하신다면 추천 합니다 ! 작업사진 5",
-      "파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 · 일산 파주 운정 벤틀리 플라잉스퍼 입고! 고장 난 블랙박스, 아이나비 신형 블랙박스 CX3000으로 교체 / 가성비를 추구하신다면 추천 합니다 ! 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224475483946?fromRss=true&trackingCode=rss",
-    "tags": [
-      "블랙박스",
-      "파주 운정 벤틀리 플라잉스퍼 입고! 고장 난",
-      "벤틀리,벤틀리플라잉스퍼,벤틀리블랙박스,플라잉스퍼블랙박스,벤틀리블랙박스교체,블랙박스고장,블랙박스교체,아이나비CX3000,아이나비블랙박스,수입차블랙박스,고급수입차블랙박스,일산블랙박스,파주블랙박스,김포블랙박스,일산수입차블랙박스,파주수입차블랙박스,일산자동차용품,12볼트스토리"
     ],
     "source": "naver"
   }
