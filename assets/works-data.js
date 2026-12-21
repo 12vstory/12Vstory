@@ -1,6 +1,263 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-21 04:21", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-21 17:58", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224525003875",
+    "date": "2026-12-21",
+    "category": "기타작업",
+    "car": "작업차량",
+    "title": "[일산 파주 운정 김포 고양] SM5 실내무드등 / 무선리모콘 RGB 4채널 LED풋등",
+    "summary": "작업차량 : SM5 작업내용 : RGB 풋등 / 무드등 작업시간 : 30분 SM5 차량에 야간에 어두운 차량 내부를 은은한 분위기를 만들기 위해 풋등 장착 문의 주시고 방문해 주셨습니다 시공전 사진은 어디로 간건지 없구요 원래 방문시 단색으로 시공 예정이셨으나 금액차이가 얼마 나지 않... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : SM5 작업내용 : RGB 풋등 / 무드등 작업시간 : 30분 SM5 차량에 야간에 어두운 차량 내부를 은은한 분위기를 만들기 위해 풋등 장착 문의 주시고 방문해 주셨습니다 시공전 사진은 어디로 간건지 없구요 원래 방문시 단색으로 시공 예정이셨으나 금액차이가 얼마 나지 않... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjFfMzkg/MDAxNTQ1MzUzNDEwMDIz.c1DNR175JQFRpUEsqppT_IMHSQl0ns0NqsxBvDnwhLQg.jrusJBnt85vEAQs2PyZSdm4yh_aAHXnsZU5-aUsSwDYg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjFfMzkg/MDAxNTQ1MzUzNDEwMDIz.c1DNR175JQFRpUEsqppT_IMHSQl0ns0NqsxBvDnwhLQg.jrusJBnt85vEAQs2PyZSdm4yh_aAHXnsZU5-aUsSwDYg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : SM5 작업내용 : RGB 풋등 / 무드등 작업시간 : 30분 SM5 차량에 야간에 어두운 차량 내부를 은은한 분위기를 만들기 위해 풋등 장착 문의 주시고 방문해 주셨습니다 시공전 사진은 어디로 간건지 없구요 원래 방문시 단색으로 시공 예정이셨으나 금액차이가 얼마 나지 않..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525003875?fromRss=true&trackingCode=rss",
+    "tags": [
+      "작업차량",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525003702",
+    "date": "2026-12-21",
+    "category": "사이드미러",
+    "car": "K5",
+    "title": "올뉴K5 순정 사이드 리피터 / 휀더 마감재 교체 / 사이드미러 전체 교체가 아닌 부분교체로 저렴하게 시공 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 올뉴K5 작업내용 : 사이드리피터 시공 작업시간 : 1시간 이내 사이드리피터 작업을 위해 입고된 올뉴K5 차량입니다 ^^ 오랜만에 하는 작업이네요 ㅎㅎ 차량이 등급이 낮아 사이드 미러가 아닌 휀더에 깜빡이 램프가 있는 차량이구요 눈에 보이는 옵션이다보니 업그레이드를 위...",
+    "description": "작업차량 : 올뉴K5 작업내용 : 사이드리피터 시공 작업시간 : 1시간 이내 사이드리피터 작업을 위해 입고된 올뉴K5 차량입니다 ^^ 오랜만에 하는 작업이네요 ㅎㅎ 차량이 등급이 낮아 사이드 미러가 아닌 휀더에 깜빡이 램프가 있는 차량이구요 눈에 보이는 옵션이다보니 업그레이드를 위... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMjFfMjQg/MDAxNjA4NTEyODc4NjQx.0jhHap1nCo5AqUQgrQ6XUrwQ8sh-hNKj_hGOOwMJboMg.b1T5SgHXx1xybdA9cG_A3Fbze6vwe_iMxDEQ-dbO7tog.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMjFfMjQg/MDAxNjA4NTEyODc4NjQx.0jhHap1nCo5AqUQgrQ6XUrwQ8sh-hNKj_hGOOwMJboMg.b1T5SgHXx1xybdA9cG_A3Fbze6vwe_iMxDEQ-dbO7tog.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 올뉴K5 작업내용 : 사이드리피터 시공 작업시간 : 1시간 이내 사이드리피터 작업을 위해 입고된 올뉴K5 차량입니다 ^^ 오랜만에 하는 작업이네요 ㅎㅎ 차량이 등급이 낮아 사이드 미러가 아닌 휀더에 깜빡이 램프가 있는 차량이구요 눈에 보이는 옵션이다보니 업그레이드를 위..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525003702?fromRss=true&trackingCode=rss",
+    "tags": [
+      "K5",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525003570",
+    "date": "2026-12-21",
+    "category": "기타작업",
+    "car": "제네시스 BH",
+    "title": "제네시스BH / 전자식 기어봉 / 에쿠스기어봉 숏타입 / 오토홀드연동 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 제네시스BH 작업내용 : 전자식 에쿠스기어봉 / 숏기어봉 작업시간 : 2시간 전자식 에쿠스 기어봉 시공을 위해 예약 해주시고 방문해주신 제네시스BH 차량이 입고되었습니다 입고된 차량의 기존 멍청해보이는 순정 기어봉 입니다 사실 나쁘지는 않은데 .. 에쿠스 기어봉을 보... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 제네시스BH 작업내용 : 전자식 에쿠스기어봉 / 숏기어봉 작업시간 : 2시간 전자식 에쿠스 기어봉 시공을 위해 예약 해주시고 방문해주신 제네시스BH 차량이 입고되었습니다 입고된 차량의 기존 멍청해보이는 순정 기어봉 입니다 사실 나쁘지는 않은데 .. 에쿠스 기어봉을 보... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMjFfMTI3/MDAxNjA4NTE2MDU2MjEx.B24-mi-i2dGjKZDUTpc1SrFnUh-nSr0aHywSfLOfB54g.su6obYOYy1sK4r48mkRvFCBVA5CcMV2aBFEAMBNxo8og.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMjFfMTI3/MDAxNjA4NTE2MDU2MjEx.B24-mi-i2dGjKZDUTpc1SrFnUh-nSr0aHywSfLOfB54g.su6obYOYy1sK4r48mkRvFCBVA5CcMV2aBFEAMBNxo8og.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 제네시스BH 작업내용 : 전자식 에쿠스기어봉 / 숏기어봉 작업시간 : 2시간 전자식 에쿠스 기어봉 시공을 위해 예약 해주시고 방문해주신 제네시스BH 차량이 입고되었습니다 입고된 차량의 기존 멍청해보이는 순정 기어봉 입니다 사실 나쁘지는 않은데 .. 에쿠스 기어봉을 보..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525003570?fromRss=true&trackingCode=rss",
+    "tags": [
+      "제네시스 BH",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525003414",
+    "date": "2026-12-21",
+    "category": "사이드미러",
+    "car": "아반떼HD",
+    "title": "아반떼HD 사이드미러 폴딩불량 / 접힘펴짐 불량으로 / 사이드미러 모터 및 기어 교체 / 신품교체 가격보다 훨신 저렴하게 수리해서 사용하세요 [일산 파주 운정 김",
+    "summary": "아반떼HD 사이드미러 폴딩불량 / 접힘펴짐 불량으로 / 사이드미러 모터 및 기어 교체 / 신품교체 가격보다 훨신 저렴하게 수리해서 사용하세요 [일산 파주 운정 김포 고양] 작업차량 : 아반떼HD 작업내용 : 사이드미러 수리 작업시간 : 30분 ~40분 사이드미러가 접힘 펴짐 동작 불량으로 사이드미러 수리를 위해 입고된 아반떼HD 차량입니다 우선 차량의 불량 증상부터 살펴보겠습니다",
+    "description": "아반떼HD 사이드미러 폴딩불량 / 접힘펴짐 불량으로 / 사이드미러 모터 및 기어 교체 / 신품교체 가격보다 훨신 저렴하게 수리해서 사용하세요 [일산 파주 운정 김포 고양] 작업차량 : 아반떼HD 작업내용 : 사이드미러 수리 작업시간 : 30분 ~40분 사이드미러가 접힘 펴짐 동작 불량으로 사이드미러 수리를 위해 입고된 아반떼HD 차량입니다 우선 차량의 불량 증상부터 살펴보겠습니다 증상은 이러합니다 !! 사이드미러 고장의 대표적인 증상이구요 완벽하게 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMjFfMjkz/MDAxNjQwMDUyNzYwMDQz.UQVEL9Ha6kbHSg5yRutL9QXosDYjBAW0NnFje7ayhW8g.Fs15pYfRattiy6tvc9xaRl3LxyfpSw7XG7_YewqNB5gg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMjFfMjkz/MDAxNjQwMDUyNzYwMDQz.UQVEL9Ha6kbHSg5yRutL9QXosDYjBAW0NnFje7ayhW8g.Fs15pYfRattiy6tvc9xaRl3LxyfpSw7XG7_YewqNB5gg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "아반떼HD 사이드미러 폴딩불량 / 접힘펴짐 불량으로 / 사이드미러 모터 및 기어 교체 / 신품교체 가격보다 훨신 저렴하게 수리해서 사용하세요 [일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 아반떼HD 작업내용 : 사이드미러 수리 작업시간 : 30분 ~40분 사이드미러가 접힘 펴짐 동작 불량으로 사이드미러 수리를 위해 입고된 아반떼HD 차량입니다 우선 차량의 불량 증상부터 살펴보겠습니다 증상은 이러합니다 !! 사이드미러 고장의 대표적인 증상이구요 완벽하게 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525003414?fromRss=true&trackingCode=rss",
+    "tags": [
+      "아반떼HD",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525003250",
+    "date": "2026-12-21",
+    "category": "사이드미러",
+    "car": "팰리세이드",
+    "title": "팰리세이드 사이드미러 테두리 파손 수리 / 사이드미러 교체가 아닌 부분수리로 불필요한 비용 절감하기 !! / 파손된 부분만 수리가 가능합니다 !! [일산 파주 운",
+    "summary": "팰리세이드 사이드미러 테두리 파손 수리 / 사이드미러 교체가 아닌 부분수리로 불필요한 비용 절감하기 !! / 파손된 부분만 수리가 가능합니다 !! 작업차량 : 팰리세이드 작업내용 : 사이드미러 테두리 부분수리 작업시간 : 30분 ~ 40분 운전석 사이드미러 테두리가 파손된 팰리세이드 차량이 입고되었습니다 이렇게 파손된건 처음봅니다 ㅎㅎ 그나마 다행인건 리피터는 정상입...",
+    "description": "팰리세이드 사이드미러 테두리 파손 수리 / 사이드미러 교체가 아닌 부분수리로 불필요한 비용 절감하기 !! / 파손된 부분만 수리가 가능합니다 !! [일산 파주 운정 김포 고양] 작업차량 : 팰리세이드 작업내용 : 사이드미러 테두리 부분수리 작업시간 : 30분 ~ 40분 운전석 사이드미러 테두리가 파손된 팰리세이드 차량이 입고되었습니다 파손부위부터 살펴볼게요 .. 깔끔하게 깨졌네요 .. 이렇게 파손된건 처음봅니다 ㅎㅎ 그나마 다행인건 리피터는 정상입... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMjFfMjAw/MDAxNjQwMDUzNTE4MDQ3.UySC3hJaE7VJpR_FLUDTQCtlk10sUogHzDnn5SEQLdsg.PZqIqbOYRJGb6aH0MWJF9E6Lfv_YQsqOvlT8zHs0-4Ag.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMjFfMjAw/MDAxNjQwMDUzNTE4MDQ3.UySC3hJaE7VJpR_FLUDTQCtlk10sUogHzDnn5SEQLdsg.PZqIqbOYRJGb6aH0MWJF9E6Lfv_YQsqOvlT8zHs0-4Ag.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "팰리세이드 사이드미러 테두리 파손 수리 / 사이드미러 교체가 아닌 부분수리로 불필요한 비용 절감하기 !! / 파손된 부분만 수리가 가능합니다 !! [일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 팰리세이드 작업내용 : 사이드미러 테두리 부분수리 작업시간 : 30분 ~ 40분 운전석 사이드미러 테두리가 파손된 팰리세이드 차량이 입고되었습니다 파손부위부터 살펴볼게요 .. 헉... 깔끔하게 깨졌네요 .. ? 이렇게 파손된건 처음봅니다 ㅎㅎ 그나마 다행인건 리피터는 정상입..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525003250?fromRss=true&trackingCode=rss",
+    "tags": [
+      "팰리세이드",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525003114",
+    "date": "2026-12-21",
+    "category": "블랙박스",
+    "car": "혼다 오딧세이",
+    "title": "혼다 오딧세이 / 블랙박스 교체 / 가성비 좋은 파인뷰LXQ500 파워 2채널 QHD + FHD / 가족을 위한 차에 안전한 블랙박스 장착 [일산 파주 운정 김포",
+    "summary": "혼다 오딧세이 / 블랙박스 교체 / 가성비 좋은 파인뷰LXQ500 파워 2채널 QHD + FHD / 가족을 위한 차에 안전한 블랙박스 장착 [일산 파주 운정 김포 고양] 작업차량 : 혼다 오딧세이 작업내용 : 블랙박스 교체 작업시간 : 1시간 중고차를 구매하시고 기존에 블랙박스가 1채널 제품이고 오래되어 교체를 위해 예약후 방문해 주셨습니다 기존 차량에 장착되어 있던 제품입니다 아이패스 블랙...",
+    "description": "혼다 오딧세이 / 블랙박스 교체 / 가성비 좋은 파인뷰LXQ500 파워 2채널 QHD + FHD / 가족을 위한 차에 안전한 블랙박스 장착 [일산 파주 운정 김포 고양] 작업차량 : 혼다 오딧세이 작업내용 : 블랙박스 교체 작업시간 : 1시간 중고차를 구매하시고 기존에 블랙박스가 1채널 제품이고 오래되어 교체를 위해 예약후 방문해 주셨습니다 기존 차량에 장착되어 있던 제품입니다 아이패스 블랙... 나쁘지 않았던 오래된 제품입니다 그것도 무려 1채널... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMjFfMTE5/MDAxNzAzMTQ0MDEyMDMx.HIk8ucfBI2HGYQha7IN5Dip180cziBvSjpY4ya9TGiEg.H-wzAjuBohbZqtfZEQk0rYHlfnTs0Vv5j6PeVU1QZT0g.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMjFfMTE5/MDAxNzAzMTQ0MDEyMDMx.HIk8ucfBI2HGYQha7IN5Dip180cziBvSjpY4ya9TGiEg.H-wzAjuBohbZqtfZEQk0rYHlfnTs0Vv5j6PeVU1QZT0g.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "혼다 오딧세이 / 블랙박스 교체 / 가성비 좋은 파인뷰LXQ500 파워 2채널 QHD + FHD / 가족을 위한 차에 안전한 블랙박스 장착 [일산 파주 운정 김포 고양]"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 혼다 오딧세이 작업내용 : 블랙박스 교체 작업시간 : 1시간 중고차를 구매하시고 기존에 블랙박스가 1채널 제품이고 오래되어 교체를 위해 예약후 방문해 주셨습니다 기존 차량에 장착되어 있던 제품입니다 아이패스 블랙... 나쁘지 않았던 오래된 제품입니다 그것도 무려 1채널..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525003114?fromRss=true&trackingCode=rss",
+    "tags": [
+      "혼다 오딧세이",
+      "블랙박스"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224525002935",
+    "date": "2026-12-21",
+    "category": "사이드미러",
+    "car": "팰리세이드",
+    "title": "팰리세이드 사이드미러 깜빡이 파손 수리 / 사이드미피터 교체 / 파손된 테두리 부분 완벽수리 / 사이드미러 부분수리 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 팰리세이드 작업내용 : 사이드리피터 수리 작업시간 : 40분 ~ 1시간 사이드미러에 있는 깜빡이 부분이 파손되어 입고된 팰리세이드 차량입니다 어떤모습으로 입고되었는지 자세히 한번 볼게요! 이렇게 사이드 부분이 파손되었어요 .. 다행히도 미러 기능상에는 문제가 없습니다 ... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 팰리세이드 작업내용 : 사이드리피터 수리 작업시간 : 40분 ~ 1시간 사이드미러에 있는 깜빡이 부분이 파손되어 입고된 팰리세이드 차량입니다 어떤모습으로 입고되었는지 자세히 한번 볼게요! 이렇게 사이드 부분이 파손되었어요 .. 다행히도 미러 기능상에는 문제가 없습니다 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMjFfOTEg/MDAxNzM0NzQ0OTYxMTIw.A-we2pOfcXhPG_mYCOJ_CWf5fb_v7lcnS9FjQLB3T2og.TCSEMMMBWe4hWcVYNEU6qWaF9PvLJtqvi9tBF-88Uusg.PNG/83ECB48B80.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMjFfOTEg/MDAxNzM0NzQ0OTYxMTIw.A-we2pOfcXhPG_mYCOJ_CWf5fb_v7lcnS9FjQLB3T2og.TCSEMMMBWe4hWcVYNEU6qWaF9PvLJtqvi9tBF-88Uusg.PNG/83ECB48B80.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 팰리세이드 작업내용 : 사이드리피터 수리 작업시간 : 40분 ~ 1시간 사이드미러에 있는 깜빡이 부분이 파손되어 입고된 팰리세이드 차량입니다 어떤모습으로 입고되었는지 자세히 한번 볼게요! 이렇게 사이드 부분이 파손되었어요 .. 다행히도 미러 기능상에는 문제가 없습니다 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224525002935?fromRss=true&trackingCode=rss",
+    "tags": [
+      "팰리세이드",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224523849528",
     "date": "2026-12-20",
@@ -12494,195 +12751,6 @@ window.WORKS_DATA = [
       "블랙박스",
       "파주 운정 벤틀리 플라잉스퍼 입고! 고장 난",
       "벤틀리,벤틀리플라잉스퍼,벤틀리블랙박스,플라잉스퍼블랙박스,벤틀리블랙박스교체,블랙박스고장,블랙박스교체,아이나비CX3000,아이나비블랙박스,수입차블랙박스,고급수입차블랙박스,일산블랙박스,파주블랙박스,김포블랙박스,일산수입차블랙박스,파주수입차블랙박스,일산자동차용품,12볼트스토리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224475452745",
-    "date": "2026-11-13",
-    "category": "올인원·카플레이",
-    "car": "K5",
-    "title": "일산 파주 올뉴 K5 순정 내비 교체, 모터스밸류 12.3인치 안드로이드 올인원 장착 및 후방카메라 연동",
-    "summary": "오늘 소개해 드릴 작업은 2016년식 올뉴 K5 차량의 순정 내비게이션을 탈거하고, 모터스밸류 12.3인치 안드로이드 올인원으로 교체한 사례입니다.",
-    "description": "오늘 소개해 드릴 작업은 2016년식 올뉴 K5 차량의 순정 내비게이션을 탈거하고, 모터스밸류 12.3인치 안드로이드 올인원으로 교체한 사례입니다. 기존 순정 내비게이션의 작은 화면에서 벗어나 넓은 디스플레이로 내비게이션과 다양한 안드로이드 앱을 활용할 수 있도록 작업했습니다. 특히 이번 작업은 기존 순정 후방카메라를 그대로 연동해 사용하는 것이 중요한 부분입니다. 🔧 작업 내용 ✔ 차량 : 기아 올뉴 K5 2016년식 ✔ 제품 : 모터스밸류 12.3인치 안드로이드 올인원 ✔ 사양 : 7870 / RAM 8GB / 저장공간 128GB ✔ 작업 : 순정 내비게이션 탈거 및 안드로이드 올인원 장착 ✔ 작업시간 : 1시간 ~ 1시간 30분 이번에 입고된 차량은 2016년식 올뉴 K5입니다.",
-    "points": [],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMTUw/MDAxNzk0NTM2Njc4ODI5.MN450aeXgzxnIjZ7iacjb_lw45BbS9n6By9DhFaRITQg.gnPxtGZ34w1xN8rf1-xZLIPzbMYpoAPwfMID8ltyAm8g.JPEG/KakaoTalk_20261113_105016694.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMjIw/MDAxNzk0NTM2NjkwMzM1.2o3e4h07ClzGtlDe_1bDVLwjXz65B0gnpuG8GQrapJ4g.JQdXMrHtp0Lm-rOIhfZ5NR8Jf7rtzfY6WSGGok-cHh4g.JPEG/KakaoTalk_20261113_105016694_02.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMjY2/MDAxNzk0NTM2NzIwMTY4.U_dq7ZKvzWo7t_7D9vsiSX-oEK2CDvzqxoW6jxfbJ4kg.7xksVhFeJmgyFmNZyepWU8V9CMFYbkRpgllb0iT0aKog.JPEG/KakaoTalk_20261113_105016694_04.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMTU0/MDAxNzk0NTM2NzQyNDQx.uV_QiubUXHDXEbwmSoHWDig0NpXm3yYNum2xSjMxUTkg.U86pEQFaFHLY0JolQqxUgUFeusiuriFFd6GqCcWQfB0g.JPEG/KakaoTalk_20261113_105016694_05.jpg?type=w800",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMjgy/MDAxNzk0NTM2ODAzODMz.ws-uwsA6QKr2u084g3Imn8WO5VQ0rBxD3w88atQGWsEg.HvAM5GYz0wbK-jt6dTPXUPhBiTCm5nxWc-6Nvo-8V60g.JPEG/KakaoTalk_20261113_105016694_11.jpg?type=w400",
-      "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTNfMjky/MDAxNzk0NTM2ODAzODMz.MYDB8owjsxBQ_U23ltbtOETNCKiK-1h_r1X1H_grrKcg.qJM4N9Zp0JltagvliZUxtiKuBVJAMDN7PYq-iA0IjRsg.JPEG/KakaoTalk_20261113_105016694_12.jpg?type=w400"
-    ],
-    "captions": [
-      "K5 · 일산 파주 올뉴 K5 순정 내비 교체, 모터스밸류 12.3인치 안드로이드 올인원 장착 및 후방카메라 연동 작업사진 1",
-      "K5 · 일산 파주 올뉴 K5 순정 내비 교체, 모터스밸류 12.3인치 안드로이드 올인원 장착 및 후방카메라 연동 작업사진 2",
-      "K5 · 일산 파주 올뉴 K5 순정 내비 교체, 모터스밸류 12.3인치 안드로이드 올인원 장착 및 후방카메라 연동 작업사진 3",
-      "K5 · 일산 파주 올뉴 K5 순정 내비 교체, 모터스밸류 12.3인치 안드로이드 올인원 장착 및 후방카메라 연동 작업사진 4",
-      "K5 · 일산 파주 올뉴 K5 순정 내비 교체, 모터스밸류 12.3인치 안드로이드 올인원 장착 및 후방카메라 연동 작업사진 5",
-      "K5 · 일산 파주 올뉴 K5 순정 내비 교체, 모터스밸류 12.3인치 안드로이드 올인원 장착 및 후방카메라 연동 작업사진 6"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224475452745?fromRss=true&trackingCode=rss",
-    "tags": [
-      "올인원·카플레이",
-      "K5",
-      "올뉴K5,올뉴K5안드로이드올인원,K5안드로이드올인원,K5순정네비교체,올뉴K5네비게이션교체,모터스밸류,모터스밸류12,12,안드로이드올인원,순정후방카메라연동,일산안드로이드올인원,파주안드로이드올인원,일산네비게이션교체,파주네비게이션교체,김포안드로이드올인원,12볼트스토리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224475367033",
-    "date": "2026-11-13",
-    "category": "기타작업",
-    "car": "[일산 파주 운정 김포 고양] 더뉴카",
-    "title": "[일산 파주 운정 김포 고양] 더뉴카니발 하이리무진 / 순정네비게이션 / 주행중 DMB락해제 / 네비게이션 락프리",
-    "summary": "2018.11.13. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 더뉴카니발 하이리무진 작업내용 : 순정네비게이션 DMB락해제 작업시간 : 40분순정네비게이션 주행중DMB 락해제 작업을 위해 입고된 더뉴카니발 하이리무진 차량입니다 차량 출고…",
-    "description": "2018.11.13. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 더뉴카니발 하이리무진 작업내용 : 순정네비게이션 DMB락해제 작업시간 : 40분순정네비게이션 주행중DMB 락해제 작업을 위해 입고된 더뉴카니발 하이리무진 차량입니다 차량 출고작업을 마치고 바로 입고해주셨네요 우선 작업전 순정 상태에서는 현재기어상태 N 이구... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODExMTNfNTEg/MDAxNTQyMDc3MDIwODk4.UmEiOiJkGuRltezXNS-jpQ_B9iDoOnWY9keF_f0HdyMg.fy3P6tGvaTJGSYdnaj3aAqsC436WIBC_b4Uv4ug0vCcg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양] 더뉴카 · [일산 파주 운정 김포 고양] 더뉴카니발 하이리무진 / 순정네비게이션 / 주행중 DMB락해제 / 네비게이션 락프리 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224475367033?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양] 더뉴카",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224475366871",
-    "date": "2026-11-13",
-    "category": "순정옵션",
-    "car": "YF쏘나타",
-    "title": "[일산 파주 운정 김포 고양]YF 쏘나타 / 낮은등급으로 빠진 오토라이트 / 순정 오토라이트 시공",
-    "summary": "2019.11.13. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : YF쏘나타 작업내용 : 순정 오토라이트 작업시간 : 40분~1시간 오토라이트 작업을 위해 입고된 YF쏘나타 차량입니다 사실...",
-    "description": "2019.11.13. 7년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : YF쏘나타 작업내용 : 순정 오토라이트 작업시간 : 40분~1시간 오토라이트 작업을 위해 입고된 YF쏘나타 차량입니다 사실... 오토라이트 별거 아닌데 없으면 정말 귀찮죠 ??? 어두워 질 무렵이나 .. 터널에 들어가고 나오고 ... 안전을 위해 켜주긴 해야겠고 번거롭고 말입니... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 연식과 옵션 사양 확인",
-      "순정 방식에 맞춰 부품·배선 작업",
-      "시공 후 기능 작동과 오류 여부 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxOTExMTNfMTcx/MDAxNTczNjEzNDk2NTE2.hnBltudZyT8BYGswMeatXP1RyMdRSGOyu6O4mMJTQvQg.rmexnbNQne_aik2yKbxXMLgzWttirn1twEWVgqdTeUAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "YF쏘나타 · [일산 파주 운정 김포 고양]YF 쏘나타 / 낮은등급으로 빠진 오토라이트 / 순정 오토라이트 시공 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224475366871?fromRss=true&trackingCode=rss",
-    "tags": [
-      "YF쏘나타",
-      "순정옵션"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224475366700",
-    "date": "2026-11-13",
-    "category": "기타작업",
-    "car": "팰리세이드",
-    "title": "팰리세이드 / 브렌톤 엠블럼 3세대 / 전면 ,후면 , 휠캡 , 혼캡 / 풀세트 엠블럼 [일산 파주 운정 김포 고양]",
-    "summary": "2020.11.13. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 팰리세이드 작업내용 : 엠블럼 교체 작업시간 :1시간 이내 엠블럼 교체를 위해 입고된 팰리세이드 차량입니다 기존 현대 마크를 제거하고 브렌톤 엠블럼 3세대 제품으로 교체를 진행할겁…",
-    "description": "2020.11.13. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 팰리세이드 작업내용 : 엠블럼 교체 작업시간 :1시간 이내 엠블럼 교체를 위해 입고된 팰리세이드 차량입니다 기존 현대 마크를 제거하고 브렌톤 엠블럼 3세대 제품으로 교체를 진행할겁니다 전면과 후면 엠블럼 교체전 모습입니다 ㅎㅎ 현대 마크 !! 다들 이런거 달고 다니시죠... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMDExMTNfMjE0/MDAxNjA1MjMyNDkwNjg1.xqdnV6Ss694n3h_FXQSe_X0VAmGc1l5T7x0rDLxoEA0g.I7-gQx4XrYSDWdUvdRwtF2rk_OlMOhgENue4z2EHS00g.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "팰리세이드 · 팰리세이드 / 브렌톤 엠블럼 3세대 / 전면 ,후면 , 휠캡 , 혼캡 / 풀세트 엠블럼 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224475366700?fromRss=true&trackingCode=rss",
-    "tags": [
-      "팰리세이드",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224475366536",
-    "date": "2026-11-13",
-    "category": "사이드미러",
-    "car": "넥스트 스파크",
-    "title": "넥스트 스파크 사이드미러 폴딩불량으로 인한 모터교체 / 부분수리로 저렴하게 원상복구 가능합니다 ! 전체교체보다 부분수리가 정답!! [일산 파주 운정 김포 고양]",
-    "summary": "2025.11.13. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 넥스트스파크 작업내용 : 사이드미러 폴딩불량 수리 작업시간 : 30~40분 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "description": "2025.11.13. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 넥스트스파크 작업내용 : 사이드미러 폴딩불량 수리 작업시간 : 30~40분 12볼트스토리 채널홈을 폰으로 접속해보세요. 사이드미러 폴딩불량으로 인해 부분수리 예약해 주시고 방문해 주신 넥스트 스파크 차량입니다 ~ 입고시 증상은 이러합니다 사이드미러가 정상적으로 접히고 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNTExMTJfOTIg/MDAxNzYyOTExNTkzNjM1.uTQ44fVU7A3Eg8Cax9dbQ2ILvFH96I6MaZAAxIbNbccg.9H-oh04oI7O2hi1MXyzp8PNKZSvCzOZNna920Y9fJVgg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "넥스트 스파크 · 넥스트 스파크 사이드미러 폴딩불량으로 인한 모터교체 / 부분수리로 저렴하게 원상복구 가능합니다 ! 전체교체보다 부분수리가 정답!! [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224475366536?fromRss=true&trackingCode=rss",
-    "tags": [
-      "넥스트 스파크",
-      "사이드미러"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224475366315",
-    "date": "2026-11-13",
-    "category": "후방카메라",
-    "car": "기아 쏘울",
-    "title": "기아 쏘울 / 후방카메라 장착 / 네비게이션 사용하지 않으셔서 룸미러 모니터 추가로 저렴하게 장착해드렸습니다 ! 일산후방카메라 [일산 파주 운정 김포 고양]",
-    "summary": "2025.11.13. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 쏘울 작업내용 : 후방카메라 + 룸미러모니터 작업시간 : 1시간 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "description": "2025.11.13. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 쏘울 작업내용 : 후방카메라 + 룸미러모니터 작업시간 : 1시간 12볼트스토리 채널홈을 폰으로 접속해보세요. 후방카메라 장착을위해 쏘울 차량이 입고되었습니다 정말 오랜만에 보는 차량인데요 이제 막 운전을 시작하시는 고객님께서 후방카메라가 꼭필요하시다고 합니다 !!! ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "기존 영상불량 원인과 모니터 입력 확인",
-      "순정 위치를 활용해 카메라 교체 및 배선 정리",
-      "후진 연동과 실제 화면 화질 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNTExMTJfMjc3/MDAxNzYyOTEyMzE0MDk2.tZ7vM3W1UzeQm3_-gHIlMMqVLuWTFj996BosjKx9fB8g.zF8Z6u5hdYkqiku4LHthzkR7RrNUmZvX_7a9FJqOQykg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "기아 쏘울 · 기아 쏘울 / 후방카메라 장착 / 네비게이션 사용하지 않으셔서 룸미러 모니터 추가로 저렴하게 장착해드렸습니다 ! 일산후방카메라 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224475366315?fromRss=true&trackingCode=rss",
-    "tags": [
-      "기아 쏘울",
-      "후방카메라"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224474421094",
-    "date": "2026-11-12",
-    "category": "기타작업",
-    "car": "[일산 파주 운정 김포 고양] 더뉴레",
-    "title": "[일산 파주 운정 김포 고양] 더뉴레이 / 저전압시동 가능한 순정형 원격시동경보기 / 매직카M8 시공",
-    "summary": "2018.11.12. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 더뉴레이 작업내용 : 순정형경보기 매직카 M8 작업시간 : 1시간30분 매직카 원격시동 경보기 M8 장착을 위해 입고된 레이 차량입니다 요즘 스마트키 차량은 부담없는 가격으로…",
-    "description": "2018.11.12. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 더뉴레이 작업내용 : 순정형경보기 매직카 M8 작업시간 : 1시간30분 매직카 원격시동 경보기 M8 장착을 위해 입고된 레이 차량입니다 요즘 스마트키 차량은 부담없는 가격으로 시공이 가능한 제품인데요 많은 분들이 선택하시는 이유는 ... 원격시동 및 저전압 시동입니다 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODExMTJfMTUw/MDAxNTQxOTgzMzYyMDcz.X5DGk2X08smXTxghjtcBvTzpmvPN-n-iSOin3ZoNvu4g.ilnAnf9chF9V-ZLFm2Mk3yF7lC4WPQxIprUTtTAX-Ysg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양] 더뉴레 · [일산 파주 운정 김포 고양] 더뉴레이 / 저전압시동 가능한 순정형 원격시동경보기 / 매직카M8 시공 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224474421094?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양] 더뉴레",
-      "기타작업"
     ],
     "source": "naver"
   }
