@@ -1,6 +1,603 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-22 04:00", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-22 16:59", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224526640973",
+    "date": "2026-12-22",
+    "category": "사이드미러",
+    "car": "싼타페",
+    "title": "싼타페 CM 사이드미러 소리만 나고 안 접힌다면? 기어 파손으로 30분 만에 부분수리｜일산",
+    "summary": "^^ 일산 덕이동에 위치한 자동차 전장 수리 및 장착 전문점 주차를 하고 사이드미러를 접으려고 하는데 한쪽에서만 윙~ 하는 소리가 들리고 정작 사이드미러는 움직이지 않는다면? 처음에는 대수롭지 않게 생각하고 ■ 고장 원인 : 내부 폴딩기어 파손 수리를 위해 차량에서 운전석 사이드미러를 탈거했습니다. 운전석 사이드미러가 이제 정상적으로 접히고 펼쳐집니다. 소요된 시간은 약 30분입니다.",
+    "description": "^^ 일산 덕이동에 위치한 자동차 전장 수리 및 장착 전문점 주차를 하고 사이드미러를 접으려고 하는데 한쪽에서만 윙~ 하는 소리가 들리고 정작 사이드미러는 움직이지 않는다면? 처음에는 대수롭지 않게 생각하고 손으로 접고 펴면서 사용하게 되는데요. 막상 매일 주차할 때마다 직접 사이드미러를 접어야 한다면 생각보다 상당히 불편합니다. 그렇다고 멀쩡한 사이드미러를 통째로 교체하기에는 비용도 부담스럽고요. 오늘 소개해 드릴 차량은 현대 싼타페 CM입니다. 운전석 사이드미러 전동접이 기능에 문제가 생겨 입고되었습니다. ■ 작업 차량 : 현대 싼타페 CM ■ 작업 내용 : 운전석 사이드미러 부분수리 ■ 고장 원인 : 내부 폴딩기어 파손 ■ 작업 시간 : 약 30분 먼저 입고 당시 차량의 상태를 영상으로 확인해 보겠습니다. 사이드미러 접이 버튼을 작동시키면 내부에서 모터가 돌아가는 소리는 들리지만 사이드미러는 그대로 멈춰 있습니다. 소리를 켜고 들어보시면 조금 더 쉽게 확인하실 수 있습니다. 사이드미러에서 소리가 나면 모터가 고장 났다고 생각하시는 분들이 많습니다. 하지만 전동접이 사이드미러 내부에는 모터와 함께 여러 개의 기어가 들어가 있습니다. 모터가 회전하면서 발생하는 힘을 기어를 통해 전달해야 사이드미러가 접히고 펼쳐지게 되는데요. 이 과정에서 기어가 파손되면 모터는 정상적으로 회전하더라도 사이드미러가 움직이지 않는 증상이 발생할 수 있습니다. 수리를 위해 차량에서 운전석 사이드미러를 탈거했습니다. 외관상으로는 특별한 문제가 없어 보이는 사이드미러입니다. 이런 경우 내부의 고장 부위를 확인하고 부분수리가 가능한지 점검하는 것이 좋습니다. 거울과 외부 커버를 분리한 사이드미러 내부 모습입니다. 사진 가운데 보이는 원형 부품은 거울의 상하좌우 각도를 조절하는 부분입니다. 오늘 수리할 곳은 사이드미러 자체를 접고 펼쳐주는 전동접이 구동부입니다. 평소에는 볼 일이 거의 없는 사이드미러 내부 구조입니다. 작은 공간 안에 모터와 기어, 배선 등 여러 부품이 자리하고 있습니다. 같은 사이드미러 접힘 불량이라도 모터에 문제가 있는 경우가 있고 기어가 파손된 경우도 있기 때문에 고장 부위를 정확하게 확인해야 합니다. 이번 싼타페 CM의 고장 원인입니다. 바로 내부 폴딩기어 파손입니다. 운전석 사이드미러가 이제 정상적으로 접히고 펼쳐집니다. 소요된 시간은 약 30분입니다. ✔ 전동접이 기능이 간헐적으로 작동하는 경우",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfNTAg/MDAxNzk3OTIyNTE4ODM4.KeTd_Hrc0wckNrc4pK6CeyYgbE6VAhWNYl515lqgC_8g.mZAblY3myri9OAnBVUVNrpW5d3VRz6EaAkPI6_Nl-q8g.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTUx/MDAxNzk3OTIyNTMyODg4.EfdoqesxoiPqo-9MAFUxD6Fvo5HVJlNzg2PXrGWDmcwg.BxpX9IzYX3yfXIcBym4lSPXryxCrPEw3ulTnoUUPHLYg.JPEG/01_%EC%9E%85%EA%B3%A0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTEz/MDAxNzk3OTIyNTk1ODQw.e6y7lvcE8XuInAcyOadZFRi2oHCVv4XFlCEroDbIb9Qg.cur_0hmi0OSWxOkSziCP3FYET3e11a-2OcTuFzMA-lsg.JPEG/02_%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMjE4/MDAxNzk3OTIyNjAwMDk1.J8lZbH6Yre6cNLW4GflfHcqDZGge825Rw3lAicuj390g.8N1KaVTu-9AZJL9Dlgn7zhi_nm6CuLVUTXwC4ax9ZIEg.JPEG/03_%EB%82%B4%EB%B6%80%EA%B5%AC%EC%A1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfOTcg/MDAxNzk3OTIyNjA0MjMz.BhaAHi_yeu0qSkYG9I2exBdo53I936k02qTWPqMQmdgg.Gz8fgK_XzfcVW_ACa19lKUUAkSaZ8OHkTzzMS4Q1udMg.JPEG/04_%ED%8F%B4%EB%94%A9%EB%AA%A8%ED%84%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMjMg/MDAxNzk3OTIyNjA5NzEx.IJHicxDYYFalvdQI1SJZElvdr6hiIhicC4cf-LKUbO0g.b6ZYzsw1xr5Bk7jOAgj05wrr7mvnuXBZl-anpbT7szkg.JPEG/05_%ED%8F%B4%EB%94%A9%EA%B8%B0%EC%96%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTYz/MDAxNzk3OTIyNjE2OTEz.gJ_sa5piI6lIJhr-Ke19md3o_ij1Yr8KawkHKyjGv24g.HGpjlraCnzvkAdRgJVKZynFKfLTUPP4I6Lw3DLLaYg4g.JPEG/06_%EC%A0%91%ED%9E%98.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTkw/MDAxNzk3OTIyNjE4NjA3.i9tMWomvVyXqLgkCM9He6f_-lyN3v6b6-3reiyZqqVAg.UQk7xRRvH8RrcUU1mpAV807AbRrvXxKGRao_LRLrxisg.JPEG/07_%ED%8E%BC%EC%B9%A8.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTQy/MDAxNzk3OTIyNjI4MTI5.k964Jalv9XQqgclZrVF9H7_naLHbPnGEUQppJtDTwMkg.KKdrsTTvcwnPQd5goGHbCzwkKFll1k5QEuKWr8amkg4g.JPEG/08_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfOTQg/MDAxNzk3OTIyNDk0ODg1.2aY5AbqQ3FBaT6OusQNIkKeYCp9hwnMK8pBcxDwEq34g.aP89S7Fk0gokosoEcd3_QedYJeTrx0Cxw0jLoI3fBVEg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfNTAg/MDAxNzk3OTIyNTE4ODM4.KeTd_Hrc0wckNrc4pK6CeyYgbE6VAhWNYl515lqgC_8g.mZAblY3myri9OAnBVUVNrpW5d3VRz6EaAkPI6_Nl-q8g.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "^^"
+      },
+      {
+        "type": "text",
+        "text": "일산 덕이동에 위치한"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리 및 장착 전문점"
+      },
+      {
+        "type": "text",
+        "text": "주차를 하고 사이드미러를 접으려고 하는데"
+      },
+      {
+        "type": "text",
+        "text": "한쪽에서만 윙~ 하는 소리가 들리고"
+      },
+      {
+        "type": "text",
+        "text": "정작 사이드미러는 움직이지 않는다면?"
+      },
+      {
+        "type": "text",
+        "text": "처음에는 대수롭지 않게 생각하고"
+      },
+      {
+        "type": "text",
+        "text": "손으로 접고 펴면서 사용하게 되는데요."
+      },
+      {
+        "type": "text",
+        "text": "막상 매일 주차할 때마다"
+      },
+      {
+        "type": "text",
+        "text": "직접 사이드미러를 접어야 한다면"
+      },
+      {
+        "type": "text",
+        "text": "생각보다 상당히 불편합니다."
+      },
+      {
+        "type": "text",
+        "text": "그렇다고 멀쩡한 사이드미러를"
+      },
+      {
+        "type": "text",
+        "text": "통째로 교체하기에는 비용도 부담스럽고요."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTUx/MDAxNzk3OTIyNTMyODg4.EfdoqesxoiPqo-9MAFUxD6Fvo5HVJlNzg2PXrGWDmcwg.BxpX9IzYX3yfXIcBym4lSPXryxCrPEw3ulTnoUUPHLYg.JPEG/01_%EC%9E%85%EA%B3%A0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "오늘 소개해 드릴 차량은"
+      },
+      {
+        "type": "text",
+        "text": "현대 싼타페 CM입니다."
+      },
+      {
+        "type": "text",
+        "text": "운전석 사이드미러 전동접이 기능에"
+      },
+      {
+        "type": "text",
+        "text": "문제가 생겨 입고되었습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 차량 : 현대 싼타페 CM"
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 내용 : 운전석 사이드미러 부분수리"
+      },
+      {
+        "type": "text",
+        "text": "■ 고장 원인 : 내부 폴딩기어 파손"
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 시간 : 약 30분"
+      },
+      {
+        "type": "text",
+        "text": "먼저 입고 당시 차량의 상태를"
+      },
+      {
+        "type": "text",
+        "text": "영상으로 확인해 보겠습니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 접이 버튼을 작동시키면"
+      },
+      {
+        "type": "text",
+        "text": "내부에서 모터가 돌아가는 소리는 들리지만"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러는 그대로 멈춰 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "소리를 켜고 들어보시면"
+      },
+      {
+        "type": "text",
+        "text": "조금 더 쉽게 확인하실 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러에서 소리가 나면"
+      },
+      {
+        "type": "text",
+        "text": "모터가 고장 났다고 생각하시는 분들이 많습니다."
+      },
+      {
+        "type": "text",
+        "text": "하지만 전동접이 사이드미러 내부에는"
+      },
+      {
+        "type": "text",
+        "text": "모터와 함께 여러 개의 기어가 들어가 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "모터가 회전하면서 발생하는 힘을"
+      },
+      {
+        "type": "text",
+        "text": "기어를 통해 전달해야"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러가 접히고 펼쳐지게 되는데요."
+      },
+      {
+        "type": "text",
+        "text": "이 과정에서 기어가 파손되면"
+      },
+      {
+        "type": "text",
+        "text": "모터는 정상적으로 회전하더라도"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러가 움직이지 않는 증상이"
+      },
+      {
+        "type": "text",
+        "text": "발생할 수 있습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTEz/MDAxNzk3OTIyNTk1ODQw.e6y7lvcE8XuInAcyOadZFRi2oHCVv4XFlCEroDbIb9Qg.cur_0hmi0OSWxOkSziCP3FYET3e11a-2OcTuFzMA-lsg.JPEG/02_%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "수리를 위해 차량에서"
+      },
+      {
+        "type": "text",
+        "text": "운전석 사이드미러를 탈거했습니다."
+      },
+      {
+        "type": "text",
+        "text": "외관상으로는 특별한 문제가 없어 보이는"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러입니다."
+      },
+      {
+        "type": "text",
+        "text": "이런 경우 내부의 고장 부위를 확인하고"
+      },
+      {
+        "type": "text",
+        "text": "부분수리가 가능한지 점검하는 것이 좋습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMjE4/MDAxNzk3OTIyNjAwMDk1.J8lZbH6Yre6cNLW4GflfHcqDZGge825Rw3lAicuj390g.8N1KaVTu-9AZJL9Dlgn7zhi_nm6CuLVUTXwC4ax9ZIEg.JPEG/03_%EB%82%B4%EB%B6%80%EA%B5%AC%EC%A1%B0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "거울과 외부 커버를 분리한"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 내부 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "사진 가운데 보이는 원형 부품은"
+      },
+      {
+        "type": "text",
+        "text": "거울의 상하좌우 각도를 조절하는 부분입니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘 수리할 곳은"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 자체를 접고 펼쳐주는"
+      },
+      {
+        "type": "text",
+        "text": "전동접이 구동부입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfOTcg/MDAxNzk3OTIyNjA0MjMz.BhaAHi_yeu0qSkYG9I2exBdo53I936k02qTWPqMQmdgg.Gz8fgK_XzfcVW_ACa19lKUUAkSaZ8OHkTzzMS4Q1udMg.JPEG/04_%ED%8F%B4%EB%94%A9%EB%AA%A8%ED%84%B0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "평소에는 볼 일이 거의 없는"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 내부 구조입니다."
+      },
+      {
+        "type": "text",
+        "text": "작은 공간 안에 모터와 기어,"
+      },
+      {
+        "type": "text",
+        "text": "배선 등 여러 부품이 자리하고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "같은 사이드미러 접힘 불량이라도"
+      },
+      {
+        "type": "text",
+        "text": "모터에 문제가 있는 경우가 있고"
+      },
+      {
+        "type": "text",
+        "text": "기어가 파손된 경우도 있기 때문에"
+      },
+      {
+        "type": "text",
+        "text": "고장 부위를 정확하게 확인해야 합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMjMg/MDAxNzk3OTIyNjA5NzEx.IJHicxDYYFalvdQI1SJZElvdr6hiIhicC4cf-LKUbO0g.b6ZYzsw1xr5Bk7jOAgj05wrr7mvnuXBZl-anpbT7szkg.JPEG/05_%ED%8F%B4%EB%94%A9%EA%B8%B0%EC%96%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번 싼타페 CM의 고장 원인입니다."
+      },
+      {
+        "type": "text",
+        "text": "바로 내부 폴딩기어 파손입니다."
+      },
+      {
+        "type": "text",
+        "text": "사진에 보이는 작은 기어가"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러를 접고 펼치는 데"
+      },
+      {
+        "type": "text",
+        "text": "중요한 역할을 하고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "크기는 작지만 이 부품 하나에 문제가 생기면"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 전동접이 기능을"
+      },
+      {
+        "type": "text",
+        "text": "제대로 사용할 수 없게 됩니다."
+      },
+      {
+        "type": "text",
+        "text": "그렇다면 이 작은 기어 때문에"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 전체를 교체해야 할까요?"
+      },
+      {
+        "type": "text",
+        "text": "이번 차량은 파손된 기어만 교체하는"
+      },
+      {
+        "type": "text",
+        "text": "부분수리로 작업을 진행했습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 사이드미러의 거울과 커버,"
+      },
+      {
+        "type": "text",
+        "text": "사용 가능한 부품은 그대로 살려"
+      },
+      {
+        "type": "text",
+        "text": "불필요한 교체 비용을 줄일 수 있었습니다."
+      },
+      {
+        "type": "text",
+        "text": "특히 연식이 있는 차량을 운행하시는 분들은"
+      },
+      {
+        "type": "text",
+        "text": "수리 비용 때문에 고민하시는 경우가 많은데요."
+      },
+      {
+        "type": "text",
+        "text": "이렇게 부분수리가 가능한 고장이라면"
+      },
+      {
+        "type": "text",
+        "text": "비용 부담을 덜면서 기존 부품을"
+      },
+      {
+        "type": "text",
+        "text": "계속 사용할 수 있다는 장점이 있습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTYz/MDAxNzk3OTIyNjE2OTEz.gJ_sa5piI6lIJhr-Ke19md3o_ij1Yr8KawkHKyjGv24g.HGpjlraCnzvkAdRgJVKZynFKfLTUPP4I6Lw3DLLaYg4g.JPEG/06_%EC%A0%91%ED%9E%98.jpg?type=w800"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTkw/MDAxNzk3OTIyNjE4NjA3.i9tMWomvVyXqLgkCM9He6f_-lyN3v6b6-3reiyZqqVAg.UQk7xRRvH8RrcUU1mpAV807AbRrvXxKGRao_LRLrxisg.JPEG/07_%ED%8E%BC%EC%B9%A8.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "기어 교체 후 다시 조립하여"
+      },
+      {
+        "type": "text",
+        "text": "차량에 장착한 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "수리 전에는 모터 소리만 들리던"
+      },
+      {
+        "type": "text",
+        "text": "운전석 사이드미러가"
+      },
+      {
+        "type": "text",
+        "text": "이제 정상적으로 접히고 펼쳐집니다."
+      },
+      {
+        "type": "text",
+        "text": "수리 전 영상과 비교해 보시면"
+      },
+      {
+        "type": "text",
+        "text": "차이가 확실하게 느껴지실 겁니다."
+      },
+      {
+        "type": "text",
+        "text": "버튼을 작동하면 끝까지 접히고"
+      },
+      {
+        "type": "text",
+        "text": "다시 작동하면 원래 위치까지 펼쳐집니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 싼타페 CM 사이드미러 수리에"
+      },
+      {
+        "type": "text",
+        "text": "소요된 시간은 약 30분입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfMTQy/MDAxNzk3OTIyNjI4MTI5.k964Jalv9XQqgclZrVF9H7_naLHbPnGEUQppJtDTwMkg.KKdrsTTvcwnPQd5goGHbCzwkKFll1k5QEuKWr8amkg4g.JPEG/08_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러가 고장 났다고 해서"
+      },
+      {
+        "type": "text",
+        "text": "모두 동일한 방법으로 수리할 수 있는 것은 아닙니다."
+      },
+      {
+        "type": "text",
+        "text": "다만 아래와 같은 증상이 있다면"
+      },
+      {
+        "type": "text",
+        "text": "전체 교체를 결정하시기 전에"
+      },
+      {
+        "type": "text",
+        "text": "부분수리가 가능한지 먼저 확인해 보세요."
+      },
+      {
+        "type": "text",
+        "text": "✔ 사이드미러에서 모터 소리만 나는 경우"
+      },
+      {
+        "type": "text",
+        "text": "✔ 한쪽 사이드미러만 접히지 않는 경우"
+      },
+      {
+        "type": "text",
+        "text": "✔ 접히거나 펼쳐지면서 딱딱 소리가 나는 경우"
+      },
+      {
+        "type": "text",
+        "text": "✔ 중간에 멈추거나 끝까지 펼쳐지지 않는 경우"
+      },
+      {
+        "type": "text",
+        "text": "✔ 전동접이 기능이 간헐적으로 작동하는 경우"
+      },
+      {
+        "type": "text",
+        "text": "문의하실 때 차량명과 연식,"
+      },
+      {
+        "type": "text",
+        "text": "운전석 또는 조수석 여부를 알려주시고"
+      },
+      {
+        "type": "text",
+        "text": "작동 영상을 함께 보내주시면"
+      },
+      {
+        "type": "text",
+        "text": "상담에 더욱 도움이 됩니다."
+      },
+      {
+        "type": "text",
+        "text": "고양시 일산 덕이동에 위치한"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리에서는"
+      },
+      {
+        "type": "text",
+        "text": "파주 운정, 김포, 인천 등 인근 지역에서도"
+      },
+      {
+        "type": "text",
+        "text": "방문하셔서 사이드미러 수리를 받으실 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "오래 타고 계신 차량일수록"
+      },
+      {
+        "type": "text",
+        "text": "멀쩡한 부품까지 교체하기보다는"
+      },
+      {
+        "type": "text",
+        "text": "고장 난 부분을 정확하게 찾아"
+      },
+      {
+        "type": "text",
+        "text": "수리하는 것이 더욱 합리적일 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘도 믿고 방문해 주셔서 감사합니다.^^"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리였습니다."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY"
+      },
+      {
+        "type": "text",
+        "text": "일산 12볼트스토리 | 예약 · 상담"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리와 장착은 예약제로 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착"
+      },
+      {
+        "type": "text",
+        "text": "01 네이버 방문 예약"
+      },
+      {
+        "type": "text",
+        "text": "예약 카드에서 날짜와 시간을 선택해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "02 카카오톡 1:1 상담"
+      },
+      {
+        "type": "text",
+        "text": "수리 가능 여부나 부품이 궁금할 때"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "수리 문의 | 증상이 보이는 사진이나 짧은 영상"
+      },
+      {
+        "type": "text",
+        "text": "장착 문의 | 제품 모델명과 장착할 위치 사진"
+      },
+      {
+        "type": "text",
+        "text": "03 전화 상담 · 매장 안내"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리 홈페이지 ↗"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjJfOTQg/MDAxNzk3OTIyNDk0ODg1.2aY5AbqQ3FBaT6OusQNIkKeYCp9hwnMK8pBcxDwEq34g.aP89S7Fk0gokosoEcd3_QedYJeTrx0Cxw0jLoI3fBVEg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224526640973?fromRss=true&trackingCode=rss",
+    "tags": [
+      "싼타페",
+      "사이드미러",
+      "싼타페CM,싼타페CM사이드미러,싼타페사이드미러수리,싼타페CM사이드미러수리,사이드미러수리,사이드미러안접힘,사이드미러소리,사이드미러기어파손,폴딩기어교체,사이드미러부분수리,백미러수리,전동접이수리,일산사이드미러수리,고양시사이드미러수리,파주사이드미러수리,운정사이드미러수리,김포사이드미러수리,덕이동자동차수리,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224525854611",
     "date": "2026-12-22",
@@ -12767,32 +13364,6 @@ window.WORKS_DATA = [
     "tags": [
       "일산 파주 운정 김포 고양시 / 주행",
       "전장수리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224476588542",
-    "date": "2026-11-14",
-    "category": "기타작업",
-    "car": "제네시스 G80",
-    "title": "[일산 파주 운정 김포 고양] 제네시스 G80 / 순정네비게이션 주행중DMB락해제 / 락프리 / 주행풀이",
-    "summary": "2018.11.14. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 제네시스 G80 작업내용 : 순정네비게이션 주행중DMB락해제 작업시간 : 1시간 이내 주행중DMB락해제 작업을 위해서 순정네비게이션이 장착된 제네시스 G80 차량이 입고되었습…",
-    "description": "2018.11.14. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 제네시스 G80 작업내용 : 순정네비게이션 주행중DMB락해제 작업시간 : 1시간 이내 주행중DMB락해제 작업을 위해서 순정네비게이션이 장착된 제네시스 G80 차량이 입고되었습니다 우선 순정상태의 차량은 P단이 아닌 다른 기어에서는 이런 화면이 보여집니다 안전을 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODExMTRfMTU4/MDAxNTQyMTkzMTI4MDEy.HIzd6BGrZQCdU26z6BqwkvkeGYBs4MEHQR8ZD6R_IEEg.mSVqgzDR5VKr6QD8Q1qOvX_iMT_Y1x2XY2dNGZOG7Usg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "제네시스 G80 · [일산 파주 운정 김포 고양] 제네시스 G80 / 순정네비게이션 주행중DMB락해제 / 락프리 / 주행풀이 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224476588542?fromRss=true&trackingCode=rss",
-    "tags": [
-      "제네시스 G80",
-      "기타작업"
     ],
     "source": "naver"
   }
