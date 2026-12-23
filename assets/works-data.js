@@ -1,6 +1,680 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-22 16:59", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-23 10:47", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224527593590",
+    "date": "2026-12-23",
+    "category": "사이드미러",
+    "car": "폴스타4",
+    "title": "폴스타4 사이드미러가 너무 어둡다면? 오토디밍 제거부터 흔적 없는 순정 복구까지",
+    "summary": "^^ 일산 덕이동에 위치한 자동차 전장 전문점 자동차에 적용되는 편의 기능들은 대부분 운전자의 편의를 위해 만들어지지만 모든 운전자에게 편리한 것은 아닌 것 같습니다. 오늘 소개해 드릴 작업 역시 누군가에게는 꼭 필요한 기능이지만 약 30분 정도 소요되었습니다. 사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착 수리 문의 | 증상이 보이는 사진이나 짧은 영상",
+    "description": "^^ 일산 덕이동에 위치한 자동차 전장 전문점 자동차에 적용되는 편의 기능들은 대부분 운전자의 편의를 위해 만들어지지만 모든 운전자에게 편리한 것은 아닌 것 같습니다. 오늘 소개해 드릴 작업 역시 누군가에게는 꼭 필요한 기능이지만 다른 누군가에게는 오히려 불편하게 느껴지는 기능 중 하나인데요. 바로 사이드미러 오토디밍 기능입니다. 이번에 방문해 주신 차량은 폴스타4(POLESTAR 4)입니다. 개인적으로도 독특한 디자인과 깔끔한 실내외 구성이 인상적인 차량인데요. 12볼트스토리에서도 그동안 폴스타4 차량의 블랙박스 및 보조배터리 장착, 사이드미러 디밍 제거 등 다양한 전장 작업을 진행해 왔습니다. 오늘은 그중에서도 사이드미러 디밍 제거 작업을 소개해 드리겠습니다. ■ 작업 차량 : 폴스타4 ■ 작업 내용 : 사이드미러 오토디밍 제거 ■ 작업 시간 : 약 30분 ■ 추후 순정 상태로 흔적 없이 복구 가능 사이드미러 오토디밍이란? 야간 운전 중 뒤따라오는 차량의 헤드라이트 때문에 눈이 부셨던 경험, 한 번쯤은 있으실 겁니다. 오토디밍은 이러한 눈부심을 줄여주기 위해 미러의 반사율을 자동으로 조절해 주는 기능입니다. 뒤에서 강한 빛이 들어오면 거울이 어두워지면서 운전자의 눈부심을 줄여주는 것이죠. 분명 좋은 기능입니다. 그런데 왜 비용을 들여가면서 이 기능을 제거하는 걸까요? 평소 야간 운행이 많으시거나 측면 유리에 썬팅이 되어 있는 경우, 디밍 기능까지 작동하게 되면 사이드미러가 생각보다 어둡게 느껴질 수 있습니다. 특히 주변 조명이 부족한 골목길이나 어두운 지하주차장에서 주차할 때, 사이드미러를 통해 주변을 확인하는 것이 답답하게 느껴지는 분들도 계십니다. 운전자의 시력이나 운전 습관, 썬팅 농도와 주행 환경에 따라서도 체감하는 정도는 달라질 수 있고요. 결국 본인의 운전 환경에 맞게 선택하는 것이 가장 중요하겠죠.^^ 본격적으로 작업을 진행합니다. 폴스타4는 사이드미러 디자인부터 일반적인 차량들과 조금 다른 모습을 가지고 있습니다. 외부에서 보았을 때는 심플하지만 막상 커버를 분리해 보면 내부 구조가 생각보다 복잡합니다. 방향지시등과 카메라, 각종 배선과 고정 구조물이 좁은 공간 안에 자리하고 있습니다. 탈거 과정에서 어느 부분이 고정되어 있는지, 어떤 방향으로 분리해야 하는지 모르고 무리하게 힘을 가하게 되면 약 30분 정도 소요되었습니다. 30분이라는 작업 시간만 보면",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTU4/MDAxNzk3OTg4NTg3MTcy.DEnWfrT_VBXNZFPGbyItDv9q4RTs2UPNkdsZN7QXLDIg.-ryX4wSahOLjoN-lDhKjjSO0tsgdgwcHxYJu6XyL7Pwg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTMw/MDAxNzk3OTg4NzAzNjI4.kWv7053ZoyeiMweAkd0wlbvHm0se28jaQ5J9j3SbmGwg.ZOMWCBkaawMCtChNuGEKyRuUX-vizfxyJYMXq5u3j8Yg.JPEG/01_%ED%8F%B4%EC%8A%A4%ED%83%804%EC%A0%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMjUy/MDAxNzk3OTg4NzEzMTY3.C9TYu5q4L5v3nd2Hs5IHYjMlaan0c9x0ZjPNNIjQfYUg.u6ujaMDIt1Bk9DqXPBqToO8Q8zoeSL3jISxuLiJuYWYg.JPEG/02_%EC%BB%A4%EB%B2%84%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMjcy/MDAxNzk3OTg4NzIzMTcw.n1A5_9m89pisLALGsQUQY9SyXV8bHidDVs2Mo84QKMkg.pWIVKPgzZC6doyLCXOfkD8GhUkrVD2ZBJyYqvPH2BiIg.JPEG/03_%EB%AF%B8%EB%9F%AC%EB%82%B4%EB%B6%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTE5/MDAxNzk3OTg4NzMxNjg5.DRaSIIFmfDMPaLxxbobeyRoUIgbaeOjJOnpu1TUFH00g.neoYCfDfRn9zw7ExFLq6tJNMBHsT-vqM8ZYp7PS1PGUg.JPEG/04_%EB%B0%B0%EC%84%A0%EA%B3%BC%EC%BB%A4%EB%84%A5%ED%84%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTMw/MDAxNzk3OTg4NzM4MzAz.X8DaBhCQAxYw1c4ihME4be-XU97ZNncZLJC-BrWGyo4g.D_mia2RfCNWWMLfLKcxux1K5sYOpeMkypWPzTWo-9LMg.JPEG/05_%ED%8F%B4%EC%8A%A4%ED%83%804%ED%9B%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTU4/MDAxNzk3OTg4NTc0NjA2.RBOBVL0HgwXphCHF8YEV1ryjuvWM9nvb0uqiNKZ-z4Ag.XTdXxDulkDayAMGRbboBicdFaNBeUUJDZ-ZGAwMr_B4g.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTU4/MDAxNzk3OTg4NTg3MTcy.DEnWfrT_VBXNZFPGbyItDv9q4RTs2UPNkdsZN7QXLDIg.-ryX4wSahOLjoN-lDhKjjSO0tsgdgwcHxYJu6XyL7Pwg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "^^"
+      },
+      {
+        "type": "text",
+        "text": "일산 덕이동에 위치한"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 전문점"
+      },
+      {
+        "type": "text",
+        "text": "자동차에 적용되는 편의 기능들은"
+      },
+      {
+        "type": "text",
+        "text": "대부분 운전자의 편의를 위해 만들어지지만"
+      },
+      {
+        "type": "text",
+        "text": "모든 운전자에게 편리한 것은 아닌 것 같습니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘 소개해 드릴 작업 역시"
+      },
+      {
+        "type": "text",
+        "text": "누군가에게는 꼭 필요한 기능이지만"
+      },
+      {
+        "type": "text",
+        "text": "다른 누군가에게는 오히려 불편하게 느껴지는"
+      },
+      {
+        "type": "text",
+        "text": "기능 중 하나인데요."
+      },
+      {
+        "type": "text",
+        "text": "바로 사이드미러 오토디밍 기능입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTMw/MDAxNzk3OTg4NzAzNjI4.kWv7053ZoyeiMweAkd0wlbvHm0se28jaQ5J9j3SbmGwg.ZOMWCBkaawMCtChNuGEKyRuUX-vizfxyJYMXq5u3j8Yg.JPEG/01_%ED%8F%B4%EC%8A%A4%ED%83%804%EC%A0%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번에 방문해 주신 차량은"
+      },
+      {
+        "type": "text",
+        "text": "폴스타4(POLESTAR 4)입니다."
+      },
+      {
+        "type": "text",
+        "text": "개인적으로도 독특한 디자인과"
+      },
+      {
+        "type": "text",
+        "text": "깔끔한 실내외 구성이 인상적인 차량인데요."
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리에서도 그동안"
+      },
+      {
+        "type": "text",
+        "text": "폴스타4 차량의 블랙박스 및 보조배터리 장착,"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 디밍 제거 등"
+      },
+      {
+        "type": "text",
+        "text": "다양한 전장 작업을 진행해 왔습니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘은 그중에서도"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 디밍 제거 작업을"
+      },
+      {
+        "type": "text",
+        "text": "소개해 드리겠습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 차량 : 폴스타4"
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 내용 : 사이드미러 오토디밍 제거"
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 시간 : 약 30분"
+      },
+      {
+        "type": "text",
+        "text": "■ 추후 순정 상태로 흔적 없이 복구 가능"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 오토디밍이란?"
+      },
+      {
+        "type": "text",
+        "text": "야간 운전 중 뒤따라오는 차량의"
+      },
+      {
+        "type": "text",
+        "text": "헤드라이트 때문에 눈이 부셨던 경험,"
+      },
+      {
+        "type": "text",
+        "text": "한 번쯤은 있으실 겁니다."
+      },
+      {
+        "type": "text",
+        "text": "오토디밍은 이러한 눈부심을 줄여주기 위해"
+      },
+      {
+        "type": "text",
+        "text": "미러의 반사율을 자동으로 조절해 주는 기능입니다."
+      },
+      {
+        "type": "text",
+        "text": "뒤에서 강한 빛이 들어오면"
+      },
+      {
+        "type": "text",
+        "text": "거울이 어두워지면서"
+      },
+      {
+        "type": "text",
+        "text": "운전자의 눈부심을 줄여주는 것이죠."
+      },
+      {
+        "type": "text",
+        "text": "분명 좋은 기능입니다."
+      },
+      {
+        "type": "text",
+        "text": "그런데 왜 비용을 들여가면서"
+      },
+      {
+        "type": "text",
+        "text": "이 기능을 제거하는 걸까요?"
+      },
+      {
+        "type": "text",
+        "text": "평소 야간 운행이 많으시거나"
+      },
+      {
+        "type": "text",
+        "text": "측면 유리에 썬팅이 되어 있는 경우,"
+      },
+      {
+        "type": "text",
+        "text": "디밍 기능까지 작동하게 되면"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러가 생각보다 어둡게 느껴질 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "특히 주변 조명이 부족한 골목길이나"
+      },
+      {
+        "type": "text",
+        "text": "어두운 지하주차장에서 주차할 때,"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러를 통해 주변을 확인하는 것이"
+      },
+      {
+        "type": "text",
+        "text": "답답하게 느껴지는 분들도 계십니다."
+      },
+      {
+        "type": "text",
+        "text": "운전자의 시력이나 운전 습관,"
+      },
+      {
+        "type": "text",
+        "text": "썬팅 농도와 주행 환경에 따라서도"
+      },
+      {
+        "type": "text",
+        "text": "체감하는 정도는 달라질 수 있고요."
+      },
+      {
+        "type": "text",
+        "text": "결국 본인의 운전 환경에 맞게"
+      },
+      {
+        "type": "text",
+        "text": "선택하는 것이 가장 중요하겠죠.^^"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMjUy/MDAxNzk3OTg4NzEzMTY3.C9TYu5q4L5v3nd2Hs5IHYjMlaan0c9x0ZjPNNIjQfYUg.u6ujaMDIt1Bk9DqXPBqToO8Q8zoeSL3jISxuLiJuYWYg.JPEG/02_%EC%BB%A4%EB%B2%84%ED%83%88%EA%B1%B0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "본격적으로 작업을 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "폴스타4는 사이드미러 디자인부터"
+      },
+      {
+        "type": "text",
+        "text": "일반적인 차량들과 조금 다른 모습을"
+      },
+      {
+        "type": "text",
+        "text": "가지고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "외부에서 보았을 때는 심플하지만"
+      },
+      {
+        "type": "text",
+        "text": "막상 커버를 분리해 보면"
+      },
+      {
+        "type": "text",
+        "text": "내부 구조가 생각보다 복잡합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMjcy/MDAxNzk3OTg4NzIzMTcw.n1A5_9m89pisLALGsQUQY9SyXV8bHidDVs2Mo84QKMkg.pWIVKPgzZC6doyLCXOfkD8GhUkrVD2ZBJyYqvPH2BiIg.JPEG/03_%EB%AF%B8%EB%9F%AC%EB%82%B4%EB%B6%80.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "방향지시등과 카메라,"
+      },
+      {
+        "type": "text",
+        "text": "각종 배선과 고정 구조물이"
+      },
+      {
+        "type": "text",
+        "text": "좁은 공간 안에 자리하고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "탈거 과정에서 어느 부분이 고정되어 있는지,"
+      },
+      {
+        "type": "text",
+        "text": "어떤 방향으로 분리해야 하는지 모르고"
+      },
+      {
+        "type": "text",
+        "text": "무리하게 힘을 가하게 되면"
+      },
+      {
+        "type": "text",
+        "text": "고정핀이나 커버가 손상될 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "특히 수입 차량의 경우"
+      },
+      {
+        "type": "text",
+        "text": "작은 부품 하나의 손상으로도"
+      },
+      {
+        "type": "text",
+        "text": "예상하지 못한 비용과 시간이"
+      },
+      {
+        "type": "text",
+        "text": "발생할 수 있기 때문에 더욱 신중해야 합니다."
+      },
+      {
+        "type": "text",
+        "text": "이런 작업일수록"
+      },
+      {
+        "type": "text",
+        "text": "해당 차량을 직접 작업해 본 경험이 중요합니다."
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리에서는"
+      },
+      {
+        "type": "text",
+        "text": "다양한 차종의 사이드미러 수리와"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 작업을 진행하면서 쌓아온 경험을"
+      },
+      {
+        "type": "text",
+        "text": "바탕으로 작업하고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "폴스타4 역시 실제 작업 경험을 통해"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러의 구조와 탈거 방법,"
+      },
+      {
+        "type": "text",
+        "text": "내부 배선의 위치 등을 파악하고 있어"
+      },
+      {
+        "type": "text",
+        "text": "불필요한 분해를 줄이면서"
+      },
+      {
+        "type": "text",
+        "text": "필요한 부분을 작업할 수 있습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTE5/MDAxNzk3OTg4NzMxNjg5.DRaSIIFmfDMPaLxxbobeyRoUIgbaeOjJOnpu1TUFH00g.neoYCfDfRn9zw7ExFLq6tJNMBHsT-vqM8ZYp7PS1PGUg.JPEG/04_%EB%B0%B0%EC%84%A0%EA%B3%BC%EC%BB%A4%EB%84%A5%ED%84%B0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "그리고 이번 디밍 제거 작업에서"
+      },
+      {
+        "type": "text",
+        "text": "꼭 말씀드리고 싶은 부분이 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "디밍을 제거하면"
+      },
+      {
+        "type": "text",
+        "text": "나중에 다시 사용할 수 없을까요?"
+      },
+      {
+        "type": "text",
+        "text": "그렇지 않습니다.^^"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리에서 진행하는"
+      },
+      {
+        "type": "text",
+        "text": "폴스타4 사이드미러 디밍 제거 작업은"
+      },
+      {
+        "type": "text",
+        "text": "추후 원하실 경우"
+      },
+      {
+        "type": "text",
+        "text": "작업 흔적 없이 순정 상태로"
+      },
+      {
+        "type": "text",
+        "text": "다시 복구가 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "지금은 사이드미러가 어둡게 느껴져"
+      },
+      {
+        "type": "text",
+        "text": "디밍 기능을 사용하고 싶지 않더라도"
+      },
+      {
+        "type": "text",
+        "text": "추후 썬팅을 변경하거나"
+      },
+      {
+        "type": "text",
+        "text": "운전 환경이 달라지면서"
+      },
+      {
+        "type": "text",
+        "text": "다시 디밍 기능이 필요해질 수도 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "차량을 판매하거나"
+      },
+      {
+        "type": "text",
+        "text": "가족에게 차량을 넘겨주게 되는 경우에도"
+      },
+      {
+        "type": "text",
+        "text": "순정 상태로 되돌리고 싶으실 수 있고요."
+      },
+      {
+        "type": "text",
+        "text": "처음 작업할 때부터"
+      },
+      {
+        "type": "text",
+        "text": "이러한 상황까지 고려해서 진행하는 것이"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리가 중요하게 생각하는 부분입니다."
+      },
+      {
+        "type": "text",
+        "text": "디밍 기능을 해제하는 것만큼이나"
+      },
+      {
+        "type": "text",
+        "text": "기존 부품을 어떻게 다루는지,"
+      },
+      {
+        "type": "text",
+        "text": "내부 배선을 어떻게 정리하는지,"
+      },
+      {
+        "type": "text",
+        "text": "다시 조립했을 때 외관에 흔적이 남지 않는지도"
+      },
+      {
+        "type": "text",
+        "text": "중요하기 때문입니다."
+      },
+      {
+        "type": "text",
+        "text": "작업이 끝나고 나면"
+      },
+      {
+        "type": "text",
+        "text": "외부에서는 보이지 않는 부분이지만"
+      },
+      {
+        "type": "text",
+        "text": "오히려 이런 곳에서 작업자의 경험과"
+      },
+      {
+        "type": "text",
+        "text": "숙련도에 따른 차이가 나타납니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTMw/MDAxNzk3OTg4NzM4MzAz.X8DaBhCQAxYw1c4ihME4be-XU97ZNncZLJC-BrWGyo4g.D_mia2RfCNWWMLfLKcxux1K5sYOpeMkypWPzTWo-9LMg.JPEG/05_%ED%8F%B4%EC%8A%A4%ED%83%804%ED%9B%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번 폴스타4 사이드미러 디밍 제거는"
+      },
+      {
+        "type": "text",
+        "text": "약 30분 정도 소요되었습니다."
+      },
+      {
+        "type": "text",
+        "text": "30분이라는 작업 시간만 보면"
+      },
+      {
+        "type": "text",
+        "text": "간단한 작업이라고 생각하실 수도 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "하지만 차량의 구조를 이해하고"
+      },
+      {
+        "type": "text",
+        "text": "어디를 어떻게 분리해야 하는지,"
+      },
+      {
+        "type": "text",
+        "text": "어떤 부분을 주의해야 하는지 알고 있어야"
+      },
+      {
+        "type": "text",
+        "text": "가능한 작업이기도 합니다."
+      },
+      {
+        "type": "text",
+        "text": "폴스타4를 운행하시면서"
+      },
+      {
+        "type": "text",
+        "text": "✔ 야간에 사이드미러가 너무 어둡게 느껴지시는 분"
+      },
+      {
+        "type": "text",
+        "text": "✔ 지하주차장에서 주차할 때 불편하신 분"
+      },
+      {
+        "type": "text",
+        "text": "✔ 사이드미러의 자동 디밍 기능을"
+      },
+      {
+        "type": "text",
+        "text": "사용하고 싶지 않으신 분"
+      },
+      {
+        "type": "text",
+        "text": "✔ 추후 순정 복구 여부 때문에 고민하시는 분"
+      },
+      {
+        "type": "text",
+        "text": "이라면 언제든지 상담받아 보세요."
+      },
+      {
+        "type": "text",
+        "text": "다만 디밍 기능을 해제하면"
+      },
+      {
+        "type": "text",
+        "text": "뒤 차량의 헤드라이트에 의한 눈부심이"
+      },
+      {
+        "type": "text",
+        "text": "기존보다 크게 느껴질 수 있으므로"
+      },
+      {
+        "type": "text",
+        "text": "평소 운전 환경을 고려해 결정하시는 것이 좋습니다."
+      },
+      {
+        "type": "text",
+        "text": "일산 덕이동 12볼트스토리에서는"
+      },
+      {
+        "type": "text",
+        "text": "국산차와 수입차의 사이드미러 수리부터"
+      },
+      {
+        "type": "text",
+        "text": "블랙박스, 보조배터리, 순정 옵션 및"
+      },
+      {
+        "type": "text",
+        "text": "각종 자동차 전장 작업을 진행하고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "폴스타4 디밍 제거 작업 역시"
+      },
+      {
+        "type": "text",
+        "text": "차량에 대한 이해와 실제 시공 경험을 바탕으로"
+      },
+      {
+        "type": "text",
+        "text": "꼼꼼하게 작업해 드리겠습니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘도 믿고 방문해 주셔서 감사합니다."
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리였습니다.^^"
+      },
+      {
+        "type": "text",
+        "text": "12V STORY"
+      },
+      {
+        "type": "text",
+        "text": "일산 12볼트스토리 | 예약 · 상담"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리와 장착은 예약제로 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착"
+      },
+      {
+        "type": "text",
+        "text": "01 네이버 방문 예약"
+      },
+      {
+        "type": "text",
+        "text": "예약 카드에서 날짜와 시간을 선택해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "02 카카오톡 1:1 상담"
+      },
+      {
+        "type": "text",
+        "text": "수리 가능 여부나 부품이 궁금할 때"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "수리 문의 | 증상이 보이는 사진이나 짧은 영상"
+      },
+      {
+        "type": "text",
+        "text": "장착 문의 | 제품 모델명과 장착할 위치 사진"
+      },
+      {
+        "type": "text",
+        "text": "03 전화 상담 · 매장 안내"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리 홈페이지 ↗"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjNfMTU4/MDAxNzk3OTg4NTc0NjA2.RBOBVL0HgwXphCHF8YEV1ryjuvWM9nvb0uqiNKZ-z4Ag.XTdXxDulkDayAMGRbboBicdFaNBeUUJDZ-ZGAwMr_B4g.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224527593590?fromRss=true&trackingCode=rss",
+    "tags": [
+      "폴스타4",
+      "사이드미러",
+      "폴스타4,폴스타4디밍제거,폴스타4사이드미러,폴스타4사이드미러디밍제거,폴스타4오토디밍,폴스타디밍제거,사이드미러디밍제거,오토디밍해제,사이드미러어두움,폴스타4튜닝,폴스타4순정복구,폴스타4전장작업,폴스타4동호회,일산폴스타,고양시폴스타,파주폴스타,김포폴스타,일산자동차전장,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224526640973",
     "date": "2026-12-22",
@@ -13337,32 +14011,6 @@ window.WORKS_DATA = [
     "blog": "https://blog.naver.com/uh2816/224477737136?fromRss=true&trackingCode=rss",
     "tags": [
       "니로",
-      "전장수리"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224476588675",
-    "date": "2026-11-14",
-    "category": "전장수리",
-    "car": "일산 파주 운정 김포 고양시 / 주행",
-    "title": "일산 파주 운정 김포 고양시 / 주행중 락프리 DMB락해제 / 올뉴쏘렌토 UM 주행중 동영상",
-    "summary": "2017.11.14. 9년 전 오늘 안녕하세요 12볼트스토리 입니다 이번 포스팅을 #올뉴쏘렌토 #UM #순정네비게이션 #DMB 락프리 작업입니다 작업을 위해 입고된 올뉴쏘렌토 UM 차량입니다 작업전 순정 네비게이션 DMB화면 이구요 기어 포지션은 \"D\" 입니다…",
-    "description": "2017.11.14. 9년 전 오늘 안녕하세요 12볼트스토리 입니다 이번 포스팅을 #올뉴쏘렌토 #UM #순정네비게이션 #DMB 락프리 작업입니다 작업을 위해 입고된 올뉴쏘렌토 UM 차량입니다 작업전 순정 네비게이션 DMB화면 이구요 기어 포지션은 \"D\" 입니다 문구 보이시나요??? 작업이 끝나고 좌측은 스위치 온 상태이구요 우측은 스위치 오프 상... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "불량 증상 재현 후 원인 구간 확인",
-      "필요 부품 또는 회로를 부분수리",
-      "조립 후 기능을 반복 테스트해 마무리"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxNzExMTRfMTE2/MDAxNTEwNjY1NzE2NzUw.ZOBUS07tDMzxViVaR1jF90TpAdGwLXTs9RAIP5F4Xu4g.9YwdNr1uwpVlVZ737jY-KF5PpaCwf0BIxKgXqBKqnqYg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "일산 파주 운정 김포 고양시 / 주행 · 일산 파주 운정 김포 고양시 / 주행중 락프리 DMB락해제 / 올뉴쏘렌토 UM 주행중 동영상 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224476588675?fromRss=true&trackingCode=rss",
-    "tags": [
-      "일산 파주 운정 김포 고양시 / 주행",
       "전장수리"
     ],
     "source": "naver"
