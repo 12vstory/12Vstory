@@ -1,6 +1,1804 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-24 10:57", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-24 17:54", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224529394210",
+    "date": "2026-12-24",
+    "category": "순정옵션",
+    "car": "제네시스 BH",
+    "title": "제네시스 BH330에도 어라운드뷰가 될까요? 모터스밸류 7870 안드로이드 올인원 장착",
+    "summary": "일산 덕이동에 위치한 ^^ 오늘 소개해 드릴 차량은 제네시스 BH330입니다. 출시된 지 제법 오랜 시간이 지났지만 지금도 도로에서 어렵지 않게 볼 수 있는 제네시스 1세대 모델인데요. 차량의 승차감이나 주행 성능에는 어라운드뷰 전용 카메라를 장착했습니다. 하단의 공조기 버튼도 그대로 유지됩니다. 이번 차량의 전체 작업 시간은 수리 문의 | 증상이 보이는 사진이나 짧은 영상",
+    "description": "일산 덕이동에 위치한 ^^ 오늘 소개해 드릴 차량은 제네시스 BH330입니다. 출시된 지 제법 오랜 시간이 지났지만 지금도 도로에서 어렵지 않게 볼 수 있는 제네시스 1세대 모델인데요. 차량의 승차감이나 주행 성능에는 만족하면서 운행하고 계시더라도 순정 내비게이션이나 각종 편의 기능에서는 아쉬움을 느끼실 수밖에 없습니다. 특히 요즘 차량에 기본적으로 적용되는 다양한 멀티미디어 기능과 주차에 도움을 주는 어라운드뷰 같은 옵션은 한번 사용해 보면 상당히 편리하죠. 그래서 이번 차량은 안드로이드 올인원과 360도 어라운드뷰를 함께 장착해 드렸습니다. 이번 제네시스 BH 차량에 장착할 제품은 모터스밸류 7870입니다. ■ 작업 차량 제네시스 BH330 ■ 장착 제품 모터스밸류 7870 안드로이드 올인원 ■ 제품 사양 메모리 8GB / 저장공간 128GB ■ 추가 작업 360도 3D 어라운드뷰 패키지 ■ 작업 시간 1일 먼저 작업 전 실내 모습입니다. 기존 순정 모니터가 장착되어 있고 대시보드 위에는 별도의 모니터와 스마트폰 거치대가 설치되어 있었습니다. 순정 내비게이션이 오래되면서 이렇게 별도의 기기를 추가해 사용하시는 분들이 상당히 많습니다. 기능은 필요하고 기존 순정 시스템만으로는 사용에 한계가 있다 보니 하나둘씩 추가하게 되는 거죠. 그러다 보면 대시보드 위에 여러 가지 기기가 자리 잡게 되고 전원선까지 외부로 노출되면서 실내가 조금 복잡해지기도 합니다. 후진 기어를 넣었을 때의 순정 모니터 화면입니다. 주차 가이드라인은 표시되고 있지만 정작 중요한 차량 뒤쪽 영상은 나오지 않고 있는 상태입니다. 평소 후방카메라를 사용하시던 분이라면 이렇게 화면이 나오지 않을 때 얼마나 불편한지 잘 아실 겁니다. 특히 제네시스 BH처럼 차체가 큰 차량은 주차할 때 뒤쪽뿐만 아니라 앞 범퍼와 양쪽 측면의 거리도 신경이 많이 쓰이죠. 기존에 장착되어 있던 전방카메라와 후방카메라입니다. 전방카메라는 라디에이터 그릴 중앙에, 후방카메라는 트렁크 가니쉬 하단에 위치하고 있습니다. 이번 작업은 안드로이드 올인원에 어라운드뷰 패키지를 함께 구성하기 때문에 전방과 후방은 물론 양쪽 측면까지 총 4개의 카메라를 이용하게 됩니다. 사이드미러 하단의 기존 모습도 미리 확인해 보겠습니다. 보시는 것처럼 양쪽 모두 카메라가 장착되어 있지 않습니다. 최대한 유지할 수 있도록 하단의 공조기 버튼도 그대로 유지됩니다. 이번 차량의 전체 작업 시간은",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTU2/MDAxNzk4MDkyODE3NDA0.QrMLoC6eQv9uW-2EvOEebR1oJqmLAH22PScfbfeayVog.Oa_wRciAhuaSVONmxR5rpCHYzxeTkMlmZSS8abcKYdEg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjIg/MDAxNzk4MDkyODI2ODEz.9brasVaFLlODuy-WqTt9udTbneMPN3Nq00avTkDNDWkg.Q56qNlbq8ELBQPPFg7jumoO1PftfjDrkIuaBmQ7R3S0g.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjg4/MDAxNzk4MDkyODM4MTk0.5p_dhyWBQZx5baDux_Ez34qLPF1KcKrubKqoTEr-uywg.aYvKMx5PscJT5Ezi0TB3Kuez7brUl6uqw2mniD1rnpsg.JPEG/02_%EA%B8%B0%EC%A1%B4%EC%8B%A4%EB%82%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTI5/MDAxNzk4MDkyODQ1Mjc4.bLy2cbe6HQIcrd-QTydVXt6glDD4m9SFLtc5mjL1Wewg.V8hFrOZF0V2h2kCxAn7oebbGzBBKX9a1vpEe5uHeKqYg.JPEG/03_%EA%B8%B0%EC%A1%B4%ED%9B%84%EC%A7%84%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNyAg/MDAxNzk4MDkyODg0Mzg0.7RN0zaYCuh-oN1V2KbEj5Euda2cft5WIgdMGJDCdwP4g.9bGBZQtNVr1V47bD11EOm1kISYbJy2CnDFnMY0-32Vcg.JPEG/04_%EA%B8%B0%EC%A1%B4%EC%A0%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNzEg/MDAxNzk4MDkyODg0NDE0.RiYBuJ5A5GuYwHhMDaUv4SAmWtGrRqVYJg5Ew6b8G6Ig.ttQKfr5UPmJ4i9NdP-naWChItg28uY9tFISa26t1Uvcg.JPEG/05_%EA%B8%B0%EC%A1%B4%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTQz/MDAxNzk4MDkyODk1MTA2.6rIYodCLeogtq0pIXs30-Y349OtGb5lvWGORA-wbh68g.9J_307Mw70cTAHgNRi81UcJdga-1J5z4M4-QgtsIhUIg.JPEG/06_%EC%A2%8C%EC%B8%A1%EC%9E%A5%EC%B0%A9%EC%A0%84.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjk2/MDAxNzk4MDkyODk1MTEw.0GQXvNCoVWqpv_BOherEp2StTAvbNdS0JUiME4HMYfgg.tYGgTcUO55QJcUWbJ5HOJxR8Z1C321LUt7c7oKxCi7Eg.JPEG/07_%EC%9A%B0%EC%B8%A1%EC%9E%A5%EC%B0%A9%EC%A0%84.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjkx/MDAxNzk4MDkyOTA0MDc2.hGHcH-8NGKUfXuBZWjWA_9OVtnS075HZa2s6ujPenCwg.2iT15lTlJZthAoU18GNDcJNvelIMf3U3u8SPnmWuLywg.JPEG/08_%EC%A0%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTA4/MDAxNzk4MDkyOTEwMjM0.KkRh9s7t_a0W-w1Y6_a8SPlfbYl2D6X6mWTUOUABc2cg.rjegtm9W6hrXeqfsBdC-3tzODUwInq5qEZVVS9SVAs8g.JPEG/09_%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNDQg/MDAxNzk4MDkyOTQ5NjAx.0P4IX0qPMN6PuBDL6bwHmYTf8Jg6bbtRbQQUGmEO48Ag.bbkpZmX0Nu0h8_tWKXgjzWty91xlaQI6eixLqFIDZI0g.JPEG/10_%EC%A2%8C%EC%B8%A1%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTg3/MDAxNzk4MDkyOTQ5NjAy.ZK_CmnbuMgA09RRL2GwPfORBK_XzbQfH0O70o74jjLUg.nrjGbbS_TSCQxZKKhsYSfqG3EeHOruWnUF2jw6eBzacg.JPEG/11_%EC%9A%B0%EC%B8%A1%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjA5/MDAxNzk4MDkyOTU2MjY2.fSr1R_VEQUCs-Zv9zAQa9kPv9fFrNS4aWN5VN0I65aIg.ru8SA0Ius3OV8QU6JggESciPW3Lyo6G4rVmWOyEoTQgg.JPEG/12_%EC%98%AC%EC%9D%B8%EC%9B%90%EC%95%B1%EB%AA%A9%EB%A1%9D.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTA2/MDAxNzk4MDkzMDI1OTI4.szjGAipC-iznDVPZ2tOm-xohb8tjRo5Wu8s9TmUS9TAg.asBByLHQn-6AF6cVDZPvewisclr1n-AC2HQjuUFAtakg.JPEG/13_%EA%B3%B5%EC%A1%B0%EC%A0%95%EB%B3%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjMg/MDAxNzk4MDkzMDMxMjMx.g_7QQJxatl4gQB976_IG83cq5mi_8wHE5d5aTwEgicUg.MJSVe8lc7JBw2Ppcg1ERvVDPO8rgyfapJV-VxuT17Log.JPEG/14_%EB%AC%B4%EC%84%A0%EC%97%B0%EA%B2%B0.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "text",
+        "text": "일산 덕이동에 위치한"
+      },
+      {
+        "type": "text",
+        "text": "^^"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTU2/MDAxNzk4MDkyODE3NDA0.QrMLoC6eQv9uW-2EvOEebR1oJqmLAH22PScfbfeayVog.Oa_wRciAhuaSVONmxR5rpCHYzxeTkMlmZSS8abcKYdEg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "오늘 소개해 드릴 차량은"
+      },
+      {
+        "type": "text",
+        "text": "제네시스 BH330입니다."
+      },
+      {
+        "type": "text",
+        "text": "출시된 지 제법 오랜 시간이 지났지만"
+      },
+      {
+        "type": "text",
+        "text": "지금도 도로에서 어렵지 않게 볼 수 있는"
+      },
+      {
+        "type": "text",
+        "text": "제네시스 1세대 모델인데요."
+      },
+      {
+        "type": "text",
+        "text": "차량의 승차감이나 주행 성능에는"
+      },
+      {
+        "type": "text",
+        "text": "만족하면서 운행하고 계시더라도"
+      },
+      {
+        "type": "text",
+        "text": "순정 내비게이션이나 각종 편의 기능에서는"
+      },
+      {
+        "type": "text",
+        "text": "아쉬움을 느끼실 수밖에 없습니다."
+      },
+      {
+        "type": "text",
+        "text": "특히 요즘 차량에 기본적으로 적용되는"
+      },
+      {
+        "type": "text",
+        "text": "다양한 멀티미디어 기능과"
+      },
+      {
+        "type": "text",
+        "text": "주차에 도움을 주는 어라운드뷰 같은 옵션은"
+      },
+      {
+        "type": "text",
+        "text": "한번 사용해 보면 상당히 편리하죠."
+      },
+      {
+        "type": "text",
+        "text": "그래서 이번 차량은 안드로이드 올인원과"
+      },
+      {
+        "type": "text",
+        "text": "360도 어라운드뷰를 함께 장착해 드렸습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjIg/MDAxNzk4MDkyODI2ODEz.9brasVaFLlODuy-WqTt9udTbneMPN3Nq00avTkDNDWkg.Q56qNlbq8ELBQPPFg7jumoO1PftfjDrkIuaBmQ7R3S0g.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번 제네시스 BH 차량에"
+      },
+      {
+        "type": "text",
+        "text": "장착할 제품은 모터스밸류 7870입니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 차량"
+      },
+      {
+        "type": "text",
+        "text": "제네시스 BH330"
+      },
+      {
+        "type": "text",
+        "text": "■ 장착 제품"
+      },
+      {
+        "type": "text",
+        "text": "모터스밸류 7870 안드로이드 올인원"
+      },
+      {
+        "type": "text",
+        "text": "■ 제품 사양"
+      },
+      {
+        "type": "text",
+        "text": "메모리 8GB / 저장공간 128GB"
+      },
+      {
+        "type": "text",
+        "text": "■ 추가 작업"
+      },
+      {
+        "type": "text",
+        "text": "360도 3D 어라운드뷰 패키지"
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 시간"
+      },
+      {
+        "type": "text",
+        "text": "1일"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjg4/MDAxNzk4MDkyODM4MTk0.5p_dhyWBQZx5baDux_Ez34qLPF1KcKrubKqoTEr-uywg.aYvKMx5PscJT5Ezi0TB3Kuez7brUl6uqw2mniD1rnpsg.JPEG/02_%EA%B8%B0%EC%A1%B4%EC%8B%A4%EB%82%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "먼저 작업 전 실내 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 순정 모니터가 장착되어 있고"
+      },
+      {
+        "type": "text",
+        "text": "대시보드 위에는 별도의 모니터와"
+      },
+      {
+        "type": "text",
+        "text": "스마트폰 거치대가 설치되어 있었습니다."
+      },
+      {
+        "type": "text",
+        "text": "순정 내비게이션이 오래되면서"
+      },
+      {
+        "type": "text",
+        "text": "이렇게 별도의 기기를 추가해"
+      },
+      {
+        "type": "text",
+        "text": "사용하시는 분들이 상당히 많습니다."
+      },
+      {
+        "type": "text",
+        "text": "기능은 필요하고 기존 순정 시스템만으로는"
+      },
+      {
+        "type": "text",
+        "text": "사용에 한계가 있다 보니"
+      },
+      {
+        "type": "text",
+        "text": "하나둘씩 추가하게 되는 거죠."
+      },
+      {
+        "type": "text",
+        "text": "그러다 보면 대시보드 위에"
+      },
+      {
+        "type": "text",
+        "text": "여러 가지 기기가 자리 잡게 되고"
+      },
+      {
+        "type": "text",
+        "text": "전원선까지 외부로 노출되면서"
+      },
+      {
+        "type": "text",
+        "text": "실내가 조금 복잡해지기도 합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTI5/MDAxNzk4MDkyODQ1Mjc4.bLy2cbe6HQIcrd-QTydVXt6glDD4m9SFLtc5mjL1Wewg.V8hFrOZF0V2h2kCxAn7oebbGzBBKX9a1vpEe5uHeKqYg.JPEG/03_%EA%B8%B0%EC%A1%B4%ED%9B%84%EC%A7%84%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "후진 기어를 넣었을 때의"
+      },
+      {
+        "type": "text",
+        "text": "순정 모니터 화면입니다."
+      },
+      {
+        "type": "text",
+        "text": "주차 가이드라인은 표시되고 있지만"
+      },
+      {
+        "type": "text",
+        "text": "정작 중요한 차량 뒤쪽 영상은"
+      },
+      {
+        "type": "text",
+        "text": "나오지 않고 있는 상태입니다."
+      },
+      {
+        "type": "text",
+        "text": "평소 후방카메라를 사용하시던 분이라면"
+      },
+      {
+        "type": "text",
+        "text": "이렇게 화면이 나오지 않을 때"
+      },
+      {
+        "type": "text",
+        "text": "얼마나 불편한지 잘 아실 겁니다."
+      },
+      {
+        "type": "text",
+        "text": "특히 제네시스 BH처럼 차체가 큰 차량은"
+      },
+      {
+        "type": "text",
+        "text": "주차할 때 뒤쪽뿐만 아니라"
+      },
+      {
+        "type": "text",
+        "text": "앞 범퍼와 양쪽 측면의 거리도"
+      },
+      {
+        "type": "text",
+        "text": "신경이 많이 쓰이죠."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNyAg/MDAxNzk4MDkyODg0Mzg0.7RN0zaYCuh-oN1V2KbEj5Euda2cft5WIgdMGJDCdwP4g.9bGBZQtNVr1V47bD11EOm1kISYbJy2CnDFnMY0-32Vcg.JPEG/04_%EA%B8%B0%EC%A1%B4%EC%A0%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNzEg/MDAxNzk4MDkyODg0NDE0.RiYBuJ5A5GuYwHhMDaUv4SAmWtGrRqVYJg5Ew6b8G6Ig.ttQKfr5UPmJ4i9NdP-naWChItg28uY9tFISa26t1Uvcg.JPEG/05_%EA%B8%B0%EC%A1%B4%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "기존에 장착되어 있던"
+      },
+      {
+        "type": "text",
+        "text": "전방카메라와 후방카메라입니다."
+      },
+      {
+        "type": "text",
+        "text": "전방카메라는 라디에이터 그릴 중앙에,"
+      },
+      {
+        "type": "text",
+        "text": "후방카메라는 트렁크 가니쉬 하단에"
+      },
+      {
+        "type": "text",
+        "text": "위치하고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 작업은 안드로이드 올인원에"
+      },
+      {
+        "type": "text",
+        "text": "어라운드뷰 패키지를 함께 구성하기 때문에"
+      },
+      {
+        "type": "text",
+        "text": "전방과 후방은 물론 양쪽 측면까지"
+      },
+      {
+        "type": "text",
+        "text": "총 4개의 카메라를 이용하게 됩니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTQz/MDAxNzk4MDkyODk1MTA2.6rIYodCLeogtq0pIXs30-Y349OtGb5lvWGORA-wbh68g.9J_307Mw70cTAHgNRi81UcJdga-1J5z4M4-QgtsIhUIg.JPEG/06_%EC%A2%8C%EC%B8%A1%EC%9E%A5%EC%B0%A9%EC%A0%84.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjk2/MDAxNzk4MDkyODk1MTEw.0GQXvNCoVWqpv_BOherEp2StTAvbNdS0JUiME4HMYfgg.tYGgTcUO55QJcUWbJ5HOJxR8Z1C321LUt7c7oKxCi7Eg.JPEG/07_%EC%9A%B0%EC%B8%A1%EC%9E%A5%EC%B0%A9%EC%A0%84.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 하단의 기존 모습도"
+      },
+      {
+        "type": "text",
+        "text": "미리 확인해 보겠습니다."
+      },
+      {
+        "type": "text",
+        "text": "보시는 것처럼 양쪽 모두"
+      },
+      {
+        "type": "text",
+        "text": "카메라가 장착되어 있지 않습니다."
+      },
+      {
+        "type": "text",
+        "text": "어라운드뷰 작업에서"
+      },
+      {
+        "type": "text",
+        "text": "손이 많이 가는 부분 중 하나가"
+      },
+      {
+        "type": "text",
+        "text": "바로 이 사이드미러 작업입니다."
+      },
+      {
+        "type": "text",
+        "text": "좌우 카메라의 장착 위치와 각도에 따라"
+      },
+      {
+        "type": "text",
+        "text": "화면에 보이는 범위가 달라지기 때문에"
+      },
+      {
+        "type": "text",
+        "text": "차량 주변이 고르게 보일 수 있도록"
+      },
+      {
+        "type": "text",
+        "text": "위치를 잡아주는 것이 중요합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjkx/MDAxNzk4MDkyOTA0MDc2.hGHcH-8NGKUfXuBZWjWA_9OVtnS075HZa2s6ujPenCwg.2iT15lTlJZthAoU18GNDcJNvelIMf3U3u8SPnmWuLywg.JPEG/08_%EC%A0%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "전방카메라 장착 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 제네시스 BH의 그릴 디자인을"
+      },
+      {
+        "type": "text",
+        "text": "최대한 유지할 수 있도록"
+      },
+      {
+        "type": "text",
+        "text": "그릴 중앙에 자리를 잡았습니다."
+      },
+      {
+        "type": "text",
+        "text": "카메라가 지나치게 돌출되거나"
+      },
+      {
+        "type": "text",
+        "text": "외관상 어색해 보이지 않도록"
+      },
+      {
+        "type": "text",
+        "text": "장착 위치에도 신경을 썼습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTA4/MDAxNzk4MDkyOTEwMjM0.KkRh9s7t_a0W-w1Y6_a8SPlfbYl2D6X6mWTUOUABc2cg.rjegtm9W6hrXeqfsBdC-3tzODUwInq5qEZVVS9SVAs8g.JPEG/09_%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "후방카메라 역시 기존 카메라가 있던"
+      },
+      {
+        "type": "text",
+        "text": "트렁크 가니쉬 하단에 장착했습니다."
+      },
+      {
+        "type": "text",
+        "text": "후진할 때 뒤쪽 상황을 확인하는 것은 물론"
+      },
+      {
+        "type": "text",
+        "text": "어라운드뷰 화면을 구성하는 데에도"
+      },
+      {
+        "type": "text",
+        "text": "사용되는 카메라입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNDQg/MDAxNzk4MDkyOTQ5NjAx.0P4IX0qPMN6PuBDL6bwHmYTf8Jg6bbtRbQQUGmEO48Ag.bbkpZmX0Nu0h8_tWKXgjzWty91xlaQI6eixLqFIDZI0g.JPEG/10_%EC%A2%8C%EC%B8%A1%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTg3/MDAxNzk4MDkyOTQ5NjAy.ZK_CmnbuMgA09RRL2GwPfORBK_XzbQfH0O70o74jjLUg.nrjGbbS_TSCQxZKKhsYSfqG3EeHOruWnUF2jw6eBzacg.JPEG/11_%EC%9A%B0%EC%B8%A1%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "양쪽 사이드미러 하단에도"
+      },
+      {
+        "type": "text",
+        "text": "어라운드뷰 전용 카메라를 장착했습니다."
+      },
+      {
+        "type": "text",
+        "text": "작업 전 사진과 비교해 보시면"
+      },
+      {
+        "type": "text",
+        "text": "어느 위치에 카메라가 추가되었는지"
+      },
+      {
+        "type": "text",
+        "text": "쉽게 확인하실 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "평소 운전석에 앉아서는 확인하기 어려운"
+      },
+      {
+        "type": "text",
+        "text": "차량 측면이나 바퀴 주변을 볼 수 있어"
+      },
+      {
+        "type": "text",
+        "text": "좁은 골목길이나 주차장에서"
+      },
+      {
+        "type": "text",
+        "text": "유용하게 사용할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "특히 조수석 쪽 연석과의 거리가"
+      },
+      {
+        "type": "text",
+        "text": "애매할 때 상당히 편리한 기능이죠."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjA5/MDAxNzk4MDkyOTU2MjY2.fSr1R_VEQUCs-Zv9zAQa9kPv9fFrNS4aWN5VN0I65aIg.ru8SA0Ius3OV8QU6JggESciPW3Lyo6G4rVmWOyEoTQgg.JPEG/12_%EC%98%AC%EC%9D%B8%EC%9B%90%EC%95%B1%EB%AA%A9%EB%A1%9D.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이제 실내 모습을 확인해 볼까요?^^"
+      },
+      {
+        "type": "text",
+        "text": "기존 순정 모니터가 있던 자리에"
+      },
+      {
+        "type": "text",
+        "text": "모터스밸류 7870 안드로이드 올인원이"
+      },
+      {
+        "type": "text",
+        "text": "장착되었습니다."
+      },
+      {
+        "type": "text",
+        "text": "대시보드 위에 별도로 설치되어 있던"
+      },
+      {
+        "type": "text",
+        "text": "모니터가 없어지면서"
+      },
+      {
+        "type": "text",
+        "text": "실내도 한결 깔끔해졌습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 센터페시아와 양쪽 송풍구,"
+      },
+      {
+        "type": "text",
+        "text": "하단의 공조기 버튼도 그대로 유지됩니다."
+      },
+      {
+        "type": "text",
+        "text": "이번에 적용한 제품은"
+      },
+      {
+        "type": "text",
+        "text": "8GB 메모리와 128GB 저장공간을 갖춘"
+      },
+      {
+        "type": "text",
+        "text": "모터스밸류 7870 제품입니다."
+      },
+      {
+        "type": "text",
+        "text": "내비게이션을 사용하거나"
+      },
+      {
+        "type": "text",
+        "text": "여러 가지 애플리케이션을 설치해서"
+      },
+      {
+        "type": "text",
+        "text": "활용할 수 있는 구성입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTA2/MDAxNzk4MDkzMDI1OTI4.szjGAipC-iznDVPZ2tOm-xohb8tjRo5Wu8s9TmUS9TAg.asBByLHQn-6AF6cVDZPvewisclr1n-AC2HQjuUFAtakg.JPEG/13_%EA%B3%B5%EC%A1%B0%EC%A0%95%EB%B3%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "제네시스 BH 안드로이드 올인원 작업을"
+      },
+      {
+        "type": "text",
+        "text": "생각하시는 분들이 궁금해하시는 부분입니다."
+      },
+      {
+        "type": "text",
+        "text": "순정 모니터를 교체하면"
+      },
+      {
+        "type": "text",
+        "text": "기존 공조기 정보는 어떻게 될까요?"
+      },
+      {
+        "type": "text",
+        "text": "사진을 보시면 안드로이드 화면 하단에"
+      },
+      {
+        "type": "text",
+        "text": "설정 온도와 풍량, 바람의 방향 등"
+      },
+      {
+        "type": "text",
+        "text": "공조기 정보가 표시되는 것을"
+      },
+      {
+        "type": "text",
+        "text": "확인하실 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존에 사용하시던 공조기 버튼은"
+      },
+      {
+        "type": "text",
+        "text": "그대로 사용하면서 변경되는 정보를"
+      },
+      {
+        "type": "text",
+        "text": "올인원 화면에서 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "평소 자주 사용하는 기능인 만큼"
+      },
+      {
+        "type": "text",
+        "text": "이런 부분도 꼼꼼하게 확인해야겠죠."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjMg/MDAxNzk4MDkzMDMxMjMx.g_7QQJxatl4gQB976_IG83cq5mi_8wHE5d5aTwEgicUg.MJSVe8lc7JBw2Ppcg1ERvVDPO8rgyfapJV-VxuT17Log.JPEG/14_%EB%AC%B4%EC%84%A0%EC%97%B0%EA%B2%B0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "안드로이드 올인원의 다양한 기능을"
+      },
+      {
+        "type": "text",
+        "text": "사용하기 위해 인터넷 연결을 진행했습니다."
+      },
+      {
+        "type": "text",
+        "text": "이번에는 스마트폰의 핫스팟을 이용해"
+      },
+      {
+        "type": "text",
+        "text": "무선 인터넷을 연결했습니다."
+      },
+      {
+        "type": "text",
+        "text": "인터넷이 연결되면 실시간 교통정보를"
+      },
+      {
+        "type": "text",
+        "text": "활용하는 내비게이션이나"
+      },
+      {
+        "type": "text",
+        "text": "각종 온라인 서비스를 이용할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "스마트폰에서 익숙하게 사용하시던"
+      },
+      {
+        "type": "text",
+        "text": "티맵과 카카오내비입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 순정 내비게이션의 지도 업데이트나"
+      },
+      {
+        "type": "text",
+        "text": "사용 방법 때문에 불편하셨던 분들에게는"
+      },
+      {
+        "type": "text",
+        "text": "가장 반가운 변화가 아닐까 싶습니다."
+      },
+      {
+        "type": "text",
+        "text": "평소 사용하시던 내비게이션 앱을"
+      },
+      {
+        "type": "text",
+        "text": "차량의 넓은 모니터에서"
+      },
+      {
+        "type": "text",
+        "text": "직접 실행할 수 있으니까요."
+      },
+      {
+        "type": "text",
+        "text": "유튜브 영상 재생과"
+      },
+      {
+        "type": "text",
+        "text": "넷플릭스 실행 화면입니다."
+      },
+      {
+        "type": "text",
+        "text": "차량에서 누군가를 기다리거나"
+      },
+      {
+        "type": "text",
+        "text": "장거리 운행 중 휴게소에서 쉬어갈 때"
+      },
+      {
+        "type": "text",
+        "text": "활용하기 좋은 기능입니다."
+      },
+      {
+        "type": "text",
+        "text": "물론 영상 시청은 차량을 안전하게"
+      },
+      {
+        "type": "text",
+        "text": "주차한 상태에서 이용해 주세요.^^"
+      },
+      {
+        "type": "text",
+        "text": "이제 이번 작업의 또 다른 핵심인"
+      },
+      {
+        "type": "text",
+        "text": "360도 어라운드뷰를 살펴보겠습니다."
+      },
+      {
+        "type": "text",
+        "text": "두 사진의 차이가 보이시나요?"
+      },
+      {
+        "type": "text",
+        "text": "왼쪽에 표시되는 차량 이미지를 보시면"
+      },
+      {
+        "type": "text",
+        "text": "운전석 문이 열려 있는 모습과"
+      },
+      {
+        "type": "text",
+        "text": "닫혀 있는 모습이 다르게 표시됩니다."
+      },
+      {
+        "type": "text",
+        "text": "실제 차량의 도어 개폐 상태가"
+      },
+      {
+        "type": "text",
+        "text": "화면에 반영되는 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "그리고 차량 주변에 보이는"
+      },
+      {
+        "type": "text",
+        "text": "바둑판 모양의 매트가 눈에 들어오실 텐데요."
+      },
+      {
+        "type": "text",
+        "text": "어라운드뷰 화면 보정을 위한"
+      },
+      {
+        "type": "text",
+        "text": "전용 패턴 매트입니다."
+      },
+      {
+        "type": "text",
+        "text": "각각 다른 방향을 바라보고 있는"
+      },
+      {
+        "type": "text",
+        "text": "4개의 카메라 영상을 하나로 연결하려면"
+      },
+      {
+        "type": "text",
+        "text": "차량에 맞는 화면 보정 과정이 필요합니다."
+      },
+      {
+        "type": "text",
+        "text": "차량의 크기와 카메라 장착 위치에 맞춰"
+      },
+      {
+        "type": "text",
+        "text": "각 영상이 만나는 부분을 정리하고"
+      },
+      {
+        "type": "text",
+        "text": "차량 주변의 모습이 자연스럽게"
+      },
+      {
+        "type": "text",
+        "text": "이어지는지 확인하는 과정입니다."
+      },
+      {
+        "type": "text",
+        "text": "전방카메라 화면입니다."
+      },
+      {
+        "type": "text",
+        "text": "왼쪽에는 차량을 위에서 내려다보는 형태의"
+      },
+      {
+        "type": "text",
+        "text": "어라운드뷰 화면이 표시되고"
+      },
+      {
+        "type": "text",
+        "text": "오른쪽에는 실제 전방 영상이 표시됩니다."
+      },
+      {
+        "type": "text",
+        "text": "앞쪽에 주차되어 있는 차량이나"
+      },
+      {
+        "type": "text",
+        "text": "낮은 장애물과의 간격을 확인할 때"
+      },
+      {
+        "type": "text",
+        "text": "유용하게 사용할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "이번에는 후방 화면입니다."
+      },
+      {
+        "type": "text",
+        "text": "작업 전에는 가이드라인만 보이던 화면이"
+      },
+      {
+        "type": "text",
+        "text": "이제는 뒤쪽의 실제 영상과 함께"
+      },
+      {
+        "type": "text",
+        "text": "차량 주변까지 확인할 수 있도록"
+      },
+      {
+        "type": "text",
+        "text": "바뀌었습니다."
+      },
+      {
+        "type": "text",
+        "text": "후진 주차를 하면서 뒤쪽을 확인하고"
+      },
+      {
+        "type": "text",
+        "text": "동시에 내 차가 주차선 안에"
+      },
+      {
+        "type": "text",
+        "text": "어떻게 들어가고 있는지도"
+      },
+      {
+        "type": "text",
+        "text": "살펴볼 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "운전석과 조수석 방향의"
+      },
+      {
+        "type": "text",
+        "text": "카메라 화면도 각각 확인해 봅니다."
+      },
+      {
+        "type": "text",
+        "text": "주차장 기둥 옆에 바짝 붙여야 하거나"
+      },
+      {
+        "type": "text",
+        "text": "좁은 길에서 다른 차량과 마주쳤을 때"
+      },
+      {
+        "type": "text",
+        "text": "양쪽의 여유 공간을 확인하기 좋습니다."
+      },
+      {
+        "type": "text",
+        "text": "운전석에서는 거리가 제법 남아 보이는데"
+      },
+      {
+        "type": "text",
+        "text": "막상 내려서 확인해 보면"
+      },
+      {
+        "type": "text",
+        "text": "생각보다 가까웠던 경험 있으시죠?^^"
+      },
+      {
+        "type": "text",
+        "text": "이럴 때 측면 카메라를"
+      },
+      {
+        "type": "text",
+        "text": "활용할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "개인적으로 활용도가 높다고 생각하는"
+      },
+      {
+        "type": "text",
+        "text": "화면 중 하나입니다."
+      },
+      {
+        "type": "text",
+        "text": "양쪽 측면을 한 화면에 나누어"
+      },
+      {
+        "type": "text",
+        "text": "동시에 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "좁은 주차장 진입로나"
+      },
+      {
+        "type": "text",
+        "text": "폭이 좁은 골목길을 통과할 때,"
+      },
+      {
+        "type": "text",
+        "text": "양쪽에 연석이 있는 구간을 지나갈 때"
+      },
+      {
+        "type": "text",
+        "text": "도움이 되는 기능입니다."
+      },
+      {
+        "type": "text",
+        "text": "마지막으로 3D 어라운드뷰입니다."
+      },
+      {
+        "type": "text",
+        "text": "차량 주변의 카메라 영상을 이용해"
+      },
+      {
+        "type": "text",
+        "text": "입체적으로 주변 상황을 살펴볼 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "화면에 표시되는 차량은"
+      },
+      {
+        "type": "text",
+        "text": "시스템에서 구현한 그래픽 이미지이며"
+      },
+      {
+        "type": "text",
+        "text": "주변은 실제 카메라 영상으로 구성됩니다."
+      },
+      {
+        "type": "text",
+        "text": "위에서 내려다보는 2D 화면과"
+      },
+      {
+        "type": "text",
+        "text": "입체적인 3D 화면을 상황에 맞게"
+      },
+      {
+        "type": "text",
+        "text": "활용할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "다만 어라운드뷰 역시 주차 보조 기능이므로"
+      },
+      {
+        "type": "text",
+        "text": "실제 주변 상황과 사이드미러를 함께"
+      },
+      {
+        "type": "text",
+        "text": "확인하면서 사용하시는 것이 좋습니다."
+      },
+      {
+        "type": "text",
+        "text": "이렇게 제네시스 BH330 차량의"
+      },
+      {
+        "type": "text",
+        "text": "모터스밸류 7870 안드로이드 올인원과"
+      },
+      {
+        "type": "text",
+        "text": "360도 어라운드뷰 패키지 작업을"
+      },
+      {
+        "type": "text",
+        "text": "마무리했습니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 차량의 전체 작업 시간은"
+      },
+      {
+        "type": "text",
+        "text": "1일이 소요되었습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 순정 모니터와 별도의 거치형 모니터를"
+      },
+      {
+        "type": "text",
+        "text": "사용하던 실내가 깔끔하게 정리되었고"
+      },
+      {
+        "type": "text",
+        "text": "내비게이션과 멀티미디어 기능은 물론"
+      },
+      {
+        "type": "text",
+        "text": "주차할 때 사용할 수 있는 기능까지"
+      },
+      {
+        "type": "text",
+        "text": "한 화면에서 이용할 수 있게 되었습니다."
+      },
+      {
+        "type": "text",
+        "text": "차량 연식이 오래되었다고 해서"
+      },
+      {
+        "type": "text",
+        "text": "이런 편의 기능을 포기하실 필요는 없습니다."
+      },
+      {
+        "type": "text",
+        "text": "현재 운행하고 계신 차량에 만족하시면서"
+      },
+      {
+        "type": "text",
+        "text": "내비게이션이나 주차 관련 옵션이"
+      },
+      {
+        "type": "text",
+        "text": "아쉬우셨다면 참고해 보셔도 좋겠습니다."
+      },
+      {
+        "type": "text",
+        "text": "제네시스 BH의 경우에도"
+      },
+      {
+        "type": "text",
+        "text": "연식과 기존 순정 오디오 및 내비게이션"
+      },
+      {
+        "type": "text",
+        "text": "옵션에 따라 작업 구성이 달라질 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "문의하실 때 차량 연식과 함께"
+      },
+      {
+        "type": "text",
+        "text": "현재 사용 중인 센터페시아 사진을"
+      },
+      {
+        "type": "text",
+        "text": "보내주시면 보다 정확한 상담이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "일산, 고양, 파주, 김포 인근에서"
+      },
+      {
+        "type": "text",
+        "text": "안드로이드 올인원이나 어라운드뷰 장착을"
+      },
+      {
+        "type": "text",
+        "text": "고민하고 계신다면 편하게 문의해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "일산 덕이동 12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "방문 전 미리 예약해 주시면"
+      },
+      {
+        "type": "text",
+        "text": "보다 원활한 작업이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "전화 상담이 어려우신 분들은"
+      },
+      {
+        "type": "text",
+        "text": "아래 네이버 예약 또는 카카오톡 상담을"
+      },
+      {
+        "type": "text",
+        "text": "이용해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "▼ 방문 예약 및 상담은 아래에서 가능합니다 ▼"
+      },
+      {
+        "type": "text",
+        "text": "12V STORY"
+      },
+      {
+        "type": "text",
+        "text": "일산 12볼트스토리 | 예약 · 상담"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리와 장착은 예약제로 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착"
+      },
+      {
+        "type": "text",
+        "text": "01 네이버 방문 예약"
+      },
+      {
+        "type": "text",
+        "text": "예약 카드에서 날짜와 시간을 선택해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "02 카카오톡 1:1 상담"
+      },
+      {
+        "type": "text",
+        "text": "수리 가능 여부나 부품이 궁금할 때"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "수리 문의 | 증상이 보이는 사진이나 짧은 영상"
+      },
+      {
+        "type": "text",
+        "text": "장착 문의 | 제품 모델명과 장착할 위치 사진"
+      },
+      {
+        "type": "text",
+        "text": "03 전화 상담 · 매장 안내"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리 홈페이지 ↗"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224529394210?fromRss=true&trackingCode=rss",
+    "tags": [
+      "제네시스 BH",
+      "순정옵션",
+      "제네시스BH,제네시스BH330,제네시스BH안드로이드올인원,제네시스BH어라운드뷰,제네시스BH네비교체,제네시스안드로이드올인원,모터스밸류,모터스밸류7870,안드로이드올인원,어라운드뷰,3D어라운드뷰,360도어라운드뷰,후방카메라,일산안드로이드올인원,일산어라운드뷰,고양시안드로이드올인원,파주안드로이드올인원,김포안드로이드올인원,일산자동차전장,덕이동,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224529284554",
+    "date": "2026-12-24",
+    "category": "사이드미러",
+    "car": "제네시스 G80",
+    "title": "제네시스 G80 사이드미러 안 펴짐, 통째로 교체해야 할까요? 모터만 교체한 40분 수리",
+    "summary": "일산 자동차 전장 수리 전문점 오늘은 제네시스 G80 차량의 사이드미러 부분수리 작업입니다. 주차할 때는 멀쩡하게 접히던 사이드미러가 다시 운행하려고 하니 제대로 펴지지 않는다면 상당히 당황스러우실 텐데요. 특히 제네시스처럼 다양한 기능이 적용된 ■ 고장 부위 – 조수석 사이드미러 ■ 작업 시간 – 약 40분 조수석 사이드미러가 정상 위치까지 돌아왔습니다.",
+    "description": "일산 자동차 전장 수리 전문점 오늘은 제네시스 G80 차량의 사이드미러 부분수리 작업입니다. 주차할 때는 멀쩡하게 접히던 사이드미러가 다시 운행하려고 하니 제대로 펴지지 않는다면 상당히 당황스러우실 텐데요. 특히 제네시스처럼 다양한 기능이 적용된 사이드미러는 전체 교체 비용도 부담스러울 수밖에 없습니다. 이번에 입고된 G80 차량 역시 사이드미러 전체 교체 없이 내부 모터만 교체하여 해결했습니다. 오늘 작업할 제네시스 G80입니다. ■ 작업 차량 – 제네시스 G80 ■ 고장 부위 – 조수석 사이드미러 ■ 작업 내용 – 전동접이 폴딩모터 교체 ■ 작업 시간 – 약 40분 먼저 입고 당시 증상부터 확인해 보겠습니다. 사이드미러가 접히는데 왜 펴지지 않을까요? 영상을 보시면 사이드미러가 접히는 동작은 정상적으로 이루어집니다. 하지만 다시 펼쳐지는 과정에서 조금 움직이다가 멈춰버리는 것을 확인할 수 있습니다. 사이드미러 전동접이 고장은 차량마다 조금씩 다른 증상으로 나타납니다. - 사이드미러가 전혀 움직이지 않는 경우 - 접히지만 다시 펴지지 않는 경우 - 작동 중간에 멈추는 경우 - 모터 소리만 나고 움직이지 않는 경우 - 간헐적으로 정상 작동하는 경우 비슷한 증상이라도 고장 원인이 모두 동일한 것은 아닙니다. 내부 기어의 파손이나 모터 불량, 배선 및 전기적인 문제 등 실제 점검을 통해 구분해야 합니다. 이번 G80 차량은 내부 폴딩모터를 교체하는 방향으로 작업을 진행했습니다. 조수석 도어트림을 탈거한 모습입니다. 사이드미러를 차량에서 분리하기 위해 도어 내부의 배선과 커넥터, 고정 부위를 확인합니다. 차량에서 분리한 G80 조수석 사이드미러입니다. 외관상으로는 특별한 파손이 없어 보입니다. 거울과 외부 커버 등 기존에 사용 가능한 부품은 그대로 살리고 고장 난 내부 부품을 교체하는 것이 이번 작업의 핵심입니다. 작은 모터 하나 때문에 전체를 교체한다면? 사이드미러에는 생각보다 많은 부품과 배선이 들어가 있습니다. 특히 차량에 적용된 옵션에 따라 내부 구조와 배선 구성도 달라지기 때문에 분해 및 조립 과정도 중요합니다. 사이드미러 내부를 분해하기 위해 커넥터에서 배선 단자를 분리한 모습입니다. 정상적으로 사용할 수 없게 됩니다. 폴딩모터 교체 후 정상 작동 확인 사이드미러가 정상적으로 조수석 사이드미러가 정상 위치까지 돌아왔습니다. 약 40분이 소요되었습니다. 교체하여 해결할 수 있는 경우도 많습니다.",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNTIg/MDAxNzk4MDg4NDI1ODEz.l98JFKiyUiTp8QcBmLN_bJntLlUUAted9ZZjZeZMuX8g.ZLHftIGmC5pB_9Lv8YVDgesdaBy6ejMaCXsCdFkzHKYg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNDYg/MDAxNzk4MDg4NDM1OTY1.sNTWjhSLJLG6lNfkyb50qMkqAwiUma0sb6zpiu_qCs8g.IOPAAr4u0_IMcs7WSKuUK3xl5PRq0ZkI9wcmSwl9oT4g.JPEG/01_%EC%A0%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTQ5/MDAxNzk4MDg4NTA3MjUz.3LVfdziOODf_L9Z2k1FO8S6X2cwahlY_QkAG3YaiaH8g.uJbxAwD9u1YJAvpVdZPjEzCQHjk9HsSzp3JMJsmT400g.JPEG/02_%EB%8F%84%EC%96%B4%ED%8A%B8%EB%A6%BC%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfODYg/MDAxNzk4MDg4NTEzMDI3.-o8ptB1oODAX0n4Q0vSZF22Wp8MzkBW68Gfv3UfmZGYg.O18cmSXzCTnu9z46N-AbE9kuN3OPgu5LZ69KhSRMXhgg.JPEG/03_%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjQw/MDAxNzk4MDg4NTIwMDU5.CwrmPNoVnFG85M7e3f9JEuX2kmc1LxDCbNJPQosMbqcg.XyzbDmICgaMkRHAG7wt233pH4tq19sf7CpQNOn1-neUg.JPEG/04_%EC%9E%91%EC%97%85%EB%8C%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjM1/MDAxNzk4MDg4NTI1NDQz.GYgWRMSGweFMgvDU_aw9LEVcesQhaTEdyOTqsJsbN7sg.vjPJlUGBcs9EPPSJVev6YncFeEWmUkkzOo1aOtIhOxMg.JPEG/05_%EC%BB%A4%EB%84%A5%ED%84%B0.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfOTUg/MDAxNzk4MDg4NTI4MDg0.5LvPtySjkjuaL05HH7vgKlofF8CaZU1nGohMXHKWXXwg.JWtMCnQSPHCxjJsMwJo0_TwbpjuXaZISw0Ed3zfG_Twg.JPEG/06_%ED%95%80%EB%B6%84%EB%A6%AC.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjE2/MDAxNzk4MDg4NTQ0NDQ2.1JOS3VXdlM6yoxoYfokrecYIsFR7e-I-_6C_D4d-EOgg.mXWBMt9QslhSYfWgiRMwOWivVBW2juI2yDDsfNWtWLUg.JPEG/07_%EB%AF%B8%EB%9F%AC%EB%B6%84%ED%95%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTc0/MDAxNzk4MDg4NTU4MDY0._La1R_ylEc6Wck5HX6HNnWQSK8P0RlZ-KbwpWXmyKtgg.eIi6BTG5eC3xBb-wGwu6zEkkUc3KSiiXMbeFBtKzwk8g.JPEG/08_%ED%8F%B4%EB%94%A9%EB%AA%A8%ED%84%B0%EB%B9%84%EA%B5%90.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTY5/MDAxNzk4MDg4NTY3NjY1.u-q7bO_rrIZV8EzFBTW1X8272kp2OPiO2kgP9RpMNRgg.llEA5-2EflY7DkRHv0uGnGEfSCs8NqeIzpS3AWxtsOog.JPEG/09_%EC%A0%91%ED%9E%98.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjA4/MDAxNzk4MDg4NTcxOTk3.OIk9I5N_fqRXSczFPKIi3QqmzDHtzGBK54XU-H1y_n4g.Gtqb9rpUPoCrsJHtKJEsBv9LWcnSXONZxw-7cYyZUgkg.JPEG/10_%ED%8E%BC%EC%B9%A8.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjk0/MDAxNzk4MDg4NjM0NDUw.2Ac_z5VpbjhRbNHHvqeSStTMgf80ZYwGt5MPlA8ILU0g.PEkqLPFvI7nwxYdSBXuRXAmUX-5MYkIvzBPqmCWCpyYg.JPEG/11_%ED%9B%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjcg/MDAxNzk4MDg4MzcxNDAx.2UJCBhzwN9fRe8Ir0igm7fDwHzGEVR6aad-B67QdNLcg.8AwWOe8FGDLV7IjY42M6vEBh9nodcKHlN5toi2y6um4g.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "text",
+        "text": "일산 자동차 전장 수리 전문점"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNTIg/MDAxNzk4MDg4NDI1ODEz.l98JFKiyUiTp8QcBmLN_bJntLlUUAted9ZZjZeZMuX8g.ZLHftIGmC5pB_9Lv8YVDgesdaBy6ejMaCXsCdFkzHKYg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "오늘은 제네시스 G80 차량의"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 작업입니다."
+      },
+      {
+        "type": "text",
+        "text": "주차할 때는 멀쩡하게 접히던 사이드미러가"
+      },
+      {
+        "type": "text",
+        "text": "다시 운행하려고 하니 제대로 펴지지 않는다면"
+      },
+      {
+        "type": "text",
+        "text": "상당히 당황스러우실 텐데요."
+      },
+      {
+        "type": "text",
+        "text": "특히 제네시스처럼 다양한 기능이 적용된"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러는 전체 교체 비용도"
+      },
+      {
+        "type": "text",
+        "text": "부담스러울 수밖에 없습니다."
+      },
+      {
+        "type": "text",
+        "text": "이번에 입고된 G80 차량 역시"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 전체 교체 없이"
+      },
+      {
+        "type": "text",
+        "text": "내부 모터만 교체하여 해결했습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfNDYg/MDAxNzk4MDg4NDM1OTY1.sNTWjhSLJLG6lNfkyb50qMkqAwiUma0sb6zpiu_qCs8g.IOPAAr4u0_IMcs7WSKuUK3xl5PRq0ZkI9wcmSwl9oT4g.JPEG/01_%EC%A0%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "오늘 작업할 제네시스 G80입니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 차량 – 제네시스 G80"
+      },
+      {
+        "type": "text",
+        "text": "■ 고장 부위 – 조수석 사이드미러"
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 내용 – 전동접이 폴딩모터 교체"
+      },
+      {
+        "type": "text",
+        "text": "■ 작업 시간 – 약 40분"
+      },
+      {
+        "type": "text",
+        "text": "먼저 입고 당시 증상부터 확인해 보겠습니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러가 접히는데 왜 펴지지 않을까요?"
+      },
+      {
+        "type": "text",
+        "text": "영상을 보시면 사이드미러가 접히는 동작은"
+      },
+      {
+        "type": "text",
+        "text": "정상적으로 이루어집니다."
+      },
+      {
+        "type": "text",
+        "text": "하지만 다시 펼쳐지는 과정에서"
+      },
+      {
+        "type": "text",
+        "text": "조금 움직이다가 멈춰버리는 것을"
+      },
+      {
+        "type": "text",
+        "text": "확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 전동접이 고장은"
+      },
+      {
+        "type": "text",
+        "text": "차량마다 조금씩 다른 증상으로 나타납니다."
+      },
+      {
+        "type": "text",
+        "text": "- 사이드미러가 전혀 움직이지 않는 경우"
+      },
+      {
+        "type": "text",
+        "text": "- 접히지만 다시 펴지지 않는 경우"
+      },
+      {
+        "type": "text",
+        "text": "- 작동 중간에 멈추는 경우"
+      },
+      {
+        "type": "text",
+        "text": "- 모터 소리만 나고 움직이지 않는 경우"
+      },
+      {
+        "type": "text",
+        "text": "- 간헐적으로 정상 작동하는 경우"
+      },
+      {
+        "type": "text",
+        "text": "비슷한 증상이라도 고장 원인이"
+      },
+      {
+        "type": "text",
+        "text": "모두 동일한 것은 아닙니다."
+      },
+      {
+        "type": "text",
+        "text": "내부 기어의 파손이나 모터 불량,"
+      },
+      {
+        "type": "text",
+        "text": "배선 및 전기적인 문제 등"
+      },
+      {
+        "type": "text",
+        "text": "실제 점검을 통해 구분해야 합니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 G80 차량은 내부 폴딩모터를"
+      },
+      {
+        "type": "text",
+        "text": "교체하는 방향으로 작업을 진행했습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTQ5/MDAxNzk4MDg4NTA3MjUz.3LVfdziOODf_L9Z2k1FO8S6X2cwahlY_QkAG3YaiaH8g.uJbxAwD9u1YJAvpVdZPjEzCQHjk9HsSzp3JMJsmT400g.JPEG/02_%EB%8F%84%EC%96%B4%ED%8A%B8%EB%A6%BC%ED%83%88%EA%B1%B0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "조수석 도어트림을 탈거한 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러를 차량에서 분리하기 위해"
+      },
+      {
+        "type": "text",
+        "text": "도어 내부의 배선과 커넥터,"
+      },
+      {
+        "type": "text",
+        "text": "고정 부위를 확인합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfODYg/MDAxNzk4MDg4NTEzMDI3.-o8ptB1oODAX0n4Q0vSZF22Wp8MzkBW68Gfv3UfmZGYg.O18cmSXzCTnu9z46N-AbE9kuN3OPgu5LZ69KhSRMXhgg.JPEG/03_%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "차량에서 분리한"
+      },
+      {
+        "type": "text",
+        "text": "G80 조수석 사이드미러입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjQw/MDAxNzk4MDg4NTIwMDU5.CwrmPNoVnFG85M7e3f9JEuX2kmc1LxDCbNJPQosMbqcg.XyzbDmICgaMkRHAG7wt233pH4tq19sf7CpQNOn1-neUg.JPEG/04_%EC%9E%91%EC%97%85%EB%8C%80.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "외관상으로는 특별한 파손이 없어 보입니다."
+      },
+      {
+        "type": "text",
+        "text": "거울과 외부 커버 등"
+      },
+      {
+        "type": "text",
+        "text": "기존에 사용 가능한 부품은 그대로 살리고"
+      },
+      {
+        "type": "text",
+        "text": "고장 난 내부 부품을 교체하는 것이"
+      },
+      {
+        "type": "text",
+        "text": "이번 작업의 핵심입니다."
+      },
+      {
+        "type": "text",
+        "text": "작은 모터 하나 때문에 전체를 교체한다면?"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러에는 생각보다 많은 부품과"
+      },
+      {
+        "type": "text",
+        "text": "배선이 들어가 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "특히 차량에 적용된 옵션에 따라"
+      },
+      {
+        "type": "text",
+        "text": "내부 구조와 배선 구성도 달라지기 때문에"
+      },
+      {
+        "type": "text",
+        "text": "분해 및 조립 과정도 중요합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjM1/MDAxNzk4MDg4NTI1NDQz.GYgWRMSGweFMgvDU_aw9LEVcesQhaTEdyOTqsJsbN7sg.vjPJlUGBcs9EPPSJVev6YncFeEWmUkkzOo1aOtIhOxMg.JPEG/05_%EC%BB%A4%EB%84%A5%ED%84%B0.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfOTUg/MDAxNzk4MDg4NTI4MDg0.5LvPtySjkjuaL05HH7vgKlofF8CaZU1nGohMXHKWXXwg.JWtMCnQSPHCxjJsMwJo0_TwbpjuXaZISw0Ed3zfG_Twg.JPEG/06_%ED%95%80%EB%B6%84%EB%A6%AC.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 내부를 분해하기 위해"
+      },
+      {
+        "type": "text",
+        "text": "커넥터에서 배선 단자를 분리한 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "각각의 배선 위치를 확인한 후"
+      },
+      {
+        "type": "text",
+        "text": "단자를 하나씩 분리하여 작업합니다."
+      },
+      {
+        "type": "text",
+        "text": "작업 후에는 기존 위치에 맞춰"
+      },
+      {
+        "type": "text",
+        "text": "다시 조립해 줍니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjE2/MDAxNzk4MDg4NTQ0NDQ2.1JOS3VXdlM6yoxoYfokrecYIsFR7e-I-_6C_D4d-EOgg.mXWBMt9QslhSYfWgiRMwOWivVBW2juI2yDDsfNWtWLUg.JPEG/07_%EB%AF%B8%EB%9F%AC%EB%B6%84%ED%95%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "외부 커버와 거울 등을 분리하면"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 내부 구조를 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "거울의 상하좌우 각도를 조절하는 장치와"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 몸체를 접고 펼쳐주는 장치는"
+      },
+      {
+        "type": "text",
+        "text": "각각 담당하는 역할이 다릅니다."
+      },
+      {
+        "type": "text",
+        "text": "이번에 교체할 부품은"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 몸체를 접고 펼쳐주는"
+      },
+      {
+        "type": "text",
+        "text": "전동접이 폴딩모터입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTc0/MDAxNzk4MDg4NTU4MDY0._La1R_ylEc6Wck5HX6HNnWQSK8P0RlZ-KbwpWXmyKtgg.eIi6BTG5eC3xBb-wGwu6zEkkUc3KSiiXMbeFBtKzwk8g.JPEG/08_%ED%8F%B4%EB%94%A9%EB%AA%A8%ED%84%B0%EB%B9%84%EA%B5%90.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "기존 차량에서 탈거한 모터와"
+      },
+      {
+        "type": "text",
+        "text": "교체할 모터를 나란히 놓은 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "사진으로 보면 크기가 그리 크지 않은"
+      },
+      {
+        "type": "text",
+        "text": "부품이라는 것을 알 수 있는데요."
+      },
+      {
+        "type": "text",
+        "text": "이렇게 작은 부품 하나에 문제가 발생해도"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러의 전동접이 기능을"
+      },
+      {
+        "type": "text",
+        "text": "정상적으로 사용할 수 없게 됩니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 차량처럼 고장 부위만 분리하여"
+      },
+      {
+        "type": "text",
+        "text": "수리가 가능한 경우라면"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 전체를 교체하는 것보다"
+      },
+      {
+        "type": "text",
+        "text": "수리 비용 부담을 줄일 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "물론 외부 충격으로 내부 프레임이나"
+      },
+      {
+        "type": "text",
+        "text": "고정 부위까지 파손된 경우에는"
+      },
+      {
+        "type": "text",
+        "text": "수리 방법이 달라질 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "폴딩모터 교체 후 정상 작동 확인"
+      },
+      {
+        "type": "text",
+        "text": "모터 교체를 마치고"
+      },
+      {
+        "type": "text",
+        "text": "분해했던 부품과 배선을 다시 조립한 후"
+      },
+      {
+        "type": "text",
+        "text": "차량에 장착했습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMTY5/MDAxNzk4MDg4NTY3NjY1.u-q7bO_rrIZV8EzFBTW1X8272kp2OPiO2kgP9RpMNRgg.llEA5-2EflY7DkRHv0uGnGEfSCs8NqeIzpS3AWxtsOog.JPEG/09_%EC%A0%91%ED%9E%98.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러가 정상적으로"
+      },
+      {
+        "type": "text",
+        "text": "끝까지 접힌 모습입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjA4/MDAxNzk4MDg4NTcxOTk3.OIk9I5N_fqRXSczFPKIi3QqmzDHtzGBK54XU-H1y_n4g.Gtqb9rpUPoCrsJHtKJEsBv9LWcnSXONZxw-7cYyZUgkg.JPEG/10_%ED%8E%BC%EC%B9%A8.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "입고 당시에는 제대로 펴지지 않았던"
+      },
+      {
+        "type": "text",
+        "text": "조수석 사이드미러가"
+      },
+      {
+        "type": "text",
+        "text": "정상 위치까지 돌아왔습니다."
+      },
+      {
+        "type": "text",
+        "text": "사진으로는 작동 과정을 확인하기 어려우니"
+      },
+      {
+        "type": "text",
+        "text": "아래 수리 후 영상도 함께 확인해 보세요."
+      },
+      {
+        "type": "text",
+        "text": "작업 전 영상과 비교해 보시면"
+      },
+      {
+        "type": "text",
+        "text": "차이를 쉽게 확인하실 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "이제는 접히는 동작은 물론"
+      },
+      {
+        "type": "text",
+        "text": "다시 펼쳐지는 동작까지"
+      },
+      {
+        "type": "text",
+        "text": "정상적으로 이루어집니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjk0/MDAxNzk4MDg4NjM0NDUw.2Ac_z5VpbjhRbNHHvqeSStTMgf80ZYwGt5MPlA8ILU0g.PEkqLPFvI7nwxYdSBXuRXAmUX-5MYkIvzBPqmCWCpyYg.JPEG/11_%ED%9B%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번 제네시스 G80 사이드미러"
+      },
+      {
+        "type": "text",
+        "text": "폴딩모터 교체 작업에는"
+      },
+      {
+        "type": "text",
+        "text": "약 40분이 소요되었습니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러가 고장 났다고 해서"
+      },
+      {
+        "type": "text",
+        "text": "무조건 전체 교체가 필요한 것은 아닙니다."
+      },
+      {
+        "type": "text",
+        "text": "고장 원인과 파손 상태에 따라"
+      },
+      {
+        "type": "text",
+        "text": "모터나 기어 등 문제가 발생한 부품만"
+      },
+      {
+        "type": "text",
+        "text": "교체하여 해결할 수 있는 경우도 많습니다."
+      },
+      {
+        "type": "text",
+        "text": "전체 교체 비용이 부담스러우셨다면"
+      },
+      {
+        "type": "text",
+        "text": "부분수리가 가능한 상태인지"
+      },
+      {
+        "type": "text",
+        "text": "먼저 확인해 보시는 것을 추천드립니다."
+      },
+      {
+        "type": "text",
+        "text": "문의하실 때 차량 연식과"
+      },
+      {
+        "type": "text",
+        "text": "운전석 또는 조수석 여부,"
+      },
+      {
+        "type": "text",
+        "text": "현재 나타나는 증상을 알려주시면"
+      },
+      {
+        "type": "text",
+        "text": "보다 정확한 상담이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "고장 증상이 나타나는 모습을"
+      },
+      {
+        "type": "text",
+        "text": "짧은 영상으로 촬영하여 보내주셔도 좋습니다."
+      },
+      {
+        "type": "text",
+        "text": "일산, 고양, 파주, 김포 인근에서"
+      },
+      {
+        "type": "text",
+        "text": "자동차 사이드미러 수리점을 찾고 계신다면"
+      },
+      {
+        "type": "text",
+        "text": "편하게 문의해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "일산 덕이동 12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "방문 전 미리 예약해 주시면"
+      },
+      {
+        "type": "text",
+        "text": "보다 원활한 작업이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "전화 상담이 어려우신 분들은"
+      },
+      {
+        "type": "text",
+        "text": "아래 네이버 예약 또는 카카오톡 상담을"
+      },
+      {
+        "type": "text",
+        "text": "이용해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "▼ 방문 예약 및 상담은 아래에서 가능합니다 ▼"
+      },
+      {
+        "type": "text",
+        "text": "12V STORY"
+      },
+      {
+        "type": "text",
+        "text": "일산 12볼트스토리 | 예약 · 상담"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리와 장착은 예약제로 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착"
+      },
+      {
+        "type": "text",
+        "text": "01 네이버 방문 예약"
+      },
+      {
+        "type": "text",
+        "text": "예약 카드에서 날짜와 시간을 선택해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "02 카카오톡 1:1 상담"
+      },
+      {
+        "type": "text",
+        "text": "수리 가능 여부나 부품이 궁금할 때"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "수리 문의 | 증상이 보이는 사진이나 짧은 영상"
+      },
+      {
+        "type": "text",
+        "text": "장착 문의 | 제품 모델명과 장착할 위치 사진"
+      },
+      {
+        "type": "text",
+        "text": "03 전화 상담 · 매장 안내"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리 홈페이지 ↗"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjRfMjcg/MDAxNzk4MDg4MzcxNDAx.2UJCBhzwN9fRe8Ir0igm7fDwHzGEVR6aad-B67QdNLcg.8AwWOe8FGDLV7IjY42M6vEBh9nodcKHlN5toi2y6um4g.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224529284554?fromRss=true&trackingCode=rss",
+    "tags": [
+      "제네시스 G80",
+      "사이드미러",
+      "제네시스G80,G80사이드미러,G80사이드미러수리,제네시스사이드미러수리,G80사이드미러고장,사이드미러안펴짐,사이드미러안접힘,사이드미러모터교체,폴딩모터교체,사이드미러부분수리,전동접이수리,일산사이드미러수리,고양사이드미러수리,파주사이드미러수리,김포사이드미러수리,덕이동사이드미러수리,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224528884293",
     "date": "2026-12-24",
@@ -15087,58 +16885,6 @@ window.WORKS_DATA = [
     "tags": [
       "i40 매립 네비게이션 탈거후",
       "올인원·카플레이"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224480948989",
-    "date": "2026-11-17",
-    "category": "기타작업",
-    "car": "쏘나타DN8 / 경찰차 경매후 자가용",
-    "title": "쏘나타DN8 / 경찰차 경매후 자가용으로 변신 ! / 키방식 차량에 스타트버튼과 경찰차량용 오디오를 순정오디오로 교체 작업 ! [일산 파주 운정 김포 고양]",
-    "summary": "2025.11.17. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 쏘나타DN8 작업내용 : 스타트버튼 / 순정오디오 작업시간 : 1시간 30분 ~ 2시간 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "description": "2025.11.17. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 쏘나타DN8 작업내용 : 스타트버튼 / 순정오디오 작업시간 : 1시간 30분 ~ 2시간 12볼트스토리 채널홈을 폰으로 접속해보세요. 경찰차로 사용하던 쏘나타DN8 차량을 경매로 매입해 오신 고객님께서 키로돌려 시동거는 방식에서 버튼시동으로 교체 작업과 경찰전용 오디오를 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNTExMTdfMTI3/MDAxNzYzMzUwMzY3OTgy.mJ6yS9VnQGzQXyBQsZYe7Xb36l5sMDxYSzArLDpmjVAg.bTR6YG9e4V9nI1olMjf24TmvJq8Nnii5TkIpQhUwpgwg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "쏘나타DN8 / 경찰차 경매후 자가용 · 쏘나타DN8 / 경찰차 경매후 자가용으로 변신 ! / 키방식 차량에 스타트버튼과 경찰차량용 오디오를 순정오디오로 교체 작업 ! [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224480948989?fromRss=true&trackingCode=rss",
-    "tags": [
-      "쏘나타DN8 / 경찰차 경매후 자가용",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224480948816",
-    "date": "2026-11-17",
-    "category": "사이드미러",
-    "car": "기아 K8",
-    "title": "기아 K8 / 사이드미러 파손 목꺽임 / 덜렁거리는 사이드미러 부분수리로 원상복구 가능합니다 / 교체하시면 많이 비싸요 [일산 파주 운정 김포 고양]",
-    "summary": "2025.11.17. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : K8 작업내용 : 사이드미러 부분수리 작업시간 : 30분~40분 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "description": "2025.11.17. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : K8 작업내용 : 사이드미러 부분수리 작업시간 : 30분~40분 12볼트스토리 채널홈을 폰으로 접속해보세요. 사이드미러 목꺽임 증상으로 차량이 입고되었습니다 차종은 K8 차량입니다 우선 차량의 상태부터 확인해볼게요 정상적으로 유지가 불가능한 상태의 차량이다보니 테이프... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNTExMTdfMTc3/MDAxNzYzMzUxNDgzMDQx.9iZtQq0_fPPtcbrVfN3O8iwzOUBT0a9_gXMfektXxOQg.FCjkGpOgc1sOiSmeQUBWWZcwF6t1y0vrtQ66PoUwuCkg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "기아 K8 · 기아 K8 / 사이드미러 파손 목꺽임 / 덜렁거리는 사이드미러 부분수리로 원상복구 가능합니다 / 교체하시면 많이 비싸요 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224480948816?fromRss=true&trackingCode=rss",
-    "tags": [
-      "기아 K8",
-      "사이드미러"
     ],
     "source": "naver"
   }
