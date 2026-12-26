@@ -1,6 +1,739 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-24 17:54", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-26 17:41", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224531552030",
+    "date": "2026-12-26",
+    "category": "기타작업",
+    "car": "작업차량",
+    "title": "일산 파주 운정 김포 고양]테라칸 - 매직카 DF브론즈 단방향 원격시동경보기 시동불능으로 인한 점검 및 수리",
+    "summary": "[일산 파주 운정 김포 고양]테라칸 - 매직카 DF브론즈 단방향 원격시동경보기 시동불능으로 인한 점검 및 수리 작업차량 : 현대 테라칸 작업내용 : 원격시동경보기 시동불량 수리 작업시간 : 30분 원격시동경보기가 장착되어 있으신데 차량 시동이 걸리지 않는다고 문의주셨습니다 증상은 리모콘으로 시동이 불가능하고 차량에 탑승하셔서 키로 시동을 가능한 상태입니다 입고시 정확한 증상 확인을 위...",
+    "description": "[일산 파주 운정 김포 고양]테라칸 - 매직카 DF브론즈 단방향 원격시동경보기 시동불능으로 인한 점검 및 수리 작업차량 : 현대 테라칸 작업내용 : 원격시동경보기 시동불량 수리 작업시간 : 30분 원격시동경보기가 장착되어 있으신데 차량 시동이 걸리지 않는다고 문의주셨습니다 증상은 리모콘으로 시동이 불가능하고 차량에 탑승하셔서 키로 시동을 가능한 상태입니다 입고시 정확한 증상 확인을 위... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjZfNTIg/MDAxNTQ1Nzg4OTc4NTg0.a7Dil1hn-jpvGh7wdLxWx1cia1g1k_OWgpGPVeo3K7Ig.8AbfMHh9ozOQFLOiz-CGUNuawyhzT4PJjYVmt8WIRAcg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjZfNTIg/MDAxNTQ1Nzg4OTc4NTg0.a7Dil1hn-jpvGh7wdLxWx1cia1g1k_OWgpGPVeo3K7Ig.8AbfMHh9ozOQFLOiz-CGUNuawyhzT4PJjYVmt8WIRAcg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "[일산 파주 운정 김포 고양]테라칸 - 매직카 DF브론즈 단방향 원격시동경보기 시동불능으로 인한 점검 및 수리"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 현대 테라칸 작업내용 : 원격시동경보기 시동불량 수리 작업시간 : 30분 원격시동경보기가 장착되어 있으신데 차량 시동이 걸리지 않는다고 문의주셨습니다 증상은 리모콘으로 시동이 불가능하고 차량에 탑승하셔서 키로 시동을 가능한 상태입니다 입고시 정확한 증상 확인을 위..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224531552030?fromRss=true&trackingCode=rss",
+    "tags": [
+      "작업차량",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224531551877",
+    "date": "2026-12-26",
+    "category": "기타작업",
+    "car": "아반떼AD",
+    "title": "일산 파주 운정 김포 고양] 아반떼AD 벨류플러스 / 저전압시동이 가능한 / 매직카 순정형원격시동경보기 / M8스페셜 M8S",
+    "summary": "작업차량 : 아반테AD 벨류플러스 작업내용 : 순정형 원격시동경보기 매직카M8s 작업시간 : 1시간 겨울철 방전을 방지하기 위해 원격시동 경보기 매직카M8 제품 장착을 문의주셨구요 아반테차량의 경우 매직카 M8s (스페셜) 제품장착 가능한 차량이라서 스페셜 제품으로 장착을 진행합...",
+    "description": "[일산 파주 운정 김포 고양] 아반떼AD 벨류플러스 / 저전압시동이 가능한 / 매직카 순정형원격시동경보기 / M8스페셜 M8S 작업차량 : 아반테AD 벨류플러스 작업내용 : 순정형 원격시동경보기 매직카M8s 작업시간 : 1시간 겨울철 방전을 방지하기 위해 원격시동 경보기 매직카M8 제품 장착을 문의주셨구요 아반테차량의 경우 매직카 M8s (스페셜) 제품장착 가능한 차량이라서 스페셜 제품으로 장착을 진행합... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjZfMjU4/MDAxNTQ1ODA0NTE1NjMx.h07GuL1iS2OZaVXUkNC7wlPzqxWc-LoectwpUD8Svowg.6wxM_sOfKtjTafqST83KdCELfdpYT4LxcLUfEG7ZJH8g.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjZfMjU4/MDAxNTQ1ODA0NTE1NjMx.h07GuL1iS2OZaVXUkNC7wlPzqxWc-LoectwpUD8Svowg.6wxM_sOfKtjTafqST83KdCELfdpYT4LxcLUfEG7ZJH8g.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "[일산 파주 운정 김포 고양] 아반떼AD 벨류플러스 / 저전압시동이 가능한 / 매직카 순정형원격시동경보기 / M8스페셜 M8S"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 아반테AD 벨류플러스 작업내용 : 순정형 원격시동경보기 매직카M8s 작업시간 : 1시간 겨울철 방전을 방지하기 위해 원격시동 경보기 매직카M8 제품 장착을 문의주셨구요 아반테차량의 경우 매직카 M8s (스페셜) 제품장착 가능한 차량이라서 스페셜 제품으로 장착을 진행합..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224531551877?fromRss=true&trackingCode=rss",
+    "tags": [
+      "아반떼AD",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224531551653",
+    "date": "2026-12-26",
+    "category": "기타작업",
+    "car": "작업차량",
+    "title": "일산 파주 운정 김포 고양]G4렉스턴 / 8인치 순정네비게이션 / 주행중 DMB 락해제 / 락프리 시공",
+    "summary": "[일산 파주 운정 김포 고양]G4렉스턴 / 8인치 순정네비게이션 / 주행중 DMB 락해제 / 락프리 시공 작업차량 : G4 렉스턴 작업내용 : 순정네비게이션 주행중 DMB락해제 작업시간 : 40분 작업을 위해 입고된 차량입니다 전화문의 주시고 방문해 주셨네요 ^^ G4렉스턴 락해제 작업은 언제나 가능하니 방문전 전화 한통만 주시고...",
+    "description": "[일산 파주 운정 김포 고양]G4렉스턴 / 8인치 순정네비게이션 / 주행중 DMB 락해제 / 락프리 시공 작업차량 : G4 렉스턴 작업내용 : 순정네비게이션 주행중 DMB락해제 작업시간 : 40분 작업을 위해 입고된 차량입니다 전화문의 주시고 방문해 주셨네요 ^^ G4렉스턴 락해제 작업은 언제나 가능하니 방문전 전화 한통만 주시고... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjZfMTUx/MDAxNTQ1ODIzNDY3NDU3.s1dwxWG5g6HjpX7BqPDxLbFpkROcq9MZBKdF9YghABAg.yz3wgLy2YKl3dK2r7AK289vtb-i2bFuMl4TCjOaZI0Ag.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjZfMTUx/MDAxNTQ1ODIzNDY3NDU3.s1dwxWG5g6HjpX7BqPDxLbFpkROcq9MZBKdF9YghABAg.yz3wgLy2YKl3dK2r7AK289vtb-i2bFuMl4TCjOaZI0Ag.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "[일산 파주 운정 김포 고양]G4렉스턴 / 8인치 순정네비게이션 / 주행중 DMB 락해제 / 락프리 시공"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : G4 렉스턴 작업내용 : 순정네비게이션 주행중 DMB락해제 작업시간 : 40분 작업을 위해 입고된 차량입니다 전화문의 주시고 방문해 주셨네요 ^^ G4렉스턴 락해제 작업은 언제나 가능하니 방문전 전화 한통만 주시고..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224531551653?fromRss=true&trackingCode=rss",
+    "tags": [
+      "작업차량",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224531551498",
+    "date": "2026-12-26",
+    "category": "기타작업",
+    "car": "싼타페DM",
+    "title": "일산 파주 운정 김포 고양]싼타페DM 네비게이션 고장으로 교체 매립 파인드라이브 몬스터8",
+    "summary": "[일산 파주 운정 김포 고양]싼타페DM 네비게이션 고장으로 교체 매립 파인드라이브 몬스터8 작업차량 : 싼타페DM 작업내용 : 네비게이션 교체 작업시간 : 1시간 30분 파인드라이브 BF200 네비게이션이 매립되어 있는 싼타페 차량이 입고되었구요 증상은 부팅후 검은 화면만 보이며 네비게이션 사용이 일체 되지 않습니다 이렇게 네비게이션이 부팅되는 척 만하고 우측화면처럼 ...",
+    "description": "[일산 파주 운정 김포 고양]싼타페DM 네비게이션 고장으로 교체 매립 파인드라이브 몬스터8 작업차량 : 싼타페DM 작업내용 : 네비게이션 교체 작업시간 : 1시간 30분 파인드라이브 BF200 네비게이션이 매립되어 있는 싼타페 차량이 입고되었구요 증상은 부팅후 검은 화면만 보이며 네비게이션 사용이 일체 되지 않습니다 이렇게 네비게이션이 부팅되는 척 만하고 우측화면처럼 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMjZfMTU1/MDAxNTc3MzQ3MTk5NTQ5.scJ5aXy5cDBTJlfckCCb98d-4ow7IcuSbp5iJhFX4Eog._lrfaIkzfSjm7mGL8tOZpza3nAgY11lisKiF6aagmNQg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMjZfMTU1/MDAxNTc3MzQ3MTk5NTQ5.scJ5aXy5cDBTJlfckCCb98d-4ow7IcuSbp5iJhFX4Eog._lrfaIkzfSjm7mGL8tOZpza3nAgY11lisKiF6aagmNQg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "[일산 파주 운정 김포 고양]싼타페DM 네비게이션 고장으로 교체 매립 파인드라이브 몬스터8"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 싼타페DM 작업내용 : 네비게이션 교체 작업시간 : 1시간 30분 파인드라이브 BF200 네비게이션이 매립되어 있는 싼타페 차량이 입고되었구요 증상은 부팅후 검은 화면만 보이며 네비게이션 사용이 일체 되지 않습니다 이렇게 네비게이션이 부팅되는 척 만하고 우측화면처럼 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224531551498?fromRss=true&trackingCode=rss",
+    "tags": [
+      "싼타페DM",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224531551333",
+    "date": "2026-12-26",
+    "category": "후방카메라",
+    "car": "아우디 Q3 2013년식",
+    "title": "아우디 Q3 2013년식 / 후방카메라 고장으로 인한 교체 / 후방카메라 + 인터페이스 장착 / 깔끔하게 고화질 후방카메라로 교체 해드렸어요 ! [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 아우디 Q3 2013년식 작업내용 : 후방카메라 + 인터페이스 작업시간 : 1시간30분 사제 후방카메라가 장착된 2013년식 아우디 Q3 차량이 입고되었습니다 후방카메라가 오락가락 하고 나올떄는 떨리거나 초록색 화면으로 나오고 그런 증상이 있다고 하십니다 물론 순정네비게이션... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 아우디 Q3 2013년식 작업내용 : 후방카메라 + 인터페이스 작업시간 : 1시간30분 사제 후방카메라가 장착된 2013년식 아우디 Q3 차량이 입고되었습니다 후방카메라가 오락가락 하고 나올떄는 떨리거나 초록색 화면으로 나오고 그런 증상이 있다고 하십니다 물론 순정네비게이션... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMjZfMjQw/MDAxNzM1MTg4OTQ0NDAw.mpaveoaXKrxWrp8090_UqvgY6DuNCpBJuYnBOapajjYg.PNY_lFr_nxKQhjrR2gcAWHaM9jneNpYe61M2n503dDYg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMjZfMjQw/MDAxNzM1MTg4OTQ0NDAw.mpaveoaXKrxWrp8090_UqvgY6DuNCpBJuYnBOapajjYg.PNY_lFr_nxKQhjrR2gcAWHaM9jneNpYe61M2n503dDYg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 아우디 Q3 2013년식 작업내용 : 후방카메라 + 인터페이스 작업시간 : 1시간30분 사제 후방카메라가 장착된 2013년식 아우디 Q3 차량이 입고되었습니다 후방카메라가 오락가락 하고 나올떄는 떨리거나 초록색 화면으로 나오고 그런 증상이 있다고 하십니다 물론 순정네비게이션..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224531551333?fromRss=true&trackingCode=rss",
+    "tags": [
+      "아우디 Q3 2013년식",
+      "후방카메라"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224531391396",
+    "date": "2026-12-26",
+    "category": "블랙박스",
+    "car": "그랜저IG 하이브리드",
+    "title": "그랜저 IG 하이브리드 블랙박스 교체, 후방만 보이던 뷰게라에서 파인뷰 신제품 EX1 장착 l 파주 일산 김포 블랙박스 전문 12볼트스토리",
+    "summary": "일산 덕이동 자동차 전장 전문점 블랙박스에 전원도 들어오고 화면도 켜지는데 정작 전방 영상이 나오지 않는다면 어떨까요? 평소 블랙박스 화면을 자주 확인하지 않으신다면 이런 증상이 발생해도 모르고 운행하시는 오늘 입고된 차량은 현대 그랜저 IG 하이브리드입니다. 파인뷰 EX1 장착을 마친 모습입니다. 카메라의 촬영 방향과 화면 상태를 확인했습니다. 약 40분~1시간입니다.",
+    "description": "일산 덕이동 자동차 전장 전문점 블랙박스에 전원도 들어오고 화면도 켜지는데 정작 전방 영상이 나오지 않는다면 어떨까요? 평소 블랙박스 화면을 자주 확인하지 않으신다면 이런 증상이 발생해도 모르고 운행하시는 경우가 있습니다. 오늘은 기존 블랙박스의 전방 화면이 나오지 않는 그랜저 IG 하이브리드 차량의 블랙박스 교체 작업을 소개해 드리겠습니다. 오늘 입고된 차량은 현대 그랜저 IG 하이브리드입니다. 기존에 장착되어 있던 블랙박스를 철거하고 파인뷰 EX1 2채널 블랙박스와 관련 배선까지 모두 새롭게 교체하는 작업입니다. 차량 : 그랜저 IG 하이브리드 기존 제품 : 뷰게라 블랙박스 교체 제품 : 파인뷰 EX1 작업 내용 : 기존 제품 및 배선 전체 교체 작업 시간 : 약 40분~1시간 기존에 사용하시던 뷰게라 블랙박스입니다. 전원을 인가하면 뷰게라 로고가 나타나고 부팅도 진행됩니다. 그런데 부팅이 완료된 후 화면을 확인해 보면 문제가 보입니다. 우측 상단의 작은 화면에는 후방카메라 영상이 나오고 있지만 전방 영상이 나와야 하는 부분은 검게 표시되고 있습니다. 날짜와 시간, 전압까지 표시되고 있어 얼핏 보면 작동하는 것처럼 보일 수 있는데요. 블랙박스는 전원이 들어오는지만 확인해서는 실제 녹화 상태를 알기 어렵습니다. 가끔은 전후방 화면과 함께 메모리카드에 저장된 영상도 직접 재생해 확인해 보시는 것이 좋습니다. 이번 그랜저 IG 차량에 새롭게 장착할 파인뷰 EX1 블랙박스입니다. 차량 전방과 후방을 촬영하는 2채널 제품으로 준비했습니다. 기존 블랙박스와 제조사가 달라지는 만큼 이번 작업에서는 전원 배선과 후방카메라 연결 배선까지 모두 교체합니다. 블랙박스 교체 작업에서 제가 중요하게 생각하는 부분 중 하나가 바로 배선 작업입니다. 앞유리에 장착된 본체와 뒷유리의 후방카메라는 눈에 잘 보이지만 실제로 배선은 대부분 내장재 안쪽에 들어가 있습니다. 운전석 A필러 내장재를 탈거하고 기존 블랙박스 배선을 철거한 후 새로운 배선을 연결하고 정리해 줍니다. 기존에 사용하던 전원선은 물론 차량 뒤쪽까지 이어지는 후방카메라 연결선도 함께 교체했습니다. 작업이 끝나고 나면 보이지 않는 부분이지만 이렇게 작업 과정을 사진으로 남겨드립니다. 새롭게 장착한 후방카메라입니다. 뒷유리 상단 중앙에 위치를 잡아 장착하고 카메라의 촬영 방향과 화면 상태를 확인했습니다. 신제품 장착까지 작업 시간은 약 40분~1시간입니다.",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMjky/MDAxNzk4MjU5MDk0NzM5.RhIts8RNrAf_ms1q4ofBoeSDcUPjMqrxMBHdb8xg270g.Atrg1Txnbd-xxqx4d4HUwHKWC-uC9GnLaWV36h0oASYg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMTYx/MDAxNzk4MjU5MTA2OTc3.xr_LQ1MJ_F9DWIYC9l0f8xj00fByOmeWWZLKJF66zZUg.T-NSZTPnhC5mNFWTlfKpF8WWHSPT2s4WXAa523MMBdcg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfNDEg/MDAxNzk4MjU5MTM5OTAz.hFibAV54t-TFQpYUh81_ymMK5MRKWOsI61i117cfIOQg.rHXouyjcEpZY6ijRh7XO9IOcxlbTsaQu_JsZTR4YdDsg.JPEG/02_%EA%B8%B0%EC%A1%B4%EB%B3%B8%EC%B2%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfNjcg/MDAxNzk4MjU5MTQ2MTUy.U4po2RleEvdeBZ_J6Jz9Tkhbp1yZxdNHngObBPopOgYg.ipwJvqZUM1LyLpDjSl4_qBtbdrqOSKCI1UFrTCcJPWYg.JPEG/03_%EA%B5%90%EC%B2%B4%EC%A0%84%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMjQy/MDAxNzk4MjU5MTU2NjEx.XOG7KKdFcvQKZztWUr4i2-7oOgbPaFvSLj8hJa8YQZEg.gFz1VHmQtbMStLkeNyBH5pFo7ZzPAfPZkE4bdePVRDQg.JPEG/04_%ED%8C%8C%EC%9D%B8%EB%B7%B0EX1.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMTI5/MDAxNzk4MjU5MTYyMTQ3.tHLKZlEybQ7vbENoTAfxkNnxwMsE85_emmq_xWR-5mQg.pLEbtqTf7v5PALOpm2wSKognIITvad3z3r23NdOytP0g.JPEG/05_A%ED%95%84%EB%9F%AC%EB%B0%B0%EC%84%A0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMjQ0/MDAxNzk4MjU5MTc3NDUy.Us3iTOMb0LDfQwIJo2vAdDv6pQEBeBabUNiJZiyfs_wg.EnEHGoNGWI-dFeJKJQHIm-nphddexO-BAJ4tpPxmX1Ug.JPEG/06_%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMTgg/MDAxNzk4MjU5MTg0MTU2.Rf8osTvYcM47Whc2Vvkuo1JMBIS9WZXo5t6hyVwHaRQg.X_uqUUf0SrK_LYeNef_K4LdLVZztPnskzUcYxAmoCW0g.JPEG/07_%EC%A0%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfNzUg/MDAxNzk4MjU5MTg5MTA3.XYz3xcWc9ZzCzm4bSJCIL8jTDXowHPQBrMdcfAn9c1og.EGR8b40AQ1HgpnNOD9pChPmpCC8p-Mosa4DEct4-t5cg.JPEG/08_%ED%9B%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfODAg/MDAxNzk4MjU5MTk0OTc4.SxvxvEohB5CVQQklj766tovTzYxKd8Hrw5ECpqcT5wkg.Sf3cnxp_sEOcD_B-Bd3xHfUWw_eMny5CXl4TIF7Ts-Ag.JPEG/09_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfODQg/MDAxNzk4MjU4OTMwODY0.ZCRwcCeg5dqNAOBbcQH7lUtvRceZiu18fPummtgN9Asg.fbQucLfDU8DJXicUZ_uwSYvSX-tIP6xRjjR-_iHl8gEg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "text",
+        "text": "일산 덕이동 자동차 전장 전문점"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMjky/MDAxNzk4MjU5MDk0NzM5.RhIts8RNrAf_ms1q4ofBoeSDcUPjMqrxMBHdb8xg270g.Atrg1Txnbd-xxqx4d4HUwHKWC-uC9GnLaWV36h0oASYg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "블랙박스에 전원도 들어오고"
+      },
+      {
+        "type": "text",
+        "text": "화면도 켜지는데 정작 전방 영상이"
+      },
+      {
+        "type": "text",
+        "text": "나오지 않는다면 어떨까요?"
+      },
+      {
+        "type": "text",
+        "text": "평소 블랙박스 화면을 자주 확인하지 않으신다면"
+      },
+      {
+        "type": "text",
+        "text": "이런 증상이 발생해도 모르고 운행하시는"
+      },
+      {
+        "type": "text",
+        "text": "경우가 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘은 기존 블랙박스의 전방 화면이"
+      },
+      {
+        "type": "text",
+        "text": "나오지 않는 그랜저 IG 하이브리드 차량의"
+      },
+      {
+        "type": "text",
+        "text": "블랙박스 교체 작업을 소개해 드리겠습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMTYx/MDAxNzk4MjU5MTA2OTc3.xr_LQ1MJ_F9DWIYC9l0f8xj00fByOmeWWZLKJF66zZUg.T-NSZTPnhC5mNFWTlfKpF8WWHSPT2s4WXAa523MMBdcg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "오늘 입고된 차량은"
+      },
+      {
+        "type": "text",
+        "text": "현대 그랜저 IG 하이브리드입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존에 장착되어 있던 블랙박스를 철거하고"
+      },
+      {
+        "type": "text",
+        "text": "파인뷰 EX1 2채널 블랙박스와"
+      },
+      {
+        "type": "text",
+        "text": "관련 배선까지 모두 새롭게 교체하는 작업입니다."
+      },
+      {
+        "type": "text",
+        "text": "차량 : 그랜저 IG 하이브리드"
+      },
+      {
+        "type": "text",
+        "text": "기존 제품 : 뷰게라 블랙박스"
+      },
+      {
+        "type": "text",
+        "text": "교체 제품 : 파인뷰 EX1"
+      },
+      {
+        "type": "text",
+        "text": "작업 내용 : 기존 제품 및 배선 전체 교체"
+      },
+      {
+        "type": "text",
+        "text": "작업 시간 : 약 40분~1시간"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfNDEg/MDAxNzk4MjU5MTM5OTAz.hFibAV54t-TFQpYUh81_ymMK5MRKWOsI61i117cfIOQg.rHXouyjcEpZY6ijRh7XO9IOcxlbTsaQu_JsZTR4YdDsg.JPEG/02_%EA%B8%B0%EC%A1%B4%EB%B3%B8%EC%B2%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "기존에 사용하시던 뷰게라 블랙박스입니다."
+      },
+      {
+        "type": "text",
+        "text": "전원을 인가하면 뷰게라 로고가 나타나고"
+      },
+      {
+        "type": "text",
+        "text": "부팅도 진행됩니다."
+      },
+      {
+        "type": "text",
+        "text": "그런데 부팅이 완료된 후"
+      },
+      {
+        "type": "text",
+        "text": "화면을 확인해 보면 문제가 보입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfNjcg/MDAxNzk4MjU5MTQ2MTUy.U4po2RleEvdeBZ_J6Jz9Tkhbp1yZxdNHngObBPopOgYg.ipwJvqZUM1LyLpDjSl4_qBtbdrqOSKCI1UFrTCcJPWYg.JPEG/03_%EA%B5%90%EC%B2%B4%EC%A0%84%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "우측 상단의 작은 화면에는"
+      },
+      {
+        "type": "text",
+        "text": "후방카메라 영상이 나오고 있지만"
+      },
+      {
+        "type": "text",
+        "text": "전방 영상이 나와야 하는 부분은"
+      },
+      {
+        "type": "text",
+        "text": "검게 표시되고 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "날짜와 시간, 전압까지 표시되고 있어"
+      },
+      {
+        "type": "text",
+        "text": "얼핏 보면 작동하는 것처럼 보일 수 있는데요."
+      },
+      {
+        "type": "text",
+        "text": "블랙박스는 전원이 들어오는지만 확인해서는"
+      },
+      {
+        "type": "text",
+        "text": "실제 녹화 상태를 알기 어렵습니다."
+      },
+      {
+        "type": "text",
+        "text": "가끔은 전후방 화면과 함께"
+      },
+      {
+        "type": "text",
+        "text": "메모리카드에 저장된 영상도 직접 재생해"
+      },
+      {
+        "type": "text",
+        "text": "확인해 보시는 것이 좋습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMjQy/MDAxNzk4MjU5MTU2NjEx.XOG7KKdFcvQKZztWUr4i2-7oOgbPaFvSLj8hJa8YQZEg.gFz1VHmQtbMStLkeNyBH5pFo7ZzPAfPZkE4bdePVRDQg.JPEG/04_%ED%8C%8C%EC%9D%B8%EB%B7%B0EX1.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번 그랜저 IG 차량에 새롭게 장착할"
+      },
+      {
+        "type": "text",
+        "text": "파인뷰 EX1 블랙박스입니다."
+      },
+      {
+        "type": "text",
+        "text": "차량 전방과 후방을 촬영하는"
+      },
+      {
+        "type": "text",
+        "text": "2채널 제품으로 준비했습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 블랙박스와 제조사가 달라지는 만큼"
+      },
+      {
+        "type": "text",
+        "text": "이번 작업에서는 전원 배선과"
+      },
+      {
+        "type": "text",
+        "text": "후방카메라 연결 배선까지 모두 교체합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMTI5/MDAxNzk4MjU5MTYyMTQ3.tHLKZlEybQ7vbENoTAfxkNnxwMsE85_emmq_xWR-5mQg.pLEbtqTf7v5PALOpm2wSKognIITvad3z3r23NdOytP0g.JPEG/05_A%ED%95%84%EB%9F%AC%EB%B0%B0%EC%84%A0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "블랙박스 교체 작업에서"
+      },
+      {
+        "type": "text",
+        "text": "제가 중요하게 생각하는 부분 중 하나가"
+      },
+      {
+        "type": "text",
+        "text": "바로 배선 작업입니다."
+      },
+      {
+        "type": "text",
+        "text": "앞유리에 장착된 본체와"
+      },
+      {
+        "type": "text",
+        "text": "뒷유리의 후방카메라는 눈에 잘 보이지만"
+      },
+      {
+        "type": "text",
+        "text": "실제로 배선은 대부분 내장재 안쪽에"
+      },
+      {
+        "type": "text",
+        "text": "들어가 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "운전석 A필러 내장재를 탈거하고"
+      },
+      {
+        "type": "text",
+        "text": "기존 블랙박스 배선을 철거한 후"
+      },
+      {
+        "type": "text",
+        "text": "새로운 배선을 연결하고 정리해 줍니다."
+      },
+      {
+        "type": "text",
+        "text": "기존에 사용하던 전원선은 물론"
+      },
+      {
+        "type": "text",
+        "text": "차량 뒤쪽까지 이어지는 후방카메라"
+      },
+      {
+        "type": "text",
+        "text": "연결선도 함께 교체했습니다."
+      },
+      {
+        "type": "text",
+        "text": "작업이 끝나고 나면 보이지 않는 부분이지만"
+      },
+      {
+        "type": "text",
+        "text": "이렇게 작업 과정을 사진으로 남겨드립니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMjQ0/MDAxNzk4MjU5MTc3NDUy.Us3iTOMb0LDfQwIJo2vAdDv6pQEBeBabUNiJZiyfs_wg.EnEHGoNGWI-dFeJKJQHIm-nphddexO-BAJ4tpPxmX1Ug.JPEG/06_%ED%9B%84%EB%B0%A9%EC%B9%B4%EB%A9%94%EB%9D%BC.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "새롭게 장착한 후방카메라입니다."
+      },
+      {
+        "type": "text",
+        "text": "뒷유리 상단 중앙에 위치를 잡아 장착하고"
+      },
+      {
+        "type": "text",
+        "text": "연결 배선은 밖으로 길게 늘어지지 않도록"
+      },
+      {
+        "type": "text",
+        "text": "천장 내장재 쪽으로 정리했습니다."
+      },
+      {
+        "type": "text",
+        "text": "후방카메라는 장착 위치에 따라"
+      },
+      {
+        "type": "text",
+        "text": "촬영되는 범위가 달라지기 때문에"
+      },
+      {
+        "type": "text",
+        "text": "실제 화면을 보면서 확인해 줍니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfMTgg/MDAxNzk4MjU5MTg0MTU2.Rf8osTvYcM47Whc2Vvkuo1JMBIS9WZXo5t6hyVwHaRQg.X_uqUUf0SrK_LYeNef_K4LdLVZztPnskzUcYxAmoCW0g.JPEG/07_%EC%A0%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "파인뷰 EX1 장착을 마친 모습입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 블랙박스에서는 검게 보이던"
+      },
+      {
+        "type": "text",
+        "text": "전방 화면에 이제는 매장 내부의"
+      },
+      {
+        "type": "text",
+        "text": "진열장과 작업 공간이 보입니다."
+      },
+      {
+        "type": "text",
+        "text": "화면 상단의 2CH 표시와"
+      },
+      {
+        "type": "text",
+        "text": "하단의 REC 표시도 확인할 수 있습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfNzUg/MDAxNzk4MjU5MTg5MTA3.XYz3xcWc9ZzCzm4bSJCIL8jTDXowHPQBrMdcfAn9c1og.EGR8b40AQ1HgpnNOD9pChPmpCC8p-Mosa4DEct4-t5cg.JPEG/08_%ED%9B%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번에는 후방 화면으로 전환해 봅니다."
+      },
+      {
+        "type": "text",
+        "text": "차량 뒤쪽에 있는 매장 출입문이"
+      },
+      {
+        "type": "text",
+        "text": "화면에 나타나는 것을 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "전방과 후방을 각각 전환해 보면서"
+      },
+      {
+        "type": "text",
+        "text": "카메라의 촬영 방향과 화면 상태를 확인했습니다."
+      },
+      {
+        "type": "text",
+        "text": "교체 전 화면과 교체 후 화면을"
+      },
+      {
+        "type": "text",
+        "text": "함께 비교해 보시면 차이를"
+      },
+      {
+        "type": "text",
+        "text": "더 쉽게 확인하실 수 있습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfODAg/MDAxNzk4MjU5MTk0OTc4.SxvxvEohB5CVQQklj766tovTzYxKd8Hrw5ECpqcT5wkg.Sf3cnxp_sEOcD_B-Bd3xHfUWw_eMny5CXl4TIF7Ts-Ag.JPEG/09_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이렇게 그랜저 IG 하이브리드 차량의"
+      },
+      {
+        "type": "text",
+        "text": "파인뷰 EX1 블랙박스 교체 작업을"
+      },
+      {
+        "type": "text",
+        "text": "마무리했습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 뷰게라 블랙박스와 배선 철거부터"
+      },
+      {
+        "type": "text",
+        "text": "신제품 장착까지 작업 시간은"
+      },
+      {
+        "type": "text",
+        "text": "약 40분~1시간입니다."
+      },
+      {
+        "type": "text",
+        "text": "블랙박스 화면이 검게 나오거나"
+      },
+      {
+        "type": "text",
+        "text": "전방과 후방 중 한쪽 영상만 보인다면"
+      },
+      {
+        "type": "text",
+        "text": "그대로 사용하시기 전에"
+      },
+      {
+        "type": "text",
+        "text": "한 번쯤 점검받아 보시길 권해드립니다."
+      },
+      {
+        "type": "text",
+        "text": "일산, 고양, 파주, 김포 인근에서"
+      },
+      {
+        "type": "text",
+        "text": "블랙박스 교체 및 장착이 필요하시면"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리로 문의해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동"
+      },
+      {
+        "type": "text",
+        "text": "방문 전 미리 예약해 주시면"
+      },
+      {
+        "type": "text",
+        "text": "보다 원활한 작업이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "전화 상담이 어려우신 분들은"
+      },
+      {
+        "type": "text",
+        "text": "아래 네이버 예약 또는 카카오톡 상담을"
+      },
+      {
+        "type": "text",
+        "text": "이용해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "▼ 방문 예약 및 상담은 아래에서 가능합니다 ▼"
+      },
+      {
+        "type": "text",
+        "text": "12V STORY"
+      },
+      {
+        "type": "text",
+        "text": "일산 12볼트스토리 | 예약 · 상담"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리와 장착은 예약제로 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착"
+      },
+      {
+        "type": "text",
+        "text": "01 네이버 방문 예약"
+      },
+      {
+        "type": "text",
+        "text": "예약 카드에서 날짜와 시간을 선택해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "02 카카오톡 1:1 상담"
+      },
+      {
+        "type": "text",
+        "text": "수리 가능 여부나 부품이 궁금할 때"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "수리 문의 | 증상이 보이는 사진이나 짧은 영상"
+      },
+      {
+        "type": "text",
+        "text": "장착 문의 | 제품 모델명과 장착할 위치 사진"
+      },
+      {
+        "type": "text",
+        "text": "03 전화 상담 · 매장 안내"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리 홈페이지 ↗"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjZfODQg/MDAxNzk4MjU4OTMwODY0.ZCRwcCeg5dqNAOBbcQH7lUtvRceZiu18fPummtgN9Asg.fbQucLfDU8DJXicUZ_uwSYvSX-tIP6xRjjR-_iHl8gEg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224531391396?fromRss=true&trackingCode=rss",
+    "tags": [
+      "그랜저IG 하이브리드",
+      "블랙박스",
+      "그랜저IG블랙박스,그랜저IG하이브리드,파인뷰EX1,블랙박스교체,블랙박스전방화면불량,일산블랙박스,고양블랙박스,파주블랙박스,김포블랙박스,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224529394210",
     "date": "2026-12-24",
@@ -16741,150 +17474,6 @@ window.WORKS_DATA = [
     "tags": [
       "후방카메라",
       "그랜저TG / 순정"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224481537474",
-    "date": "2026-11-18",
-    "category": "후방카메라",
-    "car": "쏘나타 디엣지 / 원테이크 디지털 룸",
-    "title": "쏘나타 디엣지 / 원테이크 디지털 룸미러 / 실내형 후방카메라 / 잡소리 없이 이쁘게 설치 해드렸어요 ! [일산 파주 운정 김포 고양]",
-    "summary": "2024.11.18. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 쏘나타 디엣지 작업내용 : 원테이크 디지털 룸미러 블랙박스 작업시간 : 1시간 원테이크 DCM룸미러 블랙박스 장착을 위해 입고된 쏘나타디엣지 차량이 입고되었습니다 오늘 차량에 장착…",
-    "description": "2024.11.18. 2년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 쏘나타 디엣지 작업내용 : 원테이크 디지털 룸미러 블랙박스 작업시간 : 1시간 원테이크 DCM룸미러 블랙박스 장착을 위해 입고된 쏘나타디엣지 차량이 입고되었습니다 오늘 차량에 장착될 제품입니다 작업전 차량의 순정 룸미러 입니다 약간의 빛반사로 사진이 뿌옇게 나왔네... 12V STORY | 자동차 전장 전문",
-    "points": [],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNDExMThfMjcw/MDAxNzMxODg5MDY3NzM5.mCmsVwos6XYIcmo9Z96Zt3Er7ZjxSzNPBo9NHM70zDwg.zxA2QyuYuIwPKxhPDHqIPQkpjN9oT9aQ3COQgdN1pU8g.PNG/%C5%B8%C0%CC%C6%B2_%282%29.png?type=ffn480_320"
-    ],
-    "captions": [
-      "쏘나타 디엣지 / 원테이크 디지털 룸 · 쏘나타 디엣지 / 원테이크 디지털 룸미러 / 실내형 후방카메라 / 잡소리 없이 이쁘게 설치 해드렸어요 ! [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224481537474?fromRss=true&trackingCode=rss",
-    "tags": [
-      "후방카메라",
-      "쏘나타 디엣지 / 원테이크 디지털 룸"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224480949576",
-    "date": "2026-11-17",
-    "category": "후방카메라",
-    "car": "그랜져HG / 순정",
-    "title": "[일산 파주 운정 김포 고양] 그랜져HG / 순정후방카메라 장착 차량 / CCD 후방카메라로 교체",
-    "summary": "2018.11.17. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 그랜저HG 작업내용 : 순정후방카메라 고장으로 인한 CCD카메라로 교체 작업시간 : 1시간 후방카메라 고장으로 인해 겸사겸사 화질좋은 CCD후방카메라 교체 작업을 위해 입고된…",
-    "description": "2018.11.17. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 그랜저HG 작업내용 : 순정후방카메라 고장으로 인한 CCD카메라로 교체 작업시간 : 1시간 후방카메라 고장으로 인해 겸사겸사 화질좋은 CCD후방카메라 교체 작업을 위해 입고된 그랜져HG 차량입니다 차량 관리가 잘되어 있네요 ~~ 기스도 없어 보인다는 ... ㅎㅎ 입... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "기존 영상불량 원인과 모니터 입력 확인",
-      "순정 위치를 활용해 카메라 교체 및 배선 정리",
-      "후진 연동과 실제 화면 화질 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODExMTdfMjk4/MDAxNTQyNDE2OTc1NjA4.YXnCY8iN-EtFWjOo3C-hFEQKFEcUblRQx9w8qJ6NJXcg.7rN6wJR-G879DcHdNe2NR_Ry6DVWqcK5VybSPp2TpZAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "그랜져HG / 순정 · [일산 파주 운정 김포 고양] 그랜져HG / 순정후방카메라 장착 차량 / CCD 후방카메라로 교체 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224480949576?fromRss=true&trackingCode=rss",
-    "tags": [
-      "그랜져HG / 순정",
-      "후방카메라"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224480949450",
-    "date": "2026-11-17",
-    "category": "후방카메라",
-    "car": "뉴 SM3 / 아이나비 거치형 네비게",
-    "title": "뉴 SM3 / 아이나비 거치형 네비게이션에 / 화질좋고 화각좋은 CCD후방카메라 장착 [일산 파주 운정 김포 고양]",
-    "summary": "2020.11.17. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 뉴SM3 작업내용 : 후방카메라 장착 작업시간 : 1시간 이제막 운전을 시작한 고객님께서 후진에 많은 어려움이 있으셔서 후방카메라 장착을 위해 입고해 주셧습니다 차량에 기존에 장착…",
-    "description": "2020.11.17. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 뉴SM3 작업내용 : 후방카메라 장착 작업시간 : 1시간 이제막 운전을 시작한 고객님께서 후진에 많은 어려움이 있으셔서 후방카메라 장착을 위해 입고해 주셧습니다 차량에 기존에 장착되어 있던 네비게이션은 아이나비LS300 모델이구요 일반적으로 하는 매립이 아닌 거치형... 12V STORY | 자동차 전장 전문",
-    "points": [],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMDExMTdfMjQ5/MDAxNjA1NTgxMjY1MTI5._wzDqxCvEefQiBK1CcJsrw8ZEey_AO2k9djcNuoHgK8g.1tIKz6-4SRpUPrVwrlPKi7GKBQYfRpo_qDMkCK5IgF8g.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "뉴 SM3 / 아이나비 거치형 네비게 · 뉴 SM3 / 아이나비 거치형 네비게이션에 / 화질좋고 화각좋은 CCD후방카메라 장착 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224480949450?fromRss=true&trackingCode=rss",
-    "tags": [
-      "후방카메라",
-      "뉴 SM3 / 아이나비 거치형 네비게"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224480949334",
-    "date": "2026-11-17",
-    "category": "사이드미러",
-    "car": "올뉴모닝",
-    "title": "올뉴모닝 순정옵션 업그레이드 / 파워윈도우 / 전동접이 사이드미러 / 100% 순정부품 사용 [일산 파주 운정 김포 고양]",
-    "summary": "2020.11.17. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 올뉴모닝 작업내용 : 파워윈도우 / 전동접이 사이드미러 작업시간 : 4시간 수동형 닭발 창문을 파워 윈도우로 바꾸는 작업과 수동접이 수동조절 사이드미러를 전동접이와 전동조절 되는…",
-    "description": "2020.11.17. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 올뉴모닝 작업내용 : 파워윈도우 / 전동접이 사이드미러 작업시간 : 4시간 수동형 닭발 창문을 파워 윈도우로 바꾸는 작업과 수동접이 수동조절 사이드미러를 전동접이와 전동조절 되는 미러로 바꾸는 작업을 위해 입고된 깡통 올뉴모닝 차량입니다 업무용 차량으로 구매하셨는... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMDExMTdfMTA1/MDAxNjA1NTgyMDkzMjM0.l-GK7eEoLm8oEkfug-3LKzCOc3JX9xI-_tIBawuH1E4g.8U0ylTX5q3EvumpZxTJlcHD8UHXQ9pmJ1BX7LfBYpBog.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "올뉴모닝 · 올뉴모닝 순정옵션 업그레이드 / 파워윈도우 / 전동접이 사이드미러 / 100% 순정부품 사용 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224480949334?fromRss=true&trackingCode=rss",
-    "tags": [
-      "올뉴모닝",
-      "사이드미러"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224480949228",
-    "date": "2026-11-17",
-    "category": "사이드미러",
-    "car": "포드 익스플로러 20년식 / 와이드미",
-    "title": "포드 익스플로러 20년식 / 와이드미러 / 광각 사이드미러 / MK광각미러 Ver.2 교체 / BLIS 연동 / 광각미러로 사각지대 해소 [일산 파주 운정 김포",
-    "summary": "2021.11.17. 5년 전 오늘 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 포드 익스플로러 작업내용 : MK 광각미러 장착 작업시간 : 40분 20년식 포드 익스플로러 차량이 MK광각미러 교체 장착을 위해 입고되었습니다 아무래도 안전을 위해 교체하…",
-    "description": "2021.11.17. 5년 전 오늘 고양] 안녕하세요 12볼트스토리 입니다 작업차량 : 포드 익스플로러 작업내용 : MK 광각미러 장착 작업시간 : 40분 20년식 포드 익스플로러 차량이 MK광각미러 교체 장착을 위해 입고되었습니다 아무래도 안전을 위해 교체하시는듯 합니다 장착할 제품은 MK와이드 미러 제품이구요 BLis 기능과 깜빡이 기능이 들어간 버전... 12V STORY | 자동차 전장 전문",
-    "points": [],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMTExMTdfODYg/MDAxNjM3MTI3MjQxNzQ0.Z-N90M5OlIlUroABRUi5gXfRdwpknFb1jKY9U-cCumUg.5U2R358eoBvpcmZpfayyV1h8u36Q4Z12bU5ona9s1Iwg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "포드 익스플로러 20년식 / 와이드미 · 포드 익스플로러 20년식 / 와이드미러 / 광각 사이드미러 / MK광각미러 Ver.2 교체 / BLIS 연동 / 광각미러로 사각지대 해소 [일산 파주 운정 김포 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224480949228?fromRss=true&trackingCode=rss",
-    "tags": [
-      "사이드미러",
-      "포드 익스플로러 20년식 / 와이드미"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224480949122",
-    "date": "2026-11-17",
-    "category": "올인원·카플레이",
-    "car": "i40 매립 네비게이션 탈거후",
-    "title": "i40 매립 네비게이션 탈거후 안드로이드 올인원 시공 / 안드로이드 올인원 + 어라운드뷰 패키지 / 깔끔하게 설치해 드렸습니다 ![일산 파주 운정 김포 고양]",
-    "summary": "2022.11.17. 4년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : i40 작업내용 : 안드로이드 올인원 + 어라운드뷰 작업시간 : 4시간 기존에 매립되어 있는 네비게이션이 너무 사용하기 불편하셔서 탈거하고 안드로이드 올인원과 패키지 어라운드뷰 시…",
-    "description": "2022.11.17. 4년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : i40 작업내용 : 안드로이드 올인원 + 어라운드뷰 작업시간 : 4시간 기존에 매립되어 있는 네비게이션이 너무 사용하기 불편하셔서 탈거하고 안드로이드 올인원과 패키지 어라운드뷰 시공을 위해 예약해주시고 방문해 주신 I40 차량입니다 !! 오랜만에 보는 차량이네요 ^^ 입고... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종별 순정 오디오·모니터 구성 확인",
-      "마감재와 인터페이스를 맞춰 기능 연동",
-      "카플레이·안드로이드오토 및 순정 기능 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMjExMTdfMTM1/MDAxNjY4NjU3MzUxMjk5.vCzpNrX4SittHYg_tswb6fdoo_gXOR2I2cOxLjk_-D8g.qNTO3YZ-nKbqJJYdgHjwJAt9P4ZngmxcUwf3_NYiw7Mg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "i40 매립 네비게이션 탈거후 · i40 매립 네비게이션 탈거후 안드로이드 올인원 시공 / 안드로이드 올인원 + 어라운드뷰 패키지 / 깔끔하게 설치해 드렸습니다 ![일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224480949122?fromRss=true&trackingCode=rss",
-    "tags": [
-      "i40 매립 네비게이션 탈거후",
-      "올인원·카플레이"
     ],
     "source": "naver"
   }
