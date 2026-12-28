@@ -1,6 +1,542 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-27 18:28", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-28 10:09", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224533440660",
+    "date": "2026-12-28",
+    "category": "사이드미러",
+    "car": "니로",
+    "title": "니로 사이드미러 깜빡이 파손, 사이드리피터만 정품 신품으로 30분에 교체",
+    "summary": "사이드미러에 달려 있는 깜빡이가 깨졌는데 사이드미러를 통째로 교체해야 할까요? 사이드미러 자체는 멀쩡한데 일부분만 파손된 경우라면 전체 교체 비용이 부담스러울 수밖에 없죠. 일산 덕이동 자동차 전장 전문점 사용할 수 있는 기존 부품은 그대로 유지하고 분해했던 사이드미러를 다시 조립했습니다. 작업시간 : 30분 수리 문의 | 증상이 보이는 사진이나 짧은 영상",
+    "description": "사이드미러에 달려 있는 깜빡이가 깨졌는데 사이드미러를 통째로 교체해야 할까요? 사이드미러 자체는 멀쩡한데 일부분만 파손된 경우라면 전체 교체 비용이 부담스러울 수밖에 없죠. 일산 덕이동 자동차 전장 전문점 오늘 소개해 드릴 작업은 기아 니로 하이브리드 차량의 사이드리피터 파손 부분수리입니다. 이번에 입고된 니로 차량은 조수석 사이드미러에 장착되어 있는 방향지시등이 파손된 상태였습니다. 흔히 사이드미러 깜빡이라고 부르는 부품을 사이드리피터라고 합니다. 자세히 보시면 사이드리피터 가운데 부분이 깨져 있는 모습을 확인할 수 있습니다. 파손된 부위에는 투명 테이프를 붙여 임시로 사용하고 계셨는데요. 사이드미러 전체를 교체하지 않고 파손된 부분만 수리하는 방향으로 작업을 진행했습니다. ■ 니로 사이드미러 탈거 및 파손 상태 확인 먼저 차량에서 조수석 사이드미러를 탈거해 작업대로 옮겨줍니다. 차량에 장착되어 있을 때보다 파손된 부분이 조금 더 잘 보이네요. 사이드리피터와 주변 커버까지 투명 테이프가 붙어 있는 상태입니다. 테이프를 제거하고 확인해 보니 사이드리피터 렌즈 가운데 부분이 깨지고 주변으로 균열이 발생해 있었습니다. 이렇게 렌즈가 파손되어 있으면 비가 오거나 세차를 할 때 내부로 물이 들어갈 수 있습니다. 현재 점등이 되더라도 파손된 상태로 계속 사용하는 것보다는 해당 부품을 교체해 주는 것이 좋습니다. ■ 사이드미러 전체 교체 없이 부분수리 사이드미러 유리와 커버를 분리하고 내부에 장착되어 있는 사이드리피터를 탈거해 줍니다. 이번 니로 차량은 기존 사이드미러 본체와 커버를 그대로 사용할 수 있어 파손된 사이드리피터만 교체했습니다. 사이드미러에 문제가 생겼다고 해서 모든 경우에 전체 교체가 필요한 것은 아닙니다. 어느 부분이 파손되었는지, 기존 부품을 사용할 수 있는 상태인지에 따라 부분수리가 가능합니다. ■ 기아 정품 신품 사이드리피터 교체 위쪽이 이번에 장착할 정품 신품이고 아래쪽이 차량에서 탈거한 기존 부품입니다. 두 부품을 나란히 놓고 비교해 보니 기존 사이드리피터의 파손 부위가 확실하게 눈에 들어오네요. 이번 작업에는 기아 정품 신품 사이드리피터를 사용했습니다. 사용할 수 있는 기존 부품은 그대로 유지하고 파손된 부품만 교체하기 때문에 사이드미러 전체 교체 대비 비용 부담을 줄일 수 있습니다. ■ 교체 완료 및 방향지시등 점등 확인 주황색 방향지시등이 정상적으로 작업시간 : 30분",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTAw/MDAxNzk4NDE4NjM0NzIy.-6eVDVbwHlTttLWZmT6H0SN4sh0KQpoSTsdW3gMqaBMg.lsPLMVyKrDfwRbCwrAtiVY71uB8BIVXVG1uuJNCI3QIg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfOTYg/MDAxNzk4NDE4NjQxMjYz.JkWYKV48-NwYz9GErwmg0DsFe88EMrfa7gbU9o-Qmm8g.dt0zEuPYtRNMF2SQfftqw9uus350lQpiGm1ncpEJF0Mg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMjI2/MDAxNzk4NDE4NjUxMDY1.5XOP_a8zAi0t0caBMSAoHJnM_-p3VbxSOGC9sxaeEdUg.LaviMRRPB6ZYYOgLy6eJCSg1A4YPH7D5RRnFv8R75O0g.JPEG/02_%EB%A6%AC%ED%94%BC%ED%84%B0%ED%8C%8C%EC%86%90.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMjQw/MDAxNzk4NDE4NjU5MDAy.Gkt8j9P1A_WC98ElwpGnCYbwMpcQvk26r6--GzqbBmog.M8auS7x8JjKXfI8_RBDBbV4NcmuX7gYN6A5UeCvM_pMg.JPEG/03_%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMzYg/MDAxNzk4NDE4NjY2Mjcw.JPsSm7oVOLsJcbApGqXRc7O3eHCQ34cuLLXyTErmoKMg.lL65cVhRh0k6P6mh1I3nu8MHaLqbj4rvCEKMVvWC0cQg.JPEG/04_%ED%85%8C%EC%9D%B4%ED%94%84%EB%B6%80%EC%B0%A9%EC%83%81%ED%83%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTQ2/MDAxNzk4NDE4NjczOTcz.0oPjxmGkmjmHPPXp4WS3BP1dhPcRcC_EpCDXc3agN_0g.iZq9J-VoPGyrt3_OiMq-LI-1x0Ep1D1dX2RVx_eguL4g.JPEG/05_%ED%8C%8C%EC%86%90%EB%B6%80%EC%9C%84%EA%B7%BC%EC%A0%91.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfODQg/MDAxNzk4NDE4Njc0MDA0.UlXsPFhrBBDUjilcBZcXIr4VUSWhAruCqqtt5gkUhUkg.VDJNXa-0Jw9Wo1KX1U5PVN3h60uGR06jk2ZDVbw4azUg.JPEG/06_%EB%A0%8C%EC%A6%88%EA%B7%A0%EC%97%B4.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMzEg/MDAxNzk4NDE4NjgyNjM5.CeT5YcUpS_7pgWt7s2Jt5ne5TMH8DLHOfM3YE8L2uSYg.4r0NAJeYdowhm_ap1WjjmDnMXrQENk4rlJ5IdgNVAZgg.JPEG/07_%EB%82%B4%EB%B6%80%EB%B6%84%ED%95%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTQ0/MDAxNzk4NDE4Njg3NTkw.eOMSYENfSPXgGtptlxDkLZSgUPcrNlv9nndHMrJoTSUg.0Lo9LuKaYNWAg14MzcdJAXu9vE6ZLzfIwM9ovZ0vsVYg.JPEG/08_%EC%A0%95%ED%92%88%EC%8B%A0%ED%92%88%EB%B9%84%EA%B5%90.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTQ0/MDAxNzk4NDE4Njk4NzEx.Xbb1r38iiQjWL52hE41zAAEtY4ltuxjtueO5VGPwr-0g.taEIE3cdNe0deqLkbD8jxgIndc29XUneJTGP-FuFaf4g.JPEG/09_%EC%9E%A5%EC%B0%A9%EC%99%84%EB%A3%8C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTkw/MDAxNzk4NDE4NzA0NjM0._jRLlan2FwoPDEgZFN6T9Q6QtVNrSlPT7e-IJ-Q0a3Ug.MwDRaJ6exSbfTE94jvo3lC2UvLoTWVn4ftQ2ehlnNJsg.JPEG/10_%EC%A0%90%EB%93%B1%ED%99%95%EC%9D%B8.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMjQy/MDAxNzk4NDE4Nzc1Mzg5.7aDWQqWKACJjZZ6Du5Mj5jHToXWB1pmHGKYCOReO3zYg.fxDVK_6aaYYFuse2Dh92kfZaR2jvtF7zLO71CIS62ggg.JPEG/11_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTEz/MDAxNzk4NDE4NTc5Njcw.Dx9peIHbwIN_RF4lGw1N9OKoGdbpES3E7qbVS_Z9N6sg.Z6lMrPjX3oMIDPPWWa0PI9OFZSqexcvUyImnUkaVCuUg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "text",
+        "text": "사이드미러에 달려 있는 깜빡이가 깨졌는데"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러를 통째로 교체해야 할까요?"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTAw/MDAxNzk4NDE4NjM0NzIy.-6eVDVbwHlTttLWZmT6H0SN4sh0KQpoSTsdW3gMqaBMg.lsPLMVyKrDfwRbCwrAtiVY71uB8BIVXVG1uuJNCI3QIg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 자체는 멀쩡한데"
+      },
+      {
+        "type": "text",
+        "text": "일부분만 파손된 경우라면"
+      },
+      {
+        "type": "text",
+        "text": "전체 교체 비용이 부담스러울 수밖에 없죠."
+      },
+      {
+        "type": "text",
+        "text": "일산 덕이동 자동차 전장 전문점"
+      },
+      {
+        "type": "text",
+        "text": "오늘 소개해 드릴 작업은"
+      },
+      {
+        "type": "text",
+        "text": "기아 니로 하이브리드 차량의"
+      },
+      {
+        "type": "text",
+        "text": "사이드리피터 파손 부분수리입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfOTYg/MDAxNzk4NDE4NjQxMjYz.JkWYKV48-NwYz9GErwmg0DsFe88EMrfa7gbU9o-Qmm8g.dt0zEuPYtRNMF2SQfftqw9uus350lQpiGm1ncpEJF0Mg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번에 입고된 니로 차량은"
+      },
+      {
+        "type": "text",
+        "text": "조수석 사이드미러에 장착되어 있는"
+      },
+      {
+        "type": "text",
+        "text": "방향지시등이 파손된 상태였습니다."
+      },
+      {
+        "type": "text",
+        "text": "흔히 사이드미러 깜빡이라고 부르는"
+      },
+      {
+        "type": "text",
+        "text": "부품을 사이드리피터라고 합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMjI2/MDAxNzk4NDE4NjUxMDY1.5XOP_a8zAi0t0caBMSAoHJnM_-p3VbxSOGC9sxaeEdUg.LaviMRRPB6ZYYOgLy6eJCSg1A4YPH7D5RRnFv8R75O0g.JPEG/02_%EB%A6%AC%ED%94%BC%ED%84%B0%ED%8C%8C%EC%86%90.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "자세히 보시면 사이드리피터 가운데 부분이"
+      },
+      {
+        "type": "text",
+        "text": "깨져 있는 모습을 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "파손된 부위에는 투명 테이프를 붙여"
+      },
+      {
+        "type": "text",
+        "text": "임시로 사용하고 계셨는데요."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 전체를 교체하지 않고"
+      },
+      {
+        "type": "text",
+        "text": "파손된 부분만 수리하는 방향으로"
+      },
+      {
+        "type": "text",
+        "text": "작업을 진행했습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 니로 사이드미러 탈거 및 파손 상태 확인"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMjQw/MDAxNzk4NDE4NjU5MDAy.Gkt8j9P1A_WC98ElwpGnCYbwMpcQvk26r6--GzqbBmog.M8auS7x8JjKXfI8_RBDBbV4NcmuX7gYN6A5UeCvM_pMg.JPEG/03_%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "먼저 차량에서 조수석 사이드미러를"
+      },
+      {
+        "type": "text",
+        "text": "탈거해 작업대로 옮겨줍니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMzYg/MDAxNzk4NDE4NjY2Mjcw.JPsSm7oVOLsJcbApGqXRc7O3eHCQ34cuLLXyTErmoKMg.lL65cVhRh0k6P6mh1I3nu8MHaLqbj4rvCEKMVvWC0cQg.JPEG/04_%ED%85%8C%EC%9D%B4%ED%94%84%EB%B6%80%EC%B0%A9%EC%83%81%ED%83%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "차량에 장착되어 있을 때보다"
+      },
+      {
+        "type": "text",
+        "text": "파손된 부분이 조금 더 잘 보이네요."
+      },
+      {
+        "type": "text",
+        "text": "사이드리피터와 주변 커버까지"
+      },
+      {
+        "type": "text",
+        "text": "투명 테이프가 붙어 있는 상태입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTQ2/MDAxNzk4NDE4NjczOTcz.0oPjxmGkmjmHPPXp4WS3BP1dhPcRcC_EpCDXc3agN_0g.iZq9J-VoPGyrt3_OiMq-LI-1x0Ep1D1dX2RVx_eguL4g.JPEG/05_%ED%8C%8C%EC%86%90%EB%B6%80%EC%9C%84%EA%B7%BC%EC%A0%91.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfODQg/MDAxNzk4NDE4Njc0MDA0.UlXsPFhrBBDUjilcBZcXIr4VUSWhAruCqqtt5gkUhUkg.VDJNXa-0Jw9Wo1KX1U5PVN3h60uGR06jk2ZDVbw4azUg.JPEG/06_%EB%A0%8C%EC%A6%88%EA%B7%A0%EC%97%B4.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "테이프를 제거하고 확인해 보니"
+      },
+      {
+        "type": "text",
+        "text": "사이드리피터 렌즈 가운데 부분이 깨지고"
+      },
+      {
+        "type": "text",
+        "text": "주변으로 균열이 발생해 있었습니다."
+      },
+      {
+        "type": "text",
+        "text": "이렇게 렌즈가 파손되어 있으면"
+      },
+      {
+        "type": "text",
+        "text": "비가 오거나 세차를 할 때"
+      },
+      {
+        "type": "text",
+        "text": "내부로 물이 들어갈 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "현재 점등이 되더라도"
+      },
+      {
+        "type": "text",
+        "text": "파손된 상태로 계속 사용하는 것보다는"
+      },
+      {
+        "type": "text",
+        "text": "해당 부품을 교체해 주는 것이 좋습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 사이드미러 전체 교체 없이 부분수리"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMzEg/MDAxNzk4NDE4NjgyNjM5.CeT5YcUpS_7pgWt7s2Jt5ne5TMH8DLHOfM3YE8L2uSYg.4r0NAJeYdowhm_ap1WjjmDnMXrQENk4rlJ5IdgNVAZgg.JPEG/07_%EB%82%B4%EB%B6%80%EB%B6%84%ED%95%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 유리와 커버를 분리하고"
+      },
+      {
+        "type": "text",
+        "text": "내부에 장착되어 있는 사이드리피터를"
+      },
+      {
+        "type": "text",
+        "text": "탈거해 줍니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 니로 차량은 기존 사이드미러 본체와"
+      },
+      {
+        "type": "text",
+        "text": "커버를 그대로 사용할 수 있어"
+      },
+      {
+        "type": "text",
+        "text": "파손된 사이드리피터만 교체했습니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러에 문제가 생겼다고 해서"
+      },
+      {
+        "type": "text",
+        "text": "모든 경우에 전체 교체가 필요한 것은 아닙니다."
+      },
+      {
+        "type": "text",
+        "text": "어느 부분이 파손되었는지,"
+      },
+      {
+        "type": "text",
+        "text": "기존 부품을 사용할 수 있는 상태인지에 따라"
+      },
+      {
+        "type": "text",
+        "text": "부분수리가 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 기아 정품 신품 사이드리피터 교체"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTQ0/MDAxNzk4NDE4Njg3NTkw.eOMSYENfSPXgGtptlxDkLZSgUPcrNlv9nndHMrJoTSUg.0Lo9LuKaYNWAg14MzcdJAXu9vE6ZLzfIwM9ovZ0vsVYg.JPEG/08_%EC%A0%95%ED%92%88%EC%8B%A0%ED%92%88%EB%B9%84%EA%B5%90.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "위쪽이 이번에 장착할 정품 신품이고"
+      },
+      {
+        "type": "text",
+        "text": "아래쪽이 차량에서 탈거한 기존 부품입니다."
+      },
+      {
+        "type": "text",
+        "text": "두 부품을 나란히 놓고 비교해 보니"
+      },
+      {
+        "type": "text",
+        "text": "기존 사이드리피터의 파손 부위가"
+      },
+      {
+        "type": "text",
+        "text": "확실하게 눈에 들어오네요."
+      },
+      {
+        "type": "text",
+        "text": "이번 작업에는 기아 정품 신품"
+      },
+      {
+        "type": "text",
+        "text": "사이드리피터를 사용했습니다."
+      },
+      {
+        "type": "text",
+        "text": "사용할 수 있는 기존 부품은 그대로 유지하고"
+      },
+      {
+        "type": "text",
+        "text": "파손된 부품만 교체하기 때문에"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 전체 교체 대비"
+      },
+      {
+        "type": "text",
+        "text": "비용 부담을 줄일 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 교체 완료 및 방향지시등 점등 확인"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTQ0/MDAxNzk4NDE4Njk4NzEx.Xbb1r38iiQjWL52hE41zAAEtY4ltuxjtueO5VGPwr-0g.taEIE3cdNe0deqLkbD8jxgIndc29XUneJTGP-FuFaf4g.JPEG/09_%EC%9E%A5%EC%B0%A9%EC%99%84%EB%A3%8C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "새로운 사이드리피터를 장착하고"
+      },
+      {
+        "type": "text",
+        "text": "분해했던 사이드미러를 다시 조립했습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존에 붙어 있던 테이프와"
+      },
+      {
+        "type": "text",
+        "text": "깨진 렌즈가 사라지니"
+      },
+      {
+        "type": "text",
+        "text": "외관도 한결 깔끔해졌습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTkw/MDAxNzk4NDE4NzA0NjM0._jRLlan2FwoPDEgZFN6T9Q6QtVNrSlPT7e-IJ-Q0a3Ug.MwDRaJ6exSbfTE94jvo3lC2UvLoTWVn4ftQ2ehlnNJsg.JPEG/10_%EC%A0%90%EB%93%B1%ED%99%95%EC%9D%B8.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "마지막으로 방향지시등을 작동시켜"
+      },
+      {
+        "type": "text",
+        "text": "사이드리피터 점등 상태를 확인합니다."
+      },
+      {
+        "type": "text",
+        "text": "주황색 방향지시등이 정상적으로"
+      },
+      {
+        "type": "text",
+        "text": "점등되는 것을 확인하고 작업을 마무리했습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 니로 사이드리피터 부분수리 작업 내역"
+      },
+      {
+        "type": "text",
+        "text": "차량 : 기아 니로 하이브리드"
+      },
+      {
+        "type": "text",
+        "text": "작업 부위 : 조수석 사이드미러"
+      },
+      {
+        "type": "text",
+        "text": "작업 내용 : 파손된 사이드리피터 교체"
+      },
+      {
+        "type": "text",
+        "text": "사용 부품 : 기아 정품 신품"
+      },
+      {
+        "type": "text",
+        "text": "작업시간 : 30분"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMjQy/MDAxNzk4NDE4Nzc1Mzg5.7aDWQqWKACJjZZ6Du5Mj5jHToXWB1pmHGKYCOReO3zYg.fxDVK_6aaYYFuse2Dh92kfZaR2jvtF7zLO71CIS62ggg.JPEG/11_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 깜빡이가 깨졌거나"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 일부가 파손되어"
+      },
+      {
+        "type": "text",
+        "text": "전체 교체를 고민하고 계신다면"
+      },
+      {
+        "type": "text",
+        "text": "부분수리가 가능한지 먼저 확인해 보세요."
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식, 운전석과 조수석 구분,"
+      },
+      {
+        "type": "text",
+        "text": "파손된 부분의 사진을 함께 보내주시면"
+      },
+      {
+        "type": "text",
+        "text": "보다 정확한 상담이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "부분수리 가능 여부는 차량과"
+      },
+      {
+        "type": "text",
+        "text": "실제 파손 상태에 따라 달라질 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "일산, 고양, 파주, 김포 인근에서"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 수리 전문점을 찾고 계신다면"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리로 문의해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "방문 전 미리 예약해 주시면"
+      },
+      {
+        "type": "text",
+        "text": "보다 원활한 작업이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "전화 상담이 어려우신 분들은"
+      },
+      {
+        "type": "text",
+        "text": "아래 네이버 예약 또는 카카오톡 상담을"
+      },
+      {
+        "type": "text",
+        "text": "이용해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "▼ 방문 예약 및 상담은 아래에서 가능합니다 ▼"
+      },
+      {
+        "type": "text",
+        "text": "12V STORY"
+      },
+      {
+        "type": "text",
+        "text": "일산 12볼트스토리 | 예약 · 상담"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리와 장착은 예약제로 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착"
+      },
+      {
+        "type": "text",
+        "text": "01 네이버 방문 예약"
+      },
+      {
+        "type": "text",
+        "text": "예약 카드에서 날짜와 시간을 선택해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "02 카카오톡 1:1 상담"
+      },
+      {
+        "type": "text",
+        "text": "수리 가능 여부나 부품이 궁금할 때"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "수리 문의 | 증상이 보이는 사진이나 짧은 영상"
+      },
+      {
+        "type": "text",
+        "text": "장착 문의 | 제품 모델명과 장착할 위치 사진"
+      },
+      {
+        "type": "text",
+        "text": "03 전화 상담 · 매장 안내"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리 홈페이지 ↗"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTEz/MDAxNzk4NDE4NTc5Njcw.Dx9peIHbwIN_RF4lGw1N9OKoGdbpES3E7qbVS_Z9N6sg.Z6lMrPjX3oMIDPPWWa0PI9OFZSqexcvUyImnUkaVCuUg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224533440660?fromRss=true&trackingCode=rss",
+    "tags": [
+      "니로",
+      "사이드미러",
+      "니로,기아니로,니로하이브리드,니로사이드미러,니로사이드미러수리,니로사이드리피터,니로사이드리피터교체,니로사이드미러부분수리,니로깜빡이,니로방향지시등,사이드미러수리,사이드미러부분수리,사이드리피터,사이드리피터교체,사이드리피터파손,사이드미러깜빡이,사이드미러깜빡이교체,사이드미러방향지시등,사이드미러파손,사이드미러정품교체,일산사이드미러수리,고양사이드미러수리,파주사이드미러수리,김포사이드미러수리,일산사이드미러부분수리,덕이동사이드미러수리,운정사이드미러수리,일산자동차전장,사이드미러수리전문점,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224532468487",
     "date": "2026-12-27",
@@ -17507,32 +18043,6 @@ window.WORKS_DATA = [
     "tags": [
       "K9",
       "사이드미러"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224482732920",
-    "date": "2026-11-19",
-    "category": "순정옵션",
-    "car": "LF쏘나타 뉴라이즈 / 순정 크루즈",
-    "title": "LF쏘나타 뉴라이즈 / 순정 크루즈 컨트롤 / 정속주행장치 / 순정 오토라이트 장착 / 순정품으로 순정 퀄리티 시공해드렸어요 ! [일산 파주 운정 김포 고양]",
-    "summary": "2025.11.19. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : LF쏘나타 뉴라이즈 작업내용 : 크루즈컨트롤 장착 작업시간 : 30분 이내 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "description": "2025.11.19. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : LF쏘나타 뉴라이즈 작업내용 : 크루즈컨트롤 장착 작업시간 : 30분 이내 12볼트스토리 채널홈을 폰으로 접속해보세요. LF쏘나타 뉴라이즈 차량이 정속주행장치 장착을 위해 부품을 구입해서 방문해 주셨습니다 ^^ 우선 작업전 차량의 모습입니다 우측 핸들리모콘 부분이 뭔... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 연식과 옵션 사양 확인",
-      "순정 방식에 맞춰 부품·배선 작업",
-      "시공 후 기능 작동과 오류 여부 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNTExMTlfODMg/MDAxNzYzNTEzNjE3NjQ3.QVE9A-IplaHeE4Cp84lzNB5rzuRWMRJuL4eJSRm0UlQg.v0IiGF-BJ3x7Ub1_zz4tNqtXQBeUOj6D-MUvpRb1BJMg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "LF쏘나타 뉴라이즈 / 순정 크루즈 · LF쏘나타 뉴라이즈 / 순정 크루즈 컨트롤 / 정속주행장치 / 순정 오토라이트 장착 / 순정품으로 순정 퀄리티 시공해드렸어요 ! [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224482732920?fromRss=true&trackingCode=rss",
-    "tags": [
-      "LF쏘나타 뉴라이즈 / 순정 크루즈",
-      "순정옵션"
     ],
     "source": "naver"
   }
