@@ -1,6 +1,419 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-28 10:09", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-28 17:11", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224533604360",
+    "date": "2026-12-28",
+    "category": "기타작업",
+    "car": "작업차량",
+    "title": "일산 파주 운정 김포 고양]벨로스터 JS / 실내엠비언트 무드등 / RGB LED 풋등 / 사운드모듈 포함 / 1열 2열 시공",
+    "summary": "[일산 파주 운정 김포 고양]벨로스터 JS / 실내엠비언트 무드등 / RGB LED 풋등 / 사운드모듈 포함 / 1열 2열 시공 작업차량 : 벨로스터JS 작업내용 : RGB 풋등 1열 ,2열 작업시간 : 30분 RGB풋등 시공을 위해 입고된 벨로스터 차량입니다 입고된 차량은 JS차량이구요 엠블럼은 N 이 붙어있는데 겉만 보고 알수가 없다보니 실내에 탑승해서 기어를 보고 어라???",
+    "description": "[일산 파주 운정 김포 고양]벨로스터 JS / 실내엠비언트 무드등 / RGB LED 풋등 / 사운드모듈 포함 / 1열 2열 시공 작업차량 : 벨로스터JS 작업내용 : RGB 풋등 1열 ,2열 작업시간 : 30분 RGB풋등 시공을 위해 입고된 벨로스터 차량입니다 입고된 차량은 JS차량이구요 엠블럼은 N 이 붙어있는데 겉만 보고 알수가 없다보니 실내에 탑승해서 기어를 보고 어라??? 이건뭐지 ??? 한참고민 했네요 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjhfMjUz/MDAxNTQ1OTcxNTg3NjM5.GbflAoxwZNb3prKV7eIBUnOkbjvAl-KxPPQADBYQrP4g.Y4I-yZpv3lNCi-eOuQ3bzlXkGkh087unXz2QNOIg-cMg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAxODEyMjhfMjUz/MDAxNTQ1OTcxNTg3NjM5.GbflAoxwZNb3prKV7eIBUnOkbjvAl-KxPPQADBYQrP4g.Y4I-yZpv3lNCi-eOuQ3bzlXkGkh087unXz2QNOIg-cMg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "[일산 파주 운정 김포 고양]벨로스터 JS / 실내엠비언트 무드등 / RGB LED 풋등 / 사운드모듈 포함 / 1열 2열 시공"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 벨로스터JS 작업내용 : RGB 풋등 1열 ,2열 작업시간 : 30분 RGB풋등 시공을 위해 입고된 벨로스터 차량입니다 입고된 차량은 JS차량이구요 엠블럼은 N 이 붙어있는데 겉만 보고 알수가 없다보니 실내에 탑승해서 기어를 보고 어라??? 이건뭐지 ??? 한참고민 했네요 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224533604360?fromRss=true&trackingCode=rss",
+    "tags": [
+      "작업차량",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224533604097",
+    "date": "2026-12-28",
+    "category": "기타작업",
+    "car": "그랜저HG",
+    "title": "그랜저 HG / 순정형 원격시동 경보기 / 이지카 E300 / 순정리모콘으로 원격시동 / 저전압시동 / 근접도어 지원[일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 그랜저 HG 작업내용 : 원격시동경보기 작업시간 : 1시간 30분 겨울이 다가오면서 원격시동 경보기 장착을 위해 예약해주시고 방문해주신 그랜저 HG 차량입니다 오늘 장착될 제품은 이지카E300 제품이구요 매직카M8 제품과 고민하시다 스마트폰을 사용해 시동을 걸수 있는 ...",
+    "description": "작업차량 : 그랜저 HG 작업내용 : 원격시동경보기 작업시간 : 1시간 30분 겨울이 다가오면서 원격시동 경보기 장착을 위해 예약해주시고 방문해주신 그랜저 HG 차량입니다 오늘 장착될 제품은 이지카E300 제품이구요 매직카M8 제품과 고민하시다 스마트폰을 사용해 시동을 걸수 있는 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMjhfMTg3/MDAxNjA5MTE3MzE1Njkw.zSJy_i13vGDXPqitjcpilr_OepSNYaioUQdYMb_y_WIg.OSgeY2tQ0-Am6qXuTwR1y4MdbZ-i-gHZNK9f42Xj3IAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMjhfMTg3/MDAxNjA5MTE3MzE1Njkw.zSJy_i13vGDXPqitjcpilr_OepSNYaioUQdYMb_y_WIg.OSgeY2tQ0-Am6qXuTwR1y4MdbZ-i-gHZNK9f42Xj3IAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 그랜저 HG 작업내용 : 원격시동경보기 작업시간 : 1시간 30분 겨울이 다가오면서 원격시동 경보기 장착을 위해 예약해주시고 방문해주신 그랜저 HG 차량입니다 오늘 장착될 제품은 이지카E300 제품이구요 매직카M8 제품과 고민하시다 스마트폰을 사용해 시동을 걸수 있는 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224533604097?fromRss=true&trackingCode=rss",
+    "tags": [
+      "그랜저HG",
+      "기타작업"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224533603883",
+    "date": "2026-12-28",
+    "category": "사이드미러",
+    "car": "그랜저",
+    "title": "더뉴그랜저 하이브리드 / 사이드미러 주차중 파손으로 부분수리 / 사이드미러 테두리 교체 / 전체교체하시면 많이 비싸요!! 저렴하게 부분수리 하세요 !![일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 더뉴그랜저 작업내용 : 사이드미러 파손수리 작업시간 : 1시간 이내 사이드미러가 파손된 더뉴그랜저 차량이 입고되었습니다 요즘 차량의 사이드미러가격이 정말 비싼건 알고계시죠 ?? 물론 기능이 추가되고 옵션이 늘다보니 그럴수 있는데요 .. 그래도 테두리가 파손되거나 해... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 더뉴그랜저 작업내용 : 사이드미러 파손수리 작업시간 : 1시간 이내 사이드미러가 파손된 더뉴그랜저 차량이 입고되었습니다 요즘 차량의 사이드미러가격이 정말 비싼건 알고계시죠 ?? 물론 기능이 추가되고 옵션이 늘다보니 그럴수 있는데요 .. 그래도 테두리가 파손되거나 해... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMjhfMjUy/MDAxNjQwNjU5MTE2MDI5.V_WkNnm0g6Vzbt_W8OfOn_4qhGdssSWvV9cm3Y-aB14g.DhtwMz-bqePu6jRkHF4IyGmHC-28B_0V8rg6ak-1SuYg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMjhfMjUy/MDAxNjQwNjU5MTE2MDI5.V_WkNnm0g6Vzbt_W8OfOn_4qhGdssSWvV9cm3Y-aB14g.DhtwMz-bqePu6jRkHF4IyGmHC-28B_0V8rg6ak-1SuYg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 더뉴그랜저 작업내용 : 사이드미러 파손수리 작업시간 : 1시간 이내 사이드미러가 파손된 더뉴그랜저 차량이 입고되었습니다 요즘 차량의 사이드미러가격이 정말 비싼건 알고계시죠 ?? 물론 기능이 추가되고 옵션이 늘다보니 그럴수 있는데요 .. 그래도 테두리가 파손되거나 해..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224533603883?fromRss=true&trackingCode=rss",
+    "tags": [
+      "그랜저",
+      "사이드미러"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224533603664",
+    "date": "2026-12-28",
+    "category": "후방카메라",
+    "car": "캐스퍼 신차 / 네비게이션 매립",
+    "title": "캐스퍼 신차 / 네비게이션 매립 / 후방카메라 장착 / 가성비 좋은 제품으로 부담없이 네비게이션 매립하기 ! 편리하게 사용가능하세요 [일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 케스퍼 작업내용 : 네비게이션 매립 작업시간 : 2시간 네비게이션 매립을 위해 12볼트스토리에 입고된 캐스퍼 차량입니다 썬팅과 블랙박스는 작업 하시고 바로 방문해 주셨네요 오셨네요 ㅎㅎ 신차입니다 ~~ 입고된 차량의 순정 오디오 모습입니다 차량의 등급이 높지 않다보니 ...",
+    "description": "작업차량 : 케스퍼 작업내용 : 네비게이션 매립 작업시간 : 2시간 네비게이션 매립을 위해 12볼트스토리에 입고된 캐스퍼 차량입니다 썬팅과 블랙박스는 작업 하시고 바로 방문해 주셨네요 오셨네요 ㅎㅎ 신차입니다 ~~ 입고된 차량의 순정 오디오 모습입니다 차량의 등급이 높지 않다보니 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMjhfMjA5/MDAxNzAzNzMzOTI1NzYy.MdsRdP2YzqmfLLH_ffm7xZL40lyYmQJHZhV49iF_UxUg.9FDgx_QjfhCggdXc8YDJ64NAsh2RaUJjBxOjLngSRU0g.PNG.uh2816/%C5%B8%C0%CC%C6%B2_-_%BA%B9%BB%E7%BA%BB.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMjhfMjA5/MDAxNzAzNzMzOTI1NzYy.MdsRdP2YzqmfLLH_ffm7xZL40lyYmQJHZhV49iF_UxUg.9FDgx_QjfhCggdXc8YDJ64NAsh2RaUJjBxOjLngSRU0g.PNG.uh2816/%C5%B8%C0%CC%C6%B2_-_%BA%B9%BB%E7%BA%BB.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 케스퍼 작업내용 : 네비게이션 매립 작업시간 : 2시간 네비게이션 매립을 위해 12볼트스토리에 입고된 캐스퍼 차량입니다 썬팅과 블랙박스는 작업 하시고 바로 방문해 주셨네요 오셨네요 ㅎㅎ 신차입니다 ~~ 입고된 차량의 순정 오디오 모습입니다 차량의 등급이 높지 않다보니 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224533603664?fromRss=true&trackingCode=rss",
+    "tags": [
+      "캐스퍼 신차 / 네비게이션 매립",
+      "후방카메라"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
+  {
+    "id": "naver-224533555668",
+    "date": "2026-12-28",
+    "category": "블랙박스",
+    "car": "쏘나타",
+    "title": "일산 블랙박스 장착 전문점, 중고차 쏘나타 뉴라이즈 아이나비 QXD1 PLUS 설치",
+    "summary": "블랙박스 장착을 마치면 차주님 눈에 보이는 배선은 본체 위로 나온 짧은 두 가닥 정도입니다. 그럼 나머지 긴 선은 어떻게 정리했을까요? 오늘은 커버를 닫기 전에 찍어둔 사진부터 자세히 보여드릴게요. 일산 덕이동 12볼트스토리입니다. 이번에 들어온 쏘나타 뉴 라이즈는 차주님께서 중고로 구입하신 차량입니다. 이번 쏘나타 뉴 라이즈의 작업 시간은 약 30분이었습니다. 수리 문의 | 증상이 보이는 사진이나 짧은 영상",
+    "description": "블랙박스 장착을 마치면 차주님 눈에 보이는 배선은 본체 위로 나온 짧은 두 가닥 정도입니다. 그럼 나머지 긴 선은 어떻게 정리했을까요? 오늘은 커버를 닫기 전에 찍어둔 사진부터 자세히 보여드릴게요. 일산 덕이동 12볼트스토리입니다. 이번에 들어온 쏘나타 뉴 라이즈는 차주님께서 중고로 구입하신 차량입니다. 인수하실 때 블랙박스가 없어 직접 제품을 구매해 오셨어요. 준비해 오신 제품은 아이나비 QXD1 PLUS입니다. 기존에 떼어낼 블랙박스가 없어 전원선과 후방 카메라 연결선을 새로 설치했습니다. 운전석 앞유리와 운전석 창문 사이 기둥을 A필러라고 합니다. 커버를 열어둔 작업 중 사진이에요. 앞유리 가장자리를 따라 검은색 천 테이프로 감아둔 선이 보이시죠? 배선이 안쪽에서 움직이면 주행 중에 내장재와 부딪혀 잡소리가 날 수 있습니다. 그래서 차량 배선을 따라 선을 나란히 정리하고 중간중간 케이블 타이로 고정했습니다. 커버를 다시 끼우면 이 부분은 전혀 보이지 않습니다. 저희가 작업 중간에 사진을 남겨두는 이유이기도 합니다. 이번엔 본체 위쪽을 가까이서 찍어봤습니다. 왼쪽 선은 바로 아래로 내려오고 오른쪽 선은 옆으로 살짝 휘어져 단자에 연결됩니다. 두 선이 들어가는 방향이 달라서 각각 길이를 맞춰주고, 커넥터 가까이까지 천 테이프로 감아 마무리했습니다. 조금 떨어져서 보면 이렇게 보입니다. 룸미러 오른쪽에 본체를 달고, 위쪽으로 선이 길게 늘어지지 않도록 정리했습니다. 전원을 켜니 큰 화면에는 차량 앞쪽의 매장 진열대가, 오른쪽 위 작은 화면에는 뒤쪽 출입문이 보입니다. 후방 영상도 전체 화면으로 띄워봤습니다. 작은 화면에서는 잘 보이지 않던 뒷유리 아래쪽까지 확인할 수 있어요. 이번 쏘나타 뉴 라이즈의 작업 시간은 약 30분이었습니다. 직접 구매하신 블랙박스도 장착해 드립니다. 문의하실 때 차종과 제품명을 함께 알려주세요. 모델명이 헷갈리시면 제품 상자 앞면을 찍어 보내주셔도 됩니다. 방문 전 미리 예약해 주시면 보다 원활한 작업이 가능합니다. 전화 상담이 어려우신 분들은 아래 또는 카카오톡 상담 을 이용해 주세요. 12V STORY 일산 12볼트스토리 | 예약 · 상담 자동차 전장 수리와 장착은 예약제로 진행합니다. 사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착 예약 카드에서 날짜와 시간을 선택해 주세요. 02 카카오톡 1:1 상담 수리 가능 여부나 부품이 궁금할 때 차종과 연식을 함께 알려주세요.",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMjMz/MDAxNzk4NDIzOTI2MDgz.K3tcH4IQDdbhzOJCKvmqvcLaWGR6IJBvXYNPL1-jQlgg.sTZSwbbRzGTrF813hy_Sz9elffyhd3S2Tqi2we1MTTMg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTE5/MDAxNzk4NDIzMDA4ODg4.NQEWDKKxC2DpohjPLN40KbqRDKQdHJ2KcG9yuVhlHhYg.LlBtMhrJpU4qawmOtK1a2BSIm0XhPwcsKPu-BLWXo-og.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTYx/MDAxNzk4NDIzMDE2ODk5.INLzJQDvZU3GMhgD5qmtw_hQhOYiixRg0YS7u3wq2Kwg.Jg4JkxH_IlHqSbioUpR7d8jYKCdhxoU6Bn3XD9uGab4g.JPEG/02_%EC%95%84%EC%9D%B4%EB%82%98%EB%B9%84QXD1PLUS.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfNyAg/MDAxNzk4NDIzMDIzMTYx.evv9UDZK--8cN-7DlL9WeSJN8eGhy5HW7c27JBPPUI8g.iScTlzpXXhmxW5d4AAquzjw7yD8p1gdGbbxMZ6QH6vcg.JPEG/03_A%ED%95%84%EB%9F%AC%EB%B0%B0%EC%84%A0%EC%A0%95%EB%A6%AC.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTE4/MDAxNzk4NDIzMDI3NjY3.Fuz0lT9yw0bxMnAEFKSgy0ZM-CbJR33Uc9y4Oqce3v0g.RkC8e5m4goCYa_vjpyuT1281YImdljNp5j-fCU09cgkg.JPEG/04_%EB%B3%B8%EC%B2%B4%EC%83%81%EB%8B%A8%EB%B0%B0%EC%84%A0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfNzAg/MDAxNzk4NDIzMDM5NDI1.lmuO8u3FiaNZw6bOUaB2gb10OuoSTEGau3_DgiKiGygg.HuiqshwbFe8uk3je_mb0t1FXAs2-wR1kmeJG-TIEKisg.JPEG/05_%EB%A3%B8%EB%AF%B8%EB%9F%AC%EC%98%86%EC%9E%A5%EC%B0%A9%EC%9C%84%EC%B9%98.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfNjkg/MDAxNzk4NDIzMDQ5MTEz.X80aCregnvDZU1V586HbNYwXo4lOIoiUh8Xn8XJ_aiYg.1_IPOaCH-cbpwN69z0SHUI-eDZM1dYCgmSZCGCUgoQAg.JPEG/06_%EC%A0%84%ED%9B%84%EB%B0%A9%EB%B6%84%ED%95%A0%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTIy/MDAxNzk4NDIzMDYwNTQ3.DxFx9rwxM07MdlSapa9-uuqcGXLzGrPERLUejXIl1asg.7hUc6R1YT-xvBMxwhdop9JoZJmA7M8LQ2IiSgTF8T6gg.JPEG/07_%ED%9B%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTYy/MDAxNzk4NDIzMDY1OTIx.CNusvntv6u4SFgjJRbqkFsc3XjspbBdqEFkKp1O4RCAg.JFHGEi0UkwdpHnlhUomGK1GtFw7HxgOVruqtZpD7-Fkg.JPEG/08_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfODQg/MDAxNzk4NDIyNTc2NDMy.XF8P60mGXSkfSzEAtITpNedhcThWWohdrKQVNcaku4Qg.5KZGwq_L76dLAMXATIVaHkK1kkEqaWmg-zfJxGYebTgg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMjMz/MDAxNzk4NDIzOTI2MDgz.K3tcH4IQDdbhzOJCKvmqvcLaWGR6IJBvXYNPL1-jQlgg.sTZSwbbRzGTrF813hy_Sz9elffyhd3S2Tqi2we1MTTMg.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "블랙박스 장착을 마치면 차주님 눈에 보이는 배선은 본체 위로 나온 짧은 두 가닥 정도입니다."
+      },
+      {
+        "type": "text",
+        "text": "그럼 나머지 긴 선은 어떻게 정리했을까요?"
+      },
+      {
+        "type": "text",
+        "text": "오늘은 커버를 닫기 전에 찍어둔 사진부터 자세히 보여드릴게요."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTE5/MDAxNzk4NDIzMDA4ODg4.NQEWDKKxC2DpohjPLN40KbqRDKQdHJ2KcG9yuVhlHhYg.LlBtMhrJpU4qawmOtK1a2BSIm0XhPwcsKPu-BLWXo-og.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "일산 덕이동 12볼트스토리입니다."
+      },
+      {
+        "type": "text",
+        "text": "이번에 들어온 쏘나타 뉴 라이즈는 차주님께서 중고로 구입하신 차량입니다."
+      },
+      {
+        "type": "text",
+        "text": "인수하실 때 블랙박스가 없어 직접 제품을 구매해 오셨어요."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTYx/MDAxNzk4NDIzMDE2ODk5.INLzJQDvZU3GMhgD5qmtw_hQhOYiixRg0YS7u3wq2Kwg.Jg4JkxH_IlHqSbioUpR7d8jYKCdhxoU6Bn3XD9uGab4g.JPEG/02_%EC%95%84%EC%9D%B4%EB%82%98%EB%B9%84QXD1PLUS.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "준비해 오신 제품은 아이나비 QXD1 PLUS입니다."
+      },
+      {
+        "type": "text",
+        "text": "기존에 떼어낼 블랙박스가 없어 전원선과 후방 카메라 연결선을 새로 설치했습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfNyAg/MDAxNzk4NDIzMDIzMTYx.evv9UDZK--8cN-7DlL9WeSJN8eGhy5HW7c27JBPPUI8g.iScTlzpXXhmxW5d4AAquzjw7yD8p1gdGbbxMZ6QH6vcg.JPEG/03_A%ED%95%84%EB%9F%AC%EB%B0%B0%EC%84%A0%EC%A0%95%EB%A6%AC.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "운전석 앞유리와 운전석 창문 사이 기둥을 A필러라고 합니다."
+      },
+      {
+        "type": "text",
+        "text": "커버를 열어둔 작업 중 사진이에요."
+      },
+      {
+        "type": "text",
+        "text": "앞유리 가장자리를 따라 검은색 천 테이프로 감아둔 선이 보이시죠?"
+      },
+      {
+        "type": "text",
+        "text": "배선이 안쪽에서 움직이면 주행 중에 내장재와 부딪혀 잡소리가 날 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "그래서 차량 배선을 따라 선을 나란히 정리하고 중간중간 케이블 타이로 고정했습니다."
+      },
+      {
+        "type": "text",
+        "text": "커버를 다시 끼우면 이 부분은 전혀 보이지 않습니다."
+      },
+      {
+        "type": "text",
+        "text": "저희가 작업 중간에 사진을 남겨두는 이유이기도 합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTE4/MDAxNzk4NDIzMDI3NjY3.Fuz0lT9yw0bxMnAEFKSgy0ZM-CbJR33Uc9y4Oqce3v0g.RkC8e5m4goCYa_vjpyuT1281YImdljNp5j-fCU09cgkg.JPEG/04_%EB%B3%B8%EC%B2%B4%EC%83%81%EB%8B%A8%EB%B0%B0%EC%84%A0.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번엔 본체 위쪽을 가까이서 찍어봤습니다."
+      },
+      {
+        "type": "text",
+        "text": "왼쪽 선은 바로 아래로 내려오고 오른쪽 선은 옆으로 살짝 휘어져 단자에 연결됩니다."
+      },
+      {
+        "type": "text",
+        "text": "두 선이 들어가는 방향이 달라서 각각 길이를 맞춰주고, 커넥터 가까이까지 천 테이프로 감아 마무리했습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfNzAg/MDAxNzk4NDIzMDM5NDI1.lmuO8u3FiaNZw6bOUaB2gb10OuoSTEGau3_DgiKiGygg.HuiqshwbFe8uk3je_mb0t1FXAs2-wR1kmeJG-TIEKisg.JPEG/05_%EB%A3%B8%EB%AF%B8%EB%9F%AC%EC%98%86%EC%9E%A5%EC%B0%A9%EC%9C%84%EC%B9%98.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "조금 떨어져서 보면 이렇게 보입니다."
+      },
+      {
+        "type": "text",
+        "text": "룸미러 오른쪽에 본체를 달고, 위쪽으로 선이 길게 늘어지지 않도록 정리했습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfNjkg/MDAxNzk4NDIzMDQ5MTEz.X80aCregnvDZU1V586HbNYwXo4lOIoiUh8Xn8XJ_aiYg.1_IPOaCH-cbpwN69z0SHUI-eDZM1dYCgmSZCGCUgoQAg.JPEG/06_%EC%A0%84%ED%9B%84%EB%B0%A9%EB%B6%84%ED%95%A0%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "전원을 켜니 큰 화면에는 차량 앞쪽의 매장 진열대가, 오른쪽 위 작은 화면에는 뒤쪽 출입문이 보입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTIy/MDAxNzk4NDIzMDYwNTQ3.DxFx9rwxM07MdlSapa9-uuqcGXLzGrPERLUejXIl1asg.7hUc6R1YT-xvBMxwhdop9JoZJmA7M8LQ2IiSgTF8T6gg.JPEG/07_%ED%9B%84%EB%B0%A9%ED%99%94%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "후방 영상도 전체 화면으로 띄워봤습니다."
+      },
+      {
+        "type": "text",
+        "text": "작은 화면에서는 잘 보이지 않던 뒷유리 아래쪽까지 확인할 수 있어요."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfMTYy/MDAxNzk4NDIzMDY1OTIx.CNusvntv6u4SFgjJRbqkFsc3XjspbBdqEFkKp1O4RCAg.JFHGEi0UkwdpHnlhUomGK1GtFw7HxgOVruqtZpD7-Fkg.JPEG/08_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번 쏘나타 뉴 라이즈의 작업 시간은 약 30분이었습니다."
+      },
+      {
+        "type": "text",
+        "text": "직접 구매하신 블랙박스도 장착해 드립니다."
+      },
+      {
+        "type": "text",
+        "text": "문의하실 때 차종과 제품명을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "모델명이 헷갈리시면 제품 상자 앞면을 찍어 보내주셔도 됩니다."
+      },
+      {
+        "type": "text",
+        "text": "방문 전 미리 예약해 주시면"
+      },
+      {
+        "type": "text",
+        "text": "보다 원활한 작업이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "전화 상담이 어려우신 분들은"
+      },
+      {
+        "type": "text",
+        "text": "아래 네이버 예약 또는 카카오톡 상담을"
+      },
+      {
+        "type": "text",
+        "text": "이용해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "▼ 방문 예약 및 상담은 아래에서 가능합니다 ▼"
+      },
+      {
+        "type": "text",
+        "text": "12V STORY"
+      },
+      {
+        "type": "text",
+        "text": "일산 12볼트스토리 | 예약 · 상담"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리와 장착은 예약제로 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착"
+      },
+      {
+        "type": "text",
+        "text": "01 네이버 방문 예약"
+      },
+      {
+        "type": "text",
+        "text": "예약 카드에서 날짜와 시간을 선택해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "02 카카오톡 1:1 상담"
+      },
+      {
+        "type": "text",
+        "text": "수리 가능 여부나 부품이 궁금할 때"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "수리 문의 | 증상이 보이는 사진이나 짧은 영상"
+      },
+      {
+        "type": "text",
+        "text": "장착 문의 | 제품 모델명과 장착할 위치 사진"
+      },
+      {
+        "type": "text",
+        "text": "03 전화 상담 · 매장 안내"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리 홈페이지 ↗"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjhfODQg/MDAxNzk4NDIyNTc2NDMy.XF8P60mGXSkfSzEAtITpNedhcThWWohdrKQVNcaku4Qg.5KZGwq_L76dLAMXATIVaHkK1kkEqaWmg-zfJxGYebTgg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224533555668?fromRss=true&trackingCode=rss",
+    "tags": [
+      "쏘나타",
+      "블랙박스",
+      "쏘나타뉴라이즈,LF쏘나타,쏘나타블랙박스,쏘나타뉴라이즈블랙박스,LF쏘나타블랙박스,현대쏘나타,아이나비,아이나비블랙박스,아이나비QXD1PLUS,QXD1PLUS,블랙박스장착,블랙박스설치,블랙박스신규장착,블랙박스배선,블랙박스배선정리,A필러배선,블랙박스배선작업,전후방블랙박스,2채널블랙박스,중고차블랙박스,일산블랙박스,일산블랙박스장착,고양시블랙박스,덕이동블랙박스,일산서구블랙박스,파주블랙박스,운정블랙박스,김포블랙박스,일산아이나비장착,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224533440660",
     "date": "2026-12-28",
@@ -17913,136 +18326,6 @@ window.WORKS_DATA = [
     "tags": [
       "올뉴K3 / 낮은등급 출고로 빠진 열",
       "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224484404945",
-    "date": "2026-11-20",
-    "category": "사이드미러",
-    "car": "사이드미러 폴딩불량 / 싼타페CM더스",
-    "title": "사이드미러 폴딩불량 / 싼타페CM더스타일 / 사이드미러 안접히는증상 수리 / 사이드미러 교체보다 저렴하게 수리해서 사용하세요 !![일산 파주 운정 김포 고양]",
-    "summary": "2025.11.20. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 싼타페 CM 더스타일 작업내용 : 사이드미러 수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "description": "2025.11.20. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 싼타페 CM 더스타일 작업내용 : 사이드미러 수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 사이드미러 고장으로 인해 입고된 싼타페 CM 차량입니다 오늘 입고된 차량의 증상은 모터돌아가는 소리만 나고 전혀 사이드미러가 움직이지 않는 상태입니다 ..... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNTExMjBfMjg5/MDAxNzYzNjE3MTA5NDE3.OgxU1jJl_Q3JvZreEJ4o8JqRJo7LqzSy7XXwY9pNfMcg.gJTjsZv0GR3pUFecPWWvBfBY-CRUz8PNrilIARUOOqAg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "사이드미러 폴딩불량 / 싼타페CM더스 · 사이드미러 폴딩불량 / 싼타페CM더스타일 / 사이드미러 안접히는증상 수리 / 사이드미러 교체보다 저렴하게 수리해서 사용하세요 !![일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224484404945?fromRss=true&trackingCode=rss",
-    "tags": [
-      "사이드미러 폴딩불량 / 싼타페CM더스",
-      "사이드미러"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224482733323",
-    "date": "2026-11-19",
-    "category": "블랙박스",
-    "car": "[일산 파주 운정 김포 고양] 올뉴스",
-    "title": "[일산 파주 운정 김포 고양] 올뉴스포티지 QL / 꼼꼼한신차검수 / 신차패키지 / 전면썬팅 + 쿠폰썬팅 + 2채널 블랙박스",
-    "summary": "2018.11.19. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 올뉴스포티지 QL 더볼드 작업내용 : 신차검수 / 썬팅 / 블랙박스 작업시간 : 2시간 캐리어를 이용해 입고된 차량을 인수전 검수를 진행하고 있습니다 인수서명을 하는 순간부터…",
-    "description": "2018.11.19. 8년 전 오늘 안녕하세요 12볼트스토리 입니다 ^^ 작업차량 : 올뉴스포티지 QL 더볼드 작업내용 : 신차검수 / 썬팅 / 블랙박스 작업시간 : 2시간 캐리어를 이용해 입고된 차량을 인수전 검수를 진행하고 있습니다 인수서명을 하는 순간부터는 되돌릴수 없습니다 !! 그래서 사전에 꼼꼼하게 검수를 하는것이 최선의 방법입니다 여기저기... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxODExMTlfMjIw/MDAxNTQyNTg5NjE1MjAw.ANIU2mqoluew-csqH8EJXiFzjW1xBG90T649DnutciMg.bNdqI0hd3wy8r6G1JcDZ_9AKs6LpV1HGANfei7fJi-cg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "[일산 파주 운정 김포 고양] 올뉴스 · [일산 파주 운정 김포 고양] 올뉴스포티지 QL / 꼼꼼한신차검수 / 신차패키지 / 전면썬팅 + 쿠폰썬팅 + 2채널 블랙박스 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224482733323?fromRss=true&trackingCode=rss",
-    "tags": [
-      "[일산 파주 운정 김포 고양] 올뉴스",
-      "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224482733202",
-    "date": "2026-11-19",
-    "category": "블랙박스",
-    "car": "기아 봉고3 / 2채널",
-    "title": "기아 봉고3 / 2채널 블랙박스 장착 / 폰터스 SB280 [일산 파주 운정 김포 고양]",
-    "summary": "2020.11.19. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 봉고3 작업내용 : 2채널 블랙박스 장착 작업시간 : 40분 2채널 블랙박스 장착을 위해 입고된 봉고3 차량입니다 업무용으로 사용하시는 차량이다보니 물건의 분실과 운행중 일어날지…",
-    "description": "2020.11.19. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 봉고3 작업내용 : 2채널 블랙박스 장착 작업시간 : 40분 2채널 블랙박스 장착을 위해 입고된 봉고3 차량입니다 업무용으로 사용하시는 차량이다보니 물건의 분실과 운행중 일어날지 모르는 사고를 대비해서 장착하신다고 합니다 오늘 차량에 장착될 제품은 폰터스 에서 나오는 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMDExMTlfMjY5/MDAxNjA1NzQ5MDg3MzY4.WHBT6QoXEyWQcGNOhf4L-QCkI77-nAd1DThUc_4L4sgg.m8xiNcNt4LzLlCOUC8Uj_fxS-hnHNKy1RULWIDLPigYg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "기아 봉고3 / 2채널 · 기아 봉고3 / 2채널 블랙박스 장착 / 폰터스 SB280 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224482733202?fromRss=true&trackingCode=rss",
-    "tags": [
-      "기아 봉고3 / 2채널",
-      "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224482733120",
-    "date": "2026-11-19",
-    "category": "기타작업",
-    "car": "현대 코나 / 실내무드등 / 1열 +",
-    "title": "현대 코나 / 실내무드등 / 1열 + 2열 / RGB풋등 / 소리반응형 / 리모콘타입 [일산 파주 운정 김포 고양]",
-    "summary": "2020.11.19. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 코나 작업내용 : RGB무드등 / 풋등 작업시간 : 1시간 이내 출고된지 얼마 되지 않은 코나 차량이 입고되었습니다 오늘 작업은 RGB 소리반응형 풋등 시공이구요 리모콘으로 컨트롤…",
-    "description": "2020.11.19. 6년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 코나 작업내용 : RGB무드등 / 풋등 작업시간 : 1시간 이내 출고된지 얼마 되지 않은 코나 차량이 입고되었습니다 오늘 작업은 RGB 소리반응형 풋등 시공이구요 리모콘으로 컨트롤 가능하며 색상변환 가능합니다 ~~ 우선 작업전 차량의 모습이구요 미등이 켜진 상태인데 허... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMDExMTlfMjc0/MDAxNjA1NzQ5ODY5NTM5.-qhMnL8sSxTWoYd3XTQQn_vesGvRZAd1IMxeUB6U1AMg.KWDNwDOxl431WKck1pQ-qTtIEaNvG93tDiE-OGSxK_og.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "현대 코나 / 실내무드등 / 1열 + · 현대 코나 / 실내무드등 / 1열 + 2열 / RGB풋등 / 소리반응형 / 리모콘타입 [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224482733120?fromRss=true&trackingCode=rss",
-    "tags": [
-      "현대 코나 / 실내무드등 / 1열 +",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224482733033",
-    "date": "2026-11-19",
-    "category": "사이드미러",
-    "car": "K9",
-    "title": "K9 사이드미러 폴딩불량 으로 폴딩모터 부분수리 해드렸어요 / 전체교체와는 비교할수 없는 금액차이가 발생합니다 ㅎㅎ [일산 파주 운정 김포 고양]",
-    "summary": "2025.11.19. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : K9 작업내용 : 사이드미러 부분수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요.",
-    "description": "2025.11.19. 1년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : K9 작업내용 : 사이드미러 부분수리 작업시간 : 30분 12볼트스토리 채널홈을 폰으로 접속해보세요. 사이드미러가 정상적으로 접히고 펴지지 않아 수리를 위해 찾아주신 K9 차량입니다 우선 입고시 차량의 상태부터 확인하고 수리를 진행해 볼게요 ! 증상은 이러합니다.. 소리... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "폴딩 불량 증상과 작동 상태 확인",
-      "내부 모터·기어 등 원인 부품 점검 및 부분수리",
-      "조립 후 접힘·펼침 동작 반복 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyNTExMTlfMTEx/MDAxNzYzNTEyMzI5MDk0.IsuufXIjMoZb4__m2ELYkDYIuVmtjgCFoNUToMIEur8g.rdiuS4lmucZ5Os1xhvMZ7tx3yF4jfl2uG2AejqSBSVEg.PNG/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "K9 · K9 사이드미러 폴딩불량 으로 폴딩모터 부분수리 해드렸어요 / 전체교체와는 비교할수 없는 금액차이가 발생합니다 ㅎㅎ [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224482733033?fromRss=true&trackingCode=rss",
-    "tags": [
-      "K9",
-      "사이드미러"
     ],
     "source": "naver"
   }
