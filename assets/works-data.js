@@ -1,6 +1,242 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-29 11:26", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2026-12-30 12:45", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224536364962",
+    "date": "2026-12-30",
+    "category": "사이드미러",
+    "car": "로체",
+    "title": "로체 사이드미러 안 접힐 때, 운전석 폴딩기어 교체 부분수리 (일산)",
+    "summary": "일산 덕이동 자동차 전장 수리 전문점 12볼트스토리입니다. 오늘은 기아 로체 운전석 사이드미러 접힘 불량으로 진행한 폴딩기어 교체 작업입니다. 기존 사이드미러의 외관과 거울은 그대로 사용하고, 고장 원인이 되는 기어만 교체하는 부분수리입니다. 이번 작업은 약 30분 소요되었습니다. 로체처럼 연식이 있는 차량도 사이드미러 전체 교체가 아닌 부분수리로 해결할 수 있는 경우가 있습니다.",
+    "description": "일산 덕이동 자동차 전장 수리 전문점 12볼트스토리입니다. 오늘은 기아 로체 운전석 사이드미러 접힘 불량으로 진행한 폴딩기어 교체 작업입니다. 사이드미러 접힘 버튼을 눌러도 한쪽만 움직이지 않는다면 미러 전체를 교체해야 할까요? 이번 로체는 조수석 사이드미러는 움직이지만 운전석 사이드미러는 정상적으로 접히지 않는 상태였습니다. ■ 로체 사이드미러 접힘 불량, 원인부터 확인 전동 사이드미러는 모터의 회전력을 내부 기어를 통해 전달해 접히고 펼쳐지는 구조입니다. 기어에 문제가 생기면 모터가 작동하더라도 미러가 정상적으로 움직이지 않을 수 있습니다. 물론 접힘 불량이라고 해서 모두 기어 문제가 있는 것은 아니기 때문에 원인을 먼저 확인하는 것이 중요합니다. 운전석 사이드미러를 차량에서 탈거한 뒤 내부를 분해합니다. 연식이 있는 차량일수록 기존 플라스틱 부품과 체결부에 무리가 가지 않도록 신경 써서 작업해야 합니다. ■ 전체 교체 대신 폴딩기어 부분수리 이번 로체는 폴딩기어 교체를 통해 수리했습니다. 기존 사이드미러의 외관과 거울은 그대로 사용하고, 고장 원인이 되는 기어만 교체하는 부분수리입니다. 사이드미러 전체를 바꾸는 것보다 불필요한 부품 교체를 줄일 수 있다는 장점이 있습니다. ■ 수리 후 정상 작동 확인 기어 교체 후 운전석 사이드미러가 정상적으로 접히고 펼쳐집니다. 이번 작업은 약 30분 소요되었습니다. 로체처럼 연식이 있는 차량도 사이드미러 전체 교체가 아닌 부분수리로 해결할 수 있는 경우가 있습니다. 일산, 고양, 파주, 김포에서 사이드미러 안 접힘이나 전동 접이 불량으로 고민 중이시라면 전체 교체를 결정하기 전에 고장 부위부터 확인해 보세요. 12볼트스토리는 불필요한 교체보다는 실제 고장 원인에 맞는 수리를 우선합니다. 방문 전 미리 예약해 주시면 보다 원활한 작업이 가능합니다. 전화 상담이 어려우신 분들은 아래 또는 카카오톡 상담 을 이용해 주세요. 12V STORY 일산 12볼트스토리 | 예약 · 상담 자동차 전장 수리와 장착은 예약제로 진행합니다. 사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착 예약 카드에서 날짜와 시간을 선택해 주세요. 02 카카오톡 1:1 상담 수리 가능 여부나 부품이 궁금할 때 차종과 연식을 함께 알려주세요. 수리 문의 | 증상이 보이는 사진이나 짧은 영상 장착 문의 | 제품 모델명과 장착할 위치 사진 03 전화 상담 · 매장 안내",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfMjQg/MDAxNzk4NTkzNTI4NzU3.OPpSd822HnV-S0SWLW_0-TSTuFDza7YJguw-7uHDGQwg.wcF5nMS9ZSXXQ-VYYiX4RWYpnwxmO4ucZqxRboVP1e4g.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfNjEg/MDAxNzk4NTkzNTM3OTg1.QX97QIWmK_Em-vtPrgNxa17NNjEXBC2brNqhd1wbakMg.4biRyEAIuCqwQhDnqCBptPzuA14Xuc0AACMFyH52p7kg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfODEg/MDAxNzk4NTkzNTk1NDUy.k-wCiZ2pcZJmZMnS-hChMfizyv5jGk3xq_KZGsLEYfkg.52iXhvL8puvu43ZKZldImnQdRsqd49CoGXKMQfU0l_Mg.JPEG/02_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfMjc3/MDAxNzk4NTkzNTk1NDc1.31S39Lbd-U7wfMLKWhHUAwDROwuxqmF3EhLLzpKNaxwg.NakWbw9CjtXfKHRSKRFnVCt8lph2RauQA4niAgR2BSUg.JPEG/03_%ED%83%88%EA%B1%B0%ED%95%9C%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfNzcg/MDAxNzk4NTkzNjAzNjA4.MbaRUysUSmlaxSPPRJOu34Iu0OMXG9gpPjd8Mm2O4Rcg.QU70EiGEWIaMGd-WmTkXcGW_WTotAnHGCK5TYh98pgIg.JPEG/04_%EB%82%B4%EB%B6%80%EB%B6%84%ED%95%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfMjcx/MDAxNzk4NTkzNjE5NTMw.YFB9XeUItHwm_i_eIo9GmBXibi8mDEvbgaCOhv5qFFUg.QvUArbO6TdZlqgaXoy67cBK-XI_LCqY9hnNMe6pO3mQg.JPEG/05_%EC%88%98%EB%A6%AC%ED%9B%84%ED%8E%BC%EC%B9%A8.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfMjY0/MDAxNzk4NTkzNjE5NTMw.MJqtQEA1RZM0JbyELmR1FN7iiKQdz2B3b2TZDRAMS4Ug.lIr2Kmi80_SEmdQHxATxyXs-W_-sLMmsWpBf0jDF8FMg.JPEG/06_%EC%88%98%EB%A6%AC%ED%9B%84%EC%A0%91%ED%9E%98.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfOCAg/MDAxNzk4NTkzNjg0Nzk4.15l-1eVaB7GrylVOdKggHSNUTxt3NdCoddhAcXJUGcYg.QRu0xNNlSbK5wvemxWaPwO5zBJmnlBTg5t4vXrXuUsEg.JPEG/07_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfOTQg/MDAxNzk4NTkzNTA1NDg4.CtjVtJSmxG26dmxdpPmVsgkNFhz2IlJpYdEEYVjmDx0g.LRUlg1S587HtZJ_l-JPqSJI7sPGsJrPhXA6_0md3vckg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfMjQg/MDAxNzk4NTkzNTI4NzU3.OPpSd822HnV-S0SWLW_0-TSTuFDza7YJguw-7uHDGQwg.wcF5nMS9ZSXXQ-VYYiX4RWYpnwxmO4ucZqxRboVP1e4g.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "일산 덕이동 자동차 전장 수리 전문점 12볼트스토리입니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘은 기아 로체 운전석 사이드미러 접힘 불량으로 진행한 폴딩기어 교체 작업입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfNjEg/MDAxNzk4NTkzNTM3OTg1.QX97QIWmK_Em-vtPrgNxa17NNjEXBC2brNqhd1wbakMg.4biRyEAIuCqwQhDnqCBptPzuA14Xuc0AACMFyH52p7kg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 접힘 버튼을 눌러도 한쪽만 움직이지 않는다면 미러 전체를 교체해야 할까요?"
+      },
+      {
+        "type": "text",
+        "text": "이번 로체는 조수석 사이드미러는 움직이지만 운전석 사이드미러는 정상적으로 접히지 않는 상태였습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 로체 사이드미러 접힘 불량, 원인부터 확인"
+      },
+      {
+        "type": "text",
+        "text": "전동 사이드미러는 모터의 회전력을 내부 기어를 통해 전달해 접히고 펼쳐지는 구조입니다."
+      },
+      {
+        "type": "text",
+        "text": "기어에 문제가 생기면 모터가 작동하더라도 미러가 정상적으로 움직이지 않을 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "물론 접힘 불량이라고 해서 모두 기어 문제가 있는 것은 아니기 때문에 원인을 먼저 확인하는 것이 중요합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfODEg/MDAxNzk4NTkzNTk1NDUy.k-wCiZ2pcZJmZMnS-hChMfizyv5jGk3xq_KZGsLEYfkg.52iXhvL8puvu43ZKZldImnQdRsqd49CoGXKMQfU0l_Mg.JPEG/02_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfMjc3/MDAxNzk4NTkzNTk1NDc1.31S39Lbd-U7wfMLKWhHUAwDROwuxqmF3EhLLzpKNaxwg.NakWbw9CjtXfKHRSKRFnVCt8lph2RauQA4niAgR2BSUg.JPEG/03_%ED%83%88%EA%B1%B0%ED%95%9C%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "운전석 사이드미러를 차량에서 탈거한 뒤 내부를 분해합니다."
+      },
+      {
+        "type": "text",
+        "text": "연식이 있는 차량일수록 기존 플라스틱 부품과 체결부에 무리가 가지 않도록 신경 써서 작업해야 합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfNzcg/MDAxNzk4NTkzNjAzNjA4.MbaRUysUSmlaxSPPRJOu34Iu0OMXG9gpPjd8Mm2O4Rcg.QU70EiGEWIaMGd-WmTkXcGW_WTotAnHGCK5TYh98pgIg.JPEG/04_%EB%82%B4%EB%B6%80%EB%B6%84%ED%95%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "■ 전체 교체 대신 폴딩기어 부분수리"
+      },
+      {
+        "type": "text",
+        "text": "이번 로체는 폴딩기어 교체를 통해 수리했습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 사이드미러의 외관과 거울은 그대로 사용하고, 고장 원인이 되는 기어만 교체하는 부분수리입니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 전체를 바꾸는 것보다 불필요한 부품 교체를 줄일 수 있다는 장점이 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 수리 후 정상 작동 확인"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfMjcx/MDAxNzk4NTkzNjE5NTMw.YFB9XeUItHwm_i_eIo9GmBXibi8mDEvbgaCOhv5qFFUg.QvUArbO6TdZlqgaXoy67cBK-XI_LCqY9hnNMe6pO3mQg.JPEG/05_%EC%88%98%EB%A6%AC%ED%9B%84%ED%8E%BC%EC%B9%A8.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfMjY0/MDAxNzk4NTkzNjE5NTMw.MJqtQEA1RZM0JbyELmR1FN7iiKQdz2B3b2TZDRAMS4Ug.lIr2Kmi80_SEmdQHxATxyXs-W_-sLMmsWpBf0jDF8FMg.JPEG/06_%EC%88%98%EB%A6%AC%ED%9B%84%EC%A0%91%ED%9E%98.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "기어 교체 후 운전석 사이드미러가 정상적으로 접히고 펼쳐집니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 작업은 약 30분 소요되었습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfOCAg/MDAxNzk4NTkzNjg0Nzk4.15l-1eVaB7GrylVOdKggHSNUTxt3NdCoddhAcXJUGcYg.QRu0xNNlSbK5wvemxWaPwO5zBJmnlBTg5t4vXrXuUsEg.JPEG/07_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "로체처럼 연식이 있는 차량도 사이드미러 전체 교체가 아닌 부분수리로 해결할 수 있는 경우가 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "일산, 고양, 파주, 김포에서 사이드미러 안 접힘이나 전동 접이 불량으로 고민 중이시라면 전체 교체를 결정하기 전에 고장 부위부터 확인해 보세요."
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리는 불필요한 교체보다는 실제 고장 원인에 맞는 수리를 우선합니다."
+      },
+      {
+        "type": "text",
+        "text": "방문 전 미리 예약해 주시면"
+      },
+      {
+        "type": "text",
+        "text": "보다 원활한 작업이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "전화 상담이 어려우신 분들은"
+      },
+      {
+        "type": "text",
+        "text": "아래 네이버 예약 또는 카카오톡 상담을"
+      },
+      {
+        "type": "text",
+        "text": "이용해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "▼ 방문 예약 및 상담은 아래에서 가능합니다 ▼"
+      },
+      {
+        "type": "text",
+        "text": "12V STORY"
+      },
+      {
+        "type": "text",
+        "text": "일산 12볼트스토리 | 예약 · 상담"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리와 장착은 예약제로 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착"
+      },
+      {
+        "type": "text",
+        "text": "01 네이버 방문 예약"
+      },
+      {
+        "type": "text",
+        "text": "예약 카드에서 날짜와 시간을 선택해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "02 카카오톡 1:1 상담"
+      },
+      {
+        "type": "text",
+        "text": "수리 가능 여부나 부품이 궁금할 때"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "수리 문의 | 증상이 보이는 사진이나 짧은 영상"
+      },
+      {
+        "type": "text",
+        "text": "장착 문의 | 제품 모델명과 장착할 위치 사진"
+      },
+      {
+        "type": "text",
+        "text": "03 전화 상담 · 매장 안내"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리 홈페이지 ↗"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzBfOTQg/MDAxNzk4NTkzNTA1NDg4.CtjVtJSmxG26dmxdpPmVsgkNFhz2IlJpYdEEYVjmDx0g.LRUlg1S587HtZJ_l-JPqSJI7sPGsJrPhXA6_0md3vckg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224536364962?fromRss=true&trackingCode=rss",
+    "tags": [
+      "로체",
+      "사이드미러",
+      "로체,기아로체,로체사이드미러,로체사이드미러수리,로체사이드미러기어,로체폴딩기어,로체백미러,사이드미러수리,사이드미러부분수리,사이드미러기어교체,사이드미러폴딩수리,사이드미러안접힘,사이드미러접힘불량,전동사이드미러,전동접이미러,백미러수리,백미러기어교체,운전석사이드미러,폴딩기어교체,자동차전장수리,일산사이드미러수리,일산백미러수리,고양사이드미러수리,파주사이드미러수리,김포사이드미러수리,덕이동자동차수리,일산자동차전장,일산자동차수리,12볼트스토리,12VStory"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224534924520",
     "date": "2026-12-29",
@@ -18579,32 +18815,6 @@ window.WORKS_DATA = [
     "tags": [
       "파주 고양 운정 김포 / 아반떼MD 순정",
       "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224484406672",
-    "date": "2026-11-20",
-    "category": "블랙박스",
-    "car": "제네시스 G80",
-    "title": "일산 파주 운정 김포 / 신차검수 꼼꼼한곳 / 제네시스 G80 스포츠 / 전면썬팅 / 측후면 썬팅 / 아이나비 QXD1000A",
-    "summary": "2017.11.20. 9년 전 오늘 안녕하세요 12볼트스토리 입니다 이번포스팅은 #제네시스 #G80 #스포츠 #신차검수 #신차패키지 포스팅입니다 신차검수를 진행중인 모습입니다 다행히 이상이 없는 말끔한 차량이 와서 서류에 사인하고 인수를 진행합니다 ^^ 검수가…",
-    "description": "2017.11.20. 9년 전 오늘 안녕하세요 12볼트스토리 입니다 이번포스팅은 #제네시스 #G80 #스포츠 #신차검수 #신차패키지 포스팅입니다 신차검수를 진행중인 모습입니다 다행히 이상이 없는 말끔한 차량이 와서 서류에 사인하고 인수를 진행합니다 ^^ 검수가 완료되고 썬팅을 진행했습니다 ^ ^ 이제야 차가 좀 모양을 갖추네요 ㅎㅎ 다음은 블랙박스... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차량 전원 특성과 장착 위치 확인",
-      "배선 노출을 줄여 순정 느낌으로 정리",
-      "전·후방 영상과 주차녹화 동작 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxNzExMjBfMTIy/MDAxNTExMTgxNjM3MTMz.bGa84W0j3jg820R_rJsTXjQk5cOmc3HbX8n2QZNvJvIg.BPSsTNBxI6J_QGuoShoTCh2AFSwKUIlSl3c1o62SIfsg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "제네시스 G80 · 일산 파주 운정 김포 / 신차검수 꼼꼼한곳 / 제네시스 G80 스포츠 / 전면썬팅 / 측후면 썬팅 / 아이나비 QXD1000A 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224484406672?fromRss=true&trackingCode=rss",
-    "tags": [
-      "제네시스 G80",
-      "블랙박스"
     ],
     "source": "naver"
   }
