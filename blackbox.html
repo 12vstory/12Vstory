@@ -164,7 +164,7 @@ function summary(w){
 function image(w){return Array.isArray(w.images)&&w.images.length?w.images[0]:'';}
 function workCard(w){
   const img=image(w);
-  return `<a class="work-card" href="work.html?id=${encodeURIComponent(w.id)}">
+  return `<a class="work-card" href="cases/${w.id}.html">
     <div class="visual">${img?`<img src="${esc(img)}" alt="${esc(cardTitle(w))}" loading="lazy" referrerpolicy="no-referrer">`:`<div class="no-image">12V STORY</div>`}</div>
     <div class="body"><small>${esc(w.category||'기타작업')} · ${esc(fmtDate(w.date||''))}</small><h3>${esc(cardTitle(w))}</h3><p>${esc(summary(w))}</p></div>
   </a>`;
