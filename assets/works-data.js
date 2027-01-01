@@ -1,6 +1,41 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2027-01-01 11:11", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2027-01-01 18:49", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224539539257",
+    "date": "2027-01-01",
+    "category": "후방카메라",
+    "car": "쏘렌토",
+    "title": "뉴쏘렌토R / 순정네비게이션 / 순정후방카메라 고장으로 / 사제CCD카메라로 교체 / 순정카메라보다 저렴하고 화질좋게 작업했어요 ~[일산 파주 운정 김포 고양]",
+    "summary": "작업차량 : 뉴쏘렌토R 작업내용 : CCD후방카메라 교체 작업시간 : 40분~1시간 순정 후방카메라가 고장으로 후방카메라 교체를 위해 입고된 뉴쏘렌토R 차량입니다 순정네비게이션과 순정후방카메라가 장착되어 있어 순정으로 교체시 비용이 많이 나오고 화질과 화각이 부족하기 떄문에 ... 12V STORY | 자동차 전장 전문",
+    "description": "작업차량 : 뉴쏘렌토R 작업내용 : CCD후방카메라 교체 작업시간 : 40분~1시간 순정 후방카메라가 고장으로 후방카메라 교체를 위해 입고된 뉴쏘렌토R 차량입니다 순정네비게이션과 순정후방카메라가 장착되어 있어 순정으로 교체시 비용이 많이 나오고 화질과 화각이 부족하기 떄문에 ... 12V STORY | 자동차 전장 전문",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMzFfMTMz/MDAxNjQwOTQ5NjE0MDQ0.NSwgK1UwgsxlaGU7K-ndUQg5Ls7O__y7232DbEoTOuAg.lHX86_WzyLNde3U4MCMtlaU3mAJajK0nOG7689A3GIYg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMzFfMTMz/MDAxNjQwOTQ5NjE0MDQ0.NSwgK1UwgsxlaGU7K-ndUQg5Ls7O__y7232DbEoTOuAg.lHX86_WzyLNde3U4MCMtlaU3mAJajK0nOG7689A3GIYg.PNG.uh2816/%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
+      },
+      {
+        "type": "text",
+        "text": "작업차량 : 뉴쏘렌토R 작업내용 : CCD후방카메라 교체 작업시간 : 40분~1시간 순정 후방카메라가 고장으로 후방카메라 교체를 위해 입고된 뉴쏘렌토R 차량입니다 순정네비게이션과 순정후방카메라가 장착되어 있어 순정으로 교체시 비용이 많이 나오고 화질과 화각이 부족하기 떄문에 ..."
+      },
+      {
+        "type": "text",
+        "text": "12V STORY | 자동차 전장 전문"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224539539257?fromRss=true&trackingCode=rss",
+    "tags": [
+      "쏘렌토",
+      "후방카메라"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224538107498",
     "date": "2027-01-01",
@@ -19822,32 +19857,6 @@ window.WORKS_DATA = [
     "tags": [
       "넥스트 스파크",
       "블랙박스"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224487920010",
-    "date": "2026-11-23",
-    "category": "기타작업",
-    "car": "아이오닉 일렉트릭 / 순정 열선핸들",
-    "title": "아이오닉 일렉트릭 / 순정 열선핸들 시공으로 따뜻한 겨울 준비하기 ! 순정부품사용으로 순정과 동일하게 장착 가능합니다 ^^ [일산 파주 운정 김포 고양]",
-    "summary": "2023.11.23. 3년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 아이오닉 일렉트릭 작업내용 : 열선핸들 시공 작업시간 : 2시간 날씨가 갑자기 추워지면서 핸들열선 문의가 늘어나는 요즘 입니다 ..",
-    "description": "2023.11.23. 3년 전 오늘 안녕하세요 12볼트스토리 입니다 작업차량 : 아이오닉 일렉트릭 작업내용 : 열선핸들 시공 작업시간 : 2시간 날씨가 갑자기 추워지면서 핸들열선 문의가 늘어나는 요즘 입니다 .. 그중에 오늘 보여드릴건 아이오닉 일렉트릭 차량이구요 ~ 지금 아이오닉5차량보다 이전 모델입니다 ~ 우선 작업전 차량의 스티어링휠 모습입니... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAyMzExMjNfMjY0/MDAxNzAwNzExMDM1MTM4.P3rXHkcy0IAjZBHqC9vk6JkP0A-2pRhQx55rTk64BWcg.j-xUP_OTAmQeoGalPpsb3uc700cucU0T8FybJFldpuog.PNG.uh2816/%C5%B8%C0%CC%C6%B2_%BA%B9%BB%E7.png?type=ffn480_320"
-    ],
-    "captions": [
-      "아이오닉 일렉트릭 / 순정 열선핸들 · 아이오닉 일렉트릭 / 순정 열선핸들 시공으로 따뜻한 겨울 준비하기 ! 순정부품사용으로 순정과 동일하게 장착 가능합니다 ^^ [일산 파주 운정 김포 고양] 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224487920010?fromRss=true&trackingCode=rss",
-    "tags": [
-      "아이오닉 일렉트릭 / 순정 열선핸들",
-      "기타작업"
     ],
     "source": "naver"
   }
