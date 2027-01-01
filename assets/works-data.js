@@ -1,6 +1,348 @@
 /* 자동 생성 파일입니다. scripts/sync_naver.py가 갱신합니다. */
-window.WORKS_SYNC = {"updatedAt": "2026-12-31 15:27", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
+window.WORKS_SYNC = {"updatedAt": "2027-01-01 11:11", "count": 300, "source": "NAVER BLOG RSS", "blogId": "uh2816"};
 window.WORKS_DATA = [
+  {
+    "id": "naver-224538107498",
+    "date": "2027-01-01",
+    "category": "사이드미러",
+    "car": "EV6",
+    "title": "기아 EV6 사이드미러 접힘·펼침 불량, 내부 폴딩기어 파손으로 전체 교체 없이 40분 부분수리",
+    "summary": "이렇게 고장 원인이 내부 기어로 확인된 경우에는 사이드미러 전체를 교체하지 않고 해당 부품만 교체하는 방식으로 수리할 수 있습니다. 기존 사이드미러의 외부 커버와 거울을 그대로 사용하기 때문에 수리를 마친 후에도 기존 외관을 유지할 수 있습니다. 이번 기아 EV6 사이드미러 폴딩기어 교체 작업은 약 40분 소요되었습니다.",
+    "description": "일산 덕이동 자동차 전장 및 사이드미러 부분수리 전문점 12볼트스토리입니다. 오늘 소개해 드릴 작업은 기아 전기차 EV6의 조수석 사이드미러 폴딩기어 교체 작업입니다. 사이드미러가 제대로 접히지 않거나 펼쳐지는 과정에서 문제가 발생하면 사이드미러 전체를 교체해야 한다고 생각하시는 분들이 많습니다. 하지만 외관에 특별한 문제가 없고 내부 구동장치에만 문제가 있다면 고장 난 부품을 교체하는 부분수리도 가능합니다. 이번 EV6 역시 사이드미러 내부의 폴딩기어가 파손된 사례입니다. ■ EV6 사이드미러 탈거 겉에서 보이는 사이드미러의 모습만으로는 내부 부품의 파손 여부를 정확하게 확인하기 어렵습니다. 폴딩모터 자체의 불량인지, 내부 기어가 파손된 것인지에 따라 수리 방법도 달라집니다. 조수석 도어트림을 탈거하고 사이드미러를 차량에서 분리했습니다. 차량에서 사이드미러를 탈거했다고 해서 바로 기어를 교체할 수 있는 것은 아닙니다. 내부 폴딩모터까지 접근하기 위해 사이드미러를 추가로 분해해야 합니다. ■ 사이드미러 내부 배선 및 커넥터 분리 사이드미러 내부에는 전동 접이 기능을 비롯한 여러 기능을 위한 배선이 연결되어 있습니다. EV6의 폴딩기어 교체 작업 과정에서는 커넥터에 연결된 핀을 하나씩 분리하는 과정도 필요합니다. 분리한 배선은 수리 후 기존 위치에 맞게 정확하게 복원해야 하므로 주의가 필요한 부분입니다. 사이드미러의 거울과 외부 커버, 내부 구성품을 분리하면 폴딩모터에 접근할 수 있습니다. 기존 부품들을 최대한 그대로 사용할 수 있도록 분해 과정에서도 부품의 손상에 주의하며 작업합니다. ■ 고장 원인은 내부 폴딩기어 파손 사이드미러를 접고 펼치는 폴딩모터입니다. 모터가 회전하면 내부 기어를 통해 회전력이 전달되면서 사이드미러가 움직이는 구조입니다. 정상적인 형태의 기어와 비교하면 파손 상태가 더욱 확실하게 보입니다. 커넥터 핀과 배선도 기존 위치에 맞게 복원한 뒤 차량에 장착합니다. 기존 사이드미러의 외부 커버와 거울을 그대로 사용하기 때문에 수리를 마친 후에도 기존 외관을 유지할 수 있습니다. 단순히 모터만 움직이는 것이 아니라 사이드미러 전체가 정상적인 위치까지 움직이는 것이 중요합니다. 사용 가능한 기존 부품은 그대로 유지하고 고장 부위만 교체하여 전체 교체 대비 비용 부담을 줄일 수 있다는 것이 부분수리의 장점입니다. 이번 기아 EV6 사이드미러 폴딩기어 교체 작업은 약 40분 소요되었습니다.",
+    "points": [],
+    "images": [
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfODUg/MDAxNzk4Njk1NjYxMDU0.yfTwF7IbtHeF7w5okA6Kn2Mmm_JR9xkuMWyKqOwlqBMg.k6SFvb3_NYjIN2LEDmxI5YbIDeyoXVFiUkLkrUh47Yog.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjA3/MDAxNzk4Njk1NjY4MTI3.WVXEpKNSQmfq09cgC4LbRrLihkNQWzI7lPgJ93dA_J4g.xtGwfimKSD55BRFQat9Ip_2dqFv-4SZPnV38U0WLc3cg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjEw/MDAxNzk4Njk1Njc0Njc2.hE__bKWVJnhDrMu9d9fP1251CItlm82H_bMA4Ti-MR4g.iE33Yj0ORhIAOG30dyTHpm_L620b-8qWgab_8IL0Q1og.JPEG/02_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%EC%99%B8%EA%B4%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjc2/MDAxNzk4Njk1Njc5MzQw.YtGQcTu0IpluApnOwtlX7J4KT1apGRfK1cp7wD5pmwog.7SgS8TaWutqp4aE0ma2UY9n7Gkqhbni5CLHrAWf7W9Ig.JPEG/03_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjA0/MDAxNzk4Njk1NjgyOTAz.ex2u2X9-0cdpseXF72paHgoZMQ8e2e15NzmB2HLIGHYg.h4XsaoOYfDVaeFzHFE1K5R981C-i246Ev_1437_y8yUg.JPEG/04_%ED%83%88%EA%B1%B0%ED%95%9C%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTQy/MDAxNzk4Njk1Njg5MzY5.59_IKLa5xTrXKPkphdlpAhVlQ_V-uSakbGePE7XOrQkg.Odi9Km-Gpull5rUqplvKsaYy2Mqwt2ZrdXBH2EGuvt8g.JPEG/05_%EC%BB%A4%EB%84%A5%ED%84%B0%EB%B0%B0%EC%84%A0%ED%99%95%EC%9D%B8.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTgx/MDAxNzk4Njk1Njg5NDEz.I2Ay2zI3Wxxt0XnRrWDnZ3yek67FgjAc6ihbin77e2og.3PUm3catxiAvD6uaMgzzWEarLPFgxTJ4H6lStNXm3HMg.JPEG/06_%EC%BB%A4%EB%84%A5%ED%84%B0%ED%95%80%EB%B6%84%EB%A6%AC.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjEg/MDAxNzk4Njk1Njk2NzIz.0fSoTnZ9Pa_OiEcfs6aoQL7eO3tx590mDhQUl58fi9Qg.s_LtX6FpiCK0AkmEYUeYuTlCidGnwTheJDZb6SQbsQkg.JPEG/07_%EB%82%B4%EB%B6%80%EB%B6%84%ED%95%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjI1/MDAxNzk4Njk1NzA4MzU5.e41chqM7OavAq1JWloE4bGljUNkqaWmQ62Cy19mO3j8g.UunLnvZK0iXNlIuu7VZ0gmPs0i4S0FG2Ux-fKtr5KHQg.JPEG/08_%ED%8F%B4%EB%94%A9%EB%AA%A8%ED%84%B0%EB%B6%84%EB%A6%AC.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTkz/MDAxNzk4Njk1NzIyMjk3.1WjxXy4folhr_86qxvVjptEckvh_UhiSKGLPLLRWa8Eg.poswq-uDFQtYIX4PZdPaV5XCEgNLpYJhxptsqOr3OGgg.JPEG/09_%EA%B8%B0%EC%96%B4%ED%8C%8C%EC%86%90_%EB%B9%84%EA%B5%90.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjY3/MDAxNzk4Njk1NzMyNDAw.JuH2Jdbd7pFd1NNmG2zjfbI6_ar_0mk32pgd48XYYP4g.UrRELSfE31DLBuc4FuWQsH-XMizTc5e88uyo2aNz-i0g.JPEG/10_%EC%A1%B0%EB%A6%BD%ED%9B%84%EC%99%B8%EA%B4%80.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTA0/MDAxNzk4Njk1ODIxNjY4.tYgsYFswhDHwj2hkPwxAVrhboMjQFApTw_Ke1SDQ45Yg.HXHZdO-BUIWJYXT6S23SShpXDGad6quhVPwqbV0iCrUg.JPEG/11_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%ED%8E%BC%EC%B9%A8.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjMx/MDAxNzk4Njk1ODI4MjEx.0jNNbg9N99die8SBGvDZLxWCtBwDHATUJdX5JsZP5xwg.T-u0-e2u3fFo1uKjt-JIeaQZRzt1gKeBPv5ucwZSCVcg.JPEG/12_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%EC%A0%91%ED%9E%98.jpg?type=w400",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfNCAg/MDAxNzk4Njk1ODQwMzc2.3Zwd8IeIiUpqc2J0-qlHSv6Ux2bHY70pLcnIVGunAbUg.KWiZmBNR5Gn3pExndz9jCflqZAkfa2i0_2wziTLFBV8g.JPEG/13_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800",
+      "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTEg/MDAxNzk4Njk1NjM0Njc1.rrHDgs2z_4I9Ipuf4CKV1a7LG9eq0jSU7L68-mTr6cMg.ACrGQ1YrAC99OLLpicAfRudQBIcSvDoSKiAOIF1O0usg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+    ],
+    "captions": [],
+    "contentBlocks": [
+      {
+        "type": "text",
+        "text": "일산 덕이동 자동차 전장 및 사이드미러 부분수리 전문점 12볼트스토리입니다."
+      },
+      {
+        "type": "text",
+        "text": "오늘 소개해 드릴 작업은 기아 전기차 EV6의 조수석 사이드미러 폴딩기어 교체 작업입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfODUg/MDAxNzk4Njk1NjYxMDU0.yfTwF7IbtHeF7w5okA6Kn2Mmm_JR9xkuMWyKqOwlqBMg.k6SFvb3_NYjIN2LEDmxI5YbIDeyoXVFiUkLkrUh47Yog.JPEG/00_%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%8C%80%ED%91%9C.jpg?type=w800"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjA3/MDAxNzk4Njk1NjY4MTI3.WVXEpKNSQmfq09cgC4LbRrLihkNQWzI7lPgJ93dA_J4g.xtGwfimKSD55BRFQat9Ip_2dqFv-4SZPnV38U0WLc3cg.JPEG/01_%EC%B0%A8%EB%9F%89%EC%A0%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러가 제대로 접히지 않거나 펼쳐지는 과정에서 문제가 발생하면 사이드미러 전체를 교체해야 한다고 생각하시는 분들이 많습니다."
+      },
+      {
+        "type": "text",
+        "text": "하지만 외관에 특별한 문제가 없고 내부 구동장치에만 문제가 있다면 고장 난 부품을 교체하는 부분수리도 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "이번 EV6 역시 사이드미러 내부의 폴딩기어가 파손된 사례입니다."
+      },
+      {
+        "type": "text",
+        "text": "■ EV6 사이드미러 탈거"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjEw/MDAxNzk4Njk1Njc0Njc2.hE__bKWVJnhDrMu9d9fP1251CItlm82H_bMA4Ti-MR4g.iE33Yj0ORhIAOG30dyTHpm_L620b-8qWgab_8IL0Q1og.JPEG/02_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%EC%99%B8%EA%B4%80.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "겉에서 보이는 사이드미러의 모습만으로는 내부 부품의 파손 여부를 정확하게 확인하기 어렵습니다."
+      },
+      {
+        "type": "text",
+        "text": "폴딩모터 자체의 불량인지, 내부 기어가 파손된 것인지에 따라 수리 방법도 달라집니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjc2/MDAxNzk4Njk1Njc5MzQw.YtGQcTu0IpluApnOwtlX7J4KT1apGRfK1cp7wD5pmwog.7SgS8TaWutqp4aE0ma2UY9n7Gkqhbni5CLHrAWf7W9Ig.JPEG/03_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%ED%83%88%EA%B1%B0.jpg?type=w800"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjA0/MDAxNzk4Njk1NjgyOTAz.ex2u2X9-0cdpseXF72paHgoZMQ8e2e15NzmB2HLIGHYg.h4XsaoOYfDVaeFzHFE1K5R981C-i246Ev_1437_y8yUg.JPEG/04_%ED%83%88%EA%B1%B0%ED%95%9C%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "조수석 도어트림을 탈거하고 사이드미러를 차량에서 분리했습니다."
+      },
+      {
+        "type": "text",
+        "text": "차량에서 사이드미러를 탈거했다고 해서 바로 기어를 교체할 수 있는 것은 아닙니다."
+      },
+      {
+        "type": "text",
+        "text": "내부 폴딩모터까지 접근하기 위해 사이드미러를 추가로 분해해야 합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 사이드미러 내부 배선 및 커넥터 분리"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTQy/MDAxNzk4Njk1Njg5MzY5.59_IKLa5xTrXKPkphdlpAhVlQ_V-uSakbGePE7XOrQkg.Odi9Km-Gpull5rUqplvKsaYy2Mqwt2ZrdXBH2EGuvt8g.JPEG/05_%EC%BB%A4%EB%84%A5%ED%84%B0%EB%B0%B0%EC%84%A0%ED%99%95%EC%9D%B8.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTgx/MDAxNzk4Njk1Njg5NDEz.I2Ay2zI3Wxxt0XnRrWDnZ3yek67FgjAc6ihbin77e2og.3PUm3catxiAvD6uaMgzzWEarLPFgxTJ4H6lStNXm3HMg.JPEG/06_%EC%BB%A4%EB%84%A5%ED%84%B0%ED%95%80%EB%B6%84%EB%A6%AC.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 내부에는 전동 접이 기능을 비롯한 여러 기능을 위한 배선이 연결되어 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "EV6의 폴딩기어 교체 작업 과정에서는 커넥터에 연결된 핀을 하나씩 분리하는 과정도 필요합니다."
+      },
+      {
+        "type": "text",
+        "text": "분리한 배선은 수리 후 기존 위치에 맞게 정확하게 복원해야 하므로 주의가 필요한 부분입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjEg/MDAxNzk4Njk1Njk2NzIz.0fSoTnZ9Pa_OiEcfs6aoQL7eO3tx590mDhQUl58fi9Qg.s_LtX6FpiCK0AkmEYUeYuTlCidGnwTheJDZb6SQbsQkg.JPEG/07_%EB%82%B4%EB%B6%80%EB%B6%84%ED%95%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러의 거울과 외부 커버, 내부 구성품을 분리하면 폴딩모터에 접근할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "기존 부품들을 최대한 그대로 사용할 수 있도록 분해 과정에서도 부품의 손상에 주의하며 작업합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 고장 원인은 내부 폴딩기어 파손"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjI1/MDAxNzk4Njk1NzA4MzU5.e41chqM7OavAq1JWloE4bGljUNkqaWmQ62Cy19mO3j8g.UunLnvZK0iXNlIuu7VZ0gmPs0i4S0FG2Ux-fKtr5KHQg.JPEG/08_%ED%8F%B4%EB%94%A9%EB%AA%A8%ED%84%B0%EB%B6%84%EB%A6%AC.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러를 접고 펼치는 폴딩모터입니다."
+      },
+      {
+        "type": "text",
+        "text": "모터가 회전하면 내부 기어를 통해 회전력이 전달되면서 사이드미러가 움직이는 구조입니다."
+      },
+      {
+        "type": "text",
+        "text": "이 과정에서 기어의 톱니가 파손되면 모터에서 발생하는 회전력이 제대로 전달되지 않아 접힘이나 펼침에 문제가 생길 수 있습니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTkz/MDAxNzk4Njk1NzIyMjk3.1WjxXy4folhr_86qxvVjptEckvh_UhiSKGLPLLRWa8Eg.poswq-uDFQtYIX4PZdPaV5XCEgNLpYJhxptsqOr3OGgg.JPEG/09_%EA%B8%B0%EC%96%B4%ED%8C%8C%EC%86%90_%EB%B9%84%EA%B5%90.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "사진 속 빨간색으로 표시된 부분이 실제로 파손된 기어입니다."
+      },
+      {
+        "type": "text",
+        "text": "기어의 톱니 부분이 심하게 손상된 모습을 확인할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "정상적인 형태의 기어와 비교하면 파손 상태가 더욱 확실하게 보입니다."
+      },
+      {
+        "type": "text",
+        "text": "이렇게 고장 원인이 내부 기어로 확인된 경우에는 사이드미러 전체를 교체하지 않고 해당 부품만 교체하는 방식으로 수리할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 폴딩기어 교체 및 재조립"
+      },
+      {
+        "type": "text",
+        "text": "파손된 기어를 교체하고 분해했던 사이드미러를 다시 조립합니다."
+      },
+      {
+        "type": "text",
+        "text": "커넥터 핀과 배선도 기존 위치에 맞게 복원한 뒤 차량에 장착합니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjY3/MDAxNzk4Njk1NzMyNDAw.JuH2Jdbd7pFd1NNmG2zjfbI6_ar_0mk32pgd48XYYP4g.UrRELSfE31DLBuc4FuWQsH-XMizTc5e88uyo2aNz-i0g.JPEG/10_%EC%A1%B0%EB%A6%BD%ED%9B%84%EC%99%B8%EA%B4%80.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "기존 사이드미러의 외부 커버와 거울을 그대로 사용하기 때문에 수리를 마친 후에도 기존 외관을 유지할 수 있습니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 사이드미러 작동 확인"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTA0/MDAxNzk4Njk1ODIxNjY4.tYgsYFswhDHwj2hkPwxAVrhboMjQFApTw_Ke1SDQ45Yg.HXHZdO-BUIWJYXT6S23SShpXDGad6quhVPwqbV0iCrUg.JPEG/11_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%ED%8E%BC%EC%B9%A8.jpg?type=w400"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMjMx/MDAxNzk4Njk1ODI4MjEx.0jNNbg9N99die8SBGvDZLxWCtBwDHATUJdX5JsZP5xwg.T-u0-e2u3fFo1uKjt-JIeaQZRzt1gKeBPv5ucwZSCVcg.JPEG/12_%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%EC%A0%91%ED%9E%98.jpg?type=w400"
+      },
+      {
+        "type": "text",
+        "text": "기어 교체 후에는 사이드미러의 접힘과 펼침 상태를 확인합니다."
+      },
+      {
+        "type": "text",
+        "text": "단순히 모터만 움직이는 것이 아니라 사이드미러 전체가 정상적인 위치까지 움직이는 것이 중요합니다."
+      },
+      {
+        "type": "text",
+        "text": "■ 사이드미러 전체 교체가 꼭 필요한 것은 아닙니다"
+      },
+      {
+        "type": "text",
+        "text": "사이드미러가 접히지 않거나 작동 중 소음이 발생한다고 해서 무조건 전체 교체를 진행할 필요는 없습니다."
+      },
+      {
+        "type": "text",
+        "text": "고장 원인이 내부 기어 또는 폴딩모터에 있는 경우 부품의 손상 범위에 따라 부분수리가 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "사용 가능한 기존 부품은 그대로 유지하고 고장 부위만 교체하여 전체 교체 대비 비용 부담을 줄일 수 있다는 것이 부분수리의 장점입니다."
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfNCAg/MDAxNzk4Njk1ODQwMzc2.3Zwd8IeIiUpqc2J0-qlHSv6Ux2bHY70pLcnIVGunAbUg.KWiZmBNR5Gn3pExndz9jCflqZAkfa2i0_2wziTLFBV8g.JPEG/13_%EC%B0%A8%EB%9F%89%ED%9B%84%EB%A9%B4.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "이번 기아 EV6 사이드미러 폴딩기어 교체 작업은 약 40분 소요되었습니다."
+      },
+      {
+        "type": "text",
+        "text": "일산, 고양, 파주, 김포에서 사이드미러 접힘 불량이나 폴딩모터 고장으로 고민하고 계시다면 전체 교체에 앞서 부분수리 가능 여부를 확인해 보시기 바랍니다."
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리였습니다."
+      },
+      {
+        "type": "text",
+        "text": "방문 전 미리 예약해 주시면"
+      },
+      {
+        "type": "text",
+        "text": "보다 원활한 작업이 가능합니다."
+      },
+      {
+        "type": "text",
+        "text": "전화 상담이 어려우신 분들은"
+      },
+      {
+        "type": "text",
+        "text": "아래 네이버 예약 또는 카카오톡 상담을"
+      },
+      {
+        "type": "text",
+        "text": "이용해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "▼ 방문 예약 및 상담은 아래에서 가능합니다 ▼"
+      },
+      {
+        "type": "text",
+        "text": "12V STORY"
+      },
+      {
+        "type": "text",
+        "text": "일산 12볼트스토리 | 예약 · 상담"
+      },
+      {
+        "type": "text",
+        "text": "자동차 전장 수리와 장착은 예약제로 진행합니다."
+      },
+      {
+        "type": "text",
+        "text": "사이드미러 부분수리 · 블랙박스 · 순정 옵션 장착"
+      },
+      {
+        "type": "text",
+        "text": "01 네이버 방문 예약"
+      },
+      {
+        "type": "text",
+        "text": "예약 카드에서 날짜와 시간을 선택해 주세요."
+      },
+      {
+        "type": "text",
+        "text": "02 카카오톡 1:1 상담"
+      },
+      {
+        "type": "text",
+        "text": "수리 가능 여부나 부품이 궁금할 때"
+      },
+      {
+        "type": "text",
+        "text": "차종과 연식을 함께 알려주세요."
+      },
+      {
+        "type": "text",
+        "text": "수리 문의 | 증상이 보이는 사진이나 짧은 영상"
+      },
+      {
+        "type": "text",
+        "text": "장착 문의 | 제품 모델명과 장착할 위치 사진"
+      },
+      {
+        "type": "text",
+        "text": "03 전화 상담 · 매장 안내"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리 홈페이지 ↗"
+      },
+      {
+        "type": "text",
+        "text": "12볼트스토리"
+      },
+      {
+        "type": "text",
+        "text": "궁금할 땐 네이버 톡톡하세요!"
+      },
+      {
+        "type": "image",
+        "src": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMzFfMTEg/MDAxNzk4Njk1NjM0Njc1.rrHDgs2z_4I9Ipuf4CKV1a7LG9eq0jSU7L68-mTr6cMg.ACrGQ1YrAC99OLLpicAfRudQBIcSvDoSKiAOIF1O0usg.JPEG/SE-3c504b65-8772-4aa4-a7b2-8dd42b9cefa7.jpg?type=w800"
+      },
+      {
+        "type": "text",
+        "text": "경기도 고양시 일산서구 덕이동 1347-5"
+      }
+    ],
+    "blog": "https://blog.naver.com/uh2816/224538107498?fromRss=true&trackingCode=rss",
+    "tags": [
+      "EV6",
+      "사이드미러",
+      "EV6,기아EV6,EV6사이드미러,EV6사이드미러수리,EV6사이드미러고장,EV6폴딩기어,EV6폴딩모터,사이드미러수리,사이드미러부분수리,사이드미러기어파손,사이드미러기어교체,사이드미러접힘불량,사이드미러펼침불량,사이드미러안접힘,전동사이드미러수리,폴딩기어교체,백미러수리,전기차사이드미러수리,일산사이드미러수리,고양사이드미러수리,파주사이드미러수리,김포사이드미러수리,덕이동사이드미러수리,일산자동차전장,12볼트스토리"
+    ],
+    "source": "naver",
+    "contentSource": "html"
+  },
   {
     "id": "naver-224537742821",
     "date": "2026-12-31",
@@ -19505,32 +19847,6 @@ window.WORKS_DATA = [
     "blog": "https://blog.naver.com/uh2816/224487920010?fromRss=true&trackingCode=rss",
     "tags": [
       "아이오닉 일렉트릭 / 순정 열선핸들",
-      "기타작업"
-    ],
-    "source": "naver"
-  },
-  {
-    "id": "naver-224486766565",
-    "date": "2026-11-22",
-    "category": "기타작업",
-    "car": "일산 파주 운정 김포 고양 / 카비스",
-    "title": "일산 파주 운정 김포 고양 / 카비스 측후방감지기 / BSA ,BSD ,BSW / 르노삼성 QM3전용 후측방감지기 장착",
-    "summary": "2017.11.22. 9년 전 오늘 안녕하세요 12볼트스토리 입니다 이번 포스팅은 #QM3 차량에 #카비스 #측후방감지기 #BSA 장착 포스팅입니다 작업을 위해 입고된 큐엠쓰리 차량입니다 이차량은 남편분께서 12볼트스토리에서 측후방감지기 시공을 하시고 아내분…",
-    "description": "2017.11.22. 9년 전 오늘 안녕하세요 12볼트스토리 입니다 이번 포스팅은 #QM3 차량에 #카비스 #측후방감지기 #BSA 장착 포스팅입니다 작업을 위해 입고된 큐엠쓰리 차량입니다 이차량은 남편분께서 12볼트스토리에서 측후방감지기 시공을 하시고 아내분 차량에도 안전을 위해 설치를 원하셔서 다시 찾아주셨네요^^ 감사합니다 !! 우선 작업전 ... 12V STORY | 자동차 전장 전문",
-    "points": [
-      "차종과 요청 작업 사전 확인",
-      "차량 상태에 맞춰 작업 진행",
-      "완료 후 관련 기능을 최종 확인"
-    ],
-    "images": [
-      "https://mblogthumb-phinf.pstatic.net/MjAxNzExMjJfMTcy/MDAxNTExMzQ2MDc4MTc2.Cxs6Qam1K6cQtmSdpnWdx4_WstRh_ofUL5udE8GofXwg.X5ab-RCSMPOrpw-N-7Ve888lw2WkX083yupa9GRusUAg.PNG.uh2816/%BA%ED%B7%CE%B1%D7%C5%B8%C0%CC%C6%B2.png?type=ffn480_320"
-    ],
-    "captions": [
-      "일산 파주 운정 김포 고양 / 카비스 · 일산 파주 운정 김포 고양 / 카비스 측후방감지기 / BSA ,BSD ,BSW / 르노삼성 QM3전용 후측방감지기 장착 작업사진 1"
-    ],
-    "blog": "https://blog.naver.com/uh2816/224486766565?fromRss=true&trackingCode=rss",
-    "tags": [
-      "일산 파주 운정 김포 고양 / 카비스",
       "기타작업"
     ],
     "source": "naver"
